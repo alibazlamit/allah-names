@@ -201,6 +201,46 @@ app.post('/api/quiz-leaderboard', submissionLimiter, (req, res) => {
     });
 });
 
+// ── Admin endpoints (protected by ADMIN_SECRET) ────────────────────────────
+const ADMIN_SECRET = process.env.ADMIN_SECRET || 'husna-admin-2026';
+
+const adminAuth = (req, res, next) => {
+    if (req.headers['x-admin-secret'] !== ADMIN_SECRET) {
+        return res.status(403).json({ error: 'Forbidden' });
+    }
+    next();
+};
+
+// List all entries: GET /admin/entries?table=leaderboard|quiz_leaderboard
+app.get('/admin/entries', adminAuth, (req, res) => {
+    const table = req.query.table === 'quiz_leaderboard' ? 'quiz_leaderboard' : 'leaderboard';
+    db.all(`SELECT * FROM ${table} ORDER BY completed_at DESC`, [], (err, rows) => {
+        if (err) return res.status(500).json({ error: err.message });
+        res.json({ table, count: rows.length, data: rows });
+    });
+});
+
+// Delete one entry: DELETE /admin/entries/:id?table=leaderboard|quiz_leaderboard
+app.delete('/admin/entries/:id', adminAuth, (req, res) => {
+    const table = req.query.table === 'quiz_leaderboard' ? 'quiz_leaderboard' : 'leaderboard';
+    const { id } = req.params;
+    db.run(`DELETE FROM ${table} WHERE id = ?`, [id], function (err) {
+        if (err) return res.status(500).json({ error: err.message });
+        res.json({ deleted: this.changes, id, table });
+    });
+});
+
+// Delete by name pattern: DELETE /admin/entries?table=...&name=Ali%
+app.delete('/admin/entries', adminAuth, (req, res) => {
+    const table = req.query.table === 'quiz_leaderboard' ? 'quiz_leaderboard' : 'leaderboard';
+    const { name } = req.query;
+    if (!name) return res.status(400).json({ error: 'name query param required' });
+    db.run(`DELETE FROM ${table} WHERE name LIKE ?`, [name], function (err) {
+        if (err) return res.status(500).json({ error: err.message });
+        res.json({ deleted: this.changes, pattern: name, table });
+    });
+});
+
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });

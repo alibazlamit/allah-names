@@ -79,6 +79,8 @@ The SQLite database is auto-created at `husna-api/data/husna.db` on first start.
 
 **Web variant:** `App.web.js` and `HallOfFame.web.js` exist as web-specific overrides (Metro resolves `.web.js` over `.js` on web platform).
 
+**Web parity rule:** The web app must always mirror the mobile app in features and UI. Whenever a component or feature is added/changed in the mobile `.js` file, the corresponding `.web.js` file must be updated in the same commit. Key differences between web and mobile versions are implementation-only (e.g. `react-select` instead of `react-native-country-picker-modal`, `localStorage` instead of `AsyncStorage`) — never feature differences. If you touch `HallOfFame.js`, you must also update `HallOfFame.web.js`.
+
 ## Versions and Deployment
 
 - Current version: `1.0.19` (in `package.json` and `i18n.js` dedication strings)
