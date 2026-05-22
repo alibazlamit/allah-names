@@ -103,7 +103,7 @@ const ResultScreen = ({ score, timeTaken, completedAll, onRestart, onEnterHoF })
 
         <Text style={styles.resultMessage}>{t(`quiz.msg${stars}`)}</Text>
 
-        {completedAll && onEnterHoF && (
+        {onEnterHoF && score > 0 && (
           <TouchableOpacity style={styles.hofBtn} onPress={onEnterHoF}>
             <Ionicons name="trophy-outline" size={18} color="#121212" />
             <Text style={styles.hofBtnText}>Enter Hall of Fame</Text>

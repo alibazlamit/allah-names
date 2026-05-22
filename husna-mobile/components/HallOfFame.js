@@ -57,6 +57,10 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
     }, [initialMode]);
 
     useEffect(() => {
+        if (initialSection) setSection(initialSection);
+    }, [initialSection]);
+
+    useEffect(() => {
         if (section === 'memorize' && mode === 'leaderboard') {
             fetchLeaderboard();
             if (tab === 'names') fetchUserRank();
