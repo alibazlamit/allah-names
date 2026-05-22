@@ -205,6 +205,14 @@ function HusnaApp() {
                 setCurrentView('hall');
               }}
             />
+            {__DEV__ && currentView === 'quiz' && (
+              <TouchableOpacity
+                style={{ position: 'absolute', top: 10, left: 20, backgroundColor: '#d4af37', paddingHorizontal: 12, paddingVertical: 6, borderRadius: 15, zIndex: 999 }}
+                onPress={() => { setQuizResult({ score: 42, timeTaken: 185 }); setCurrentView('hall'); }}
+              >
+                <Text style={{ color: '#000', fontSize: 11, fontWeight: 'bold' }}>Test Quiz HoF</Text>
+              </TouchableOpacity>
+            )}
           </View>
         </View>
 
