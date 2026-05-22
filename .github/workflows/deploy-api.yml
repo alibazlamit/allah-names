@@ -1,0 +1,27 @@
+name: Deploy API to Server
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'husna-api/**'
+      - '.github/workflows/deploy-api.yml'
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    name: SSH Deploy husna-api
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy via SSH
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.API_SSH_HOST }}
+          username: ${{ secrets.API_SSH_USER }}
+          key: ${{ secrets.API_SSH_KEY }}
+          script: |
+            cd ~/allah-names
+            git pull origin main
+            cd husna-api
+            npm install --production
+            pm2 restart husna-api || pm2 start server.js --name husna-api
