@@ -12,6 +12,8 @@ import Dedication from './components/Dedication';
 import AudioPlayer from './components/AudioPlayer';
 import HelpModal from './components/HelpModal';
 import QuizMode from './components/QuizMode';
+import RatingModal from './components/RatingModal';
+import { setRatingPromptHandler, rateApp, markRated, markDeclined } from './utils/ratingPrompt';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import './i18n';
 import { useTranslation } from 'react-i18next';
@@ -27,6 +29,7 @@ function HusnaApp() {
   const [currentView, setCurrentView] = useState('learn');
   const [langModalVisible, setLangModalVisible] = useState(false);
   const [helpModalVisible, setHelpModalVisible] = useState(false);
+  const [ratingModalVisible, setRatingModalVisible] = useState(false);
   const [timeTaken, setTimeTaken] = useState(null);
   const [quizResult, setQuizResult] = useState(null);
   const { t, i18n } = useTranslation();
@@ -128,6 +131,11 @@ function HusnaApp() {
 
   useEffect(() => {
     checkFirstUse();
+  }, []);
+
+  useEffect(() => {
+    setRatingPromptHandler(() => setRatingModalVisible(true));
+    return () => setRatingPromptHandler(null);
   }, []);
 
   const checkFirstUse = async () => {
@@ -308,9 +316,16 @@ function HusnaApp() {
           </View>
         </Modal>
 
-        <HelpModal 
-          visible={helpModalVisible} 
-          onClose={() => setHelpModalVisible(false)} 
+        <HelpModal
+          visible={helpModalVisible}
+          onClose={() => setHelpModalVisible(false)}
+        />
+
+        <RatingModal
+          visible={ratingModalVisible}
+          onRate={() => { setRatingModalVisible(false); markRated(); rateApp(); }}
+          onLater={() => setRatingModalVisible(false)}
+          onNever={() => { setRatingModalVisible(false); markDeclined(); }}
         />
 
         <View style={[styles.bottomNav, { bottom: Math.max(insets.bottom, Platform.OS === 'web' ? 20 : 30) }]}>
