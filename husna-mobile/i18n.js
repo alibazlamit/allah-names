@@ -109,6 +109,13 @@ const resources = {
             common: {
                 translationCredit: 'Translations provided by Allahin99ismi.com',
                 selectLanguage: 'Select Language',
+            },
+            rating: {
+                title: 'Enjoying Husna?',
+                message: 'Your review helps more people discover and learn the 99 Names of Allah — share the reward of spreading good!',
+                rateNow: 'Rate Husna',
+                later: 'Maybe later',
+                never: 'No thanks',
             }
         }
     },
@@ -218,6 +225,13 @@ const resources = {
             common: {
                 translationCredit: 'تم توفير الترجمات بواسطة Allahin99ismi.com',
                 TranslationCredit: 'تم توفير الترجمات بواسطة Allahin99ismi.com',
+            },
+            rating: {
+                title: 'هل أعجبك تطبيق حُسنى؟',
+                message: 'تقييمك يساعد المزيد من الناس على اكتشاف وتعلّم أسماء الله الحسنى — شارك في أجر نشر الخير!',
+                rateNow: 'قيّم حُسنى',
+                later: 'لاحقًا',
+                never: 'لا، شكرًا',
             }
         }
     },
@@ -314,6 +328,13 @@ const resources = {
             common: {
                 translationCredit: 'Prijevodi preuzeti sa Allahin99ismi.com',
                 TranslationCredit: 'Prijevodi preuzeti sa Allahin99ismi.com',
+            },
+            rating: {
+                title: 'Sviđa li vam se Husna?',
+                message: 'Vaša recenzija pomaže da više ljudi otkrije i nauči 99 Allahovih imena — podijelite nagradu širenja dobra!',
+                rateNow: 'Ocijenite Husnu',
+                later: 'Možda kasnije',
+                never: 'Ne, hvala',
             }
         }
     },
@@ -410,6 +431,13 @@ const resources = {
             common: {
                 translationCredit: 'Çeviriler Allahin99ismi.com tarafından sağlanmıştır',
                 TranslationCredit: 'Çeviriler Allahin99ismi.com tarafından sağlanmıştır',
+            },
+            rating: {
+                title: "Husna'yı beğendiniz mi?",
+                message: "Yorumunuz daha fazla insanın Allah'ın 99 ismini keşfedip öğrenmesine yardımcı olur — hayrı yaymanın sevabına ortak olun!",
+                rateNow: "Husna'yı Değerlendir",
+                later: 'Belki daha sonra',
+                never: 'Hayır, teşekkürler',
             }
         }
     },
@@ -506,6 +534,13 @@ const resources = {
             common: {
                 translationCredit: 'ترجمہ بشکریہ Allahin99ismi.com',
                 TranslationCredit: 'ترجمہ بشکریہ Allahin99ismi.com',
+            },
+            rating: {
+                title: 'کیا آپ کو حُسنیٰ پسند آئی؟',
+                message: 'آپ کا تبصرہ مزید لوگوں کو اللہ کے 99 ناموں کو دریافت کرنے اور سیکھنے میں مدد دیتا ہے — نیکی پھیلانے کے اجر میں شریک ہوں!',
+                rateNow: 'حُسنیٰ کی درجہ بندی کریں',
+                later: 'شاید بعد میں',
+                never: 'نہیں، شکریہ',
             }
         }
     },
@@ -600,6 +635,13 @@ const resources = {
             common: {
                 translationCredit: 'Terjemahan disediakan oleh Allahin99ismi.com',
                 TranslationCredit: 'Terjemahan disediakan oleh Allahin99ismi.com',
+            },
+            rating: {
+                title: 'Suka dengan Husna?',
+                message: 'Ulasan Anda membantu lebih banyak orang menemukan dan mempelajari 99 Nama Allah — raih pahala menyebarkan kebaikan!',
+                rateNow: 'Beri Nilai Husna',
+                later: 'Mungkin nanti',
+                never: 'Tidak, terima kasih',
             }
         }
     },
@@ -694,6 +736,13 @@ const resources = {
             common: {
                 translationCredit: 'অনুবাদ Allahin99ismi.com থেকে সংগৃহীত',
                 TranslationCredit: 'অনুবাদ Allahin99ismi.com থেকে সংগৃহীত',
+            },
+            rating: {
+                title: 'হুসনা কি আপনার ভালো লেগেছে?',
+                message: 'আপনার রিভিউ আরও অনেক মানুষকে আল্লাহর ৯৯টি নাম আবিষ্কার ও শিখতে সাহায্য করে — ভালো ছড়িয়ে দেওয়ার সওয়াবে অংশ নিন!',
+                rateNow: 'হুসনা রেট করুন',
+                later: 'পরে হবে',
+                never: 'না, ধন্যবাদ',
             }
         }
     },
@@ -788,6 +837,13 @@ const resources = {
             common: {
                 translationCredit: 'ترجمه‌ها توسط Allahin99ismi.com ارائه شده است',
                 TranslationCredit: 'ترجمه‌ها توسط Allahin99ismi.com ارائه شده است',
+            },
+            rating: {
+                title: 'از حُسنی راضی هستید؟',
+                message: 'نظر شما کمک می‌کند افراد بیشتری ۹۹ نام خدا را کشف کنند و بیاموزند — در ثواب گسترش نیکی شریک شوید!',
+                rateNow: 'به حُسنی امتیاز دهید',
+                later: 'شاید بعداً',
+                never: 'نه، متشکرم',
             }
         }
     },
@@ -897,6 +953,13 @@ const resources = {
             common: {
                 translationCredit: 'Traduction par Allahin99ismi.com',
                 selectLanguage: 'Choisir la Langue',
+            },
+            rating: {
+                title: 'Vous aimez Husna ?',
+                message: "Votre avis aide plus de personnes à découvrir et apprendre les 99 Noms d'Allah — partagez la récompense de répandre le bien !",
+                rateNow: 'Évaluer Husna',
+                later: 'Peut-être plus tard',
+                never: 'Non merci',
             }
         }
     }
