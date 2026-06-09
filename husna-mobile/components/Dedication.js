@@ -1,6 +1,7 @@
 import React from 'react';
-import { View, Text, StyleSheet, ScrollView, Animated, Dimensions, Platform } from 'react-native';
+import { View, Text, StyleSheet, ScrollView, Animated, Dimensions, Platform, TouchableOpacity } from 'react-native';
 import { useTranslation } from 'react-i18next';
+import { rateApp } from '../utils/ratingPrompt';
 
 const { height } = Dimensions.get('window');
 
@@ -59,6 +60,10 @@ const Dedication = () => {
                 <View style={styles.ornamentContainerBottom}>
                     <Text style={styles.ornament}>۞</Text>
                 </View>
+
+                <TouchableOpacity style={styles.rateButton} onPress={rateApp}>
+                    <Text style={styles.rateButtonText}>⭐ {t('rating.rateNow')}</Text>
+                </TouchableOpacity>
 
                 <Text style={styles.footerText}>
                     {t('dedication.footer')}
@@ -162,6 +167,19 @@ const styles = StyleSheet.create({
         fontSize: 12,
         color: 'rgba(212, 175, 55, 0.4)',
         marginTop: 5,
+        fontWeight: '600',
+    },
+    rateButton: {
+        borderWidth: 1,
+        borderColor: 'rgba(212, 175, 55, 0.5)',
+        borderRadius: 25,
+        paddingVertical: 12,
+        paddingHorizontal: 30,
+        marginBottom: 20,
+    },
+    rateButtonText: {
+        color: '#d4af37',
+        fontSize: 15,
         fontWeight: '600',
     }
 });
