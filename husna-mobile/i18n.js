@@ -91,7 +91,7 @@ const resources = {
                 duaArabic: "اللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ",
                 duaTranslation: "\"O Allah, forgive them and have mercy on them, keep them safe and sound and forgive them, honor their rest and ease their entrance; wash them with water and snow and hail, and cleanse them of sin as a white garment is cleansed of dirt.\"",
                 footer: "Please keep us in your prayers.",
-                version: "v1.0.19"
+                version: "v1.0.20"
             },
             onboarding: {
                 title: 'Welcome to Husna',
@@ -109,6 +109,13 @@ const resources = {
             common: {
                 translationCredit: 'Translations provided by Allahin99ismi.com',
                 selectLanguage: 'Select Language',
+            },
+            rating: {
+                title: 'Enjoying Husna?',
+                message: 'Your review helps more people discover and learn the 99 Names of Allah — share the reward of spreading good!',
+                rateNow: 'Rate Husna',
+                later: 'Maybe later',
+                never: 'No thanks',
             }
         }
     },
@@ -200,7 +207,7 @@ const resources = {
                 duaArabic: "اللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ",
                 duaTranslation: "اللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ",
                 footer: "لا تنسونا من صالح دعائكم.",
-                version: "v1.0.19"
+                version: "v1.0.20"
             },
             onboarding: {
                 title: 'مرحباً بكم في حسنى',
@@ -218,6 +225,13 @@ const resources = {
             common: {
                 translationCredit: 'تم توفير الترجمات بواسطة Allahin99ismi.com',
                 TranslationCredit: 'تم توفير الترجمات بواسطة Allahin99ismi.com',
+            },
+            rating: {
+                title: 'هل أعجبك تطبيق حُسنى؟',
+                message: 'تقييمك يساعد المزيد من الناس على اكتشاف وتعلّم أسماء الله الحسنى — شارك في أجر نشر الخير!',
+                rateNow: 'قيّم حُسنى',
+                later: 'لاحقًا',
+                never: 'لا، شكرًا',
             }
         }
     },
@@ -309,11 +323,18 @@ const resources = {
                 duaArabic: "اللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ",
                 duaTranslation: "\"Gospodaru, oprosti im i smiluj im se, spasi ih i pređi preko grijeha njihovih, učini im plemenitim mjesto boravka, a prostranim mjesto ulaska, operi ih vodom, snijegom i gradom, i očisti ih od grijeha kao što se čisti bijela odjeća od prljavštine.\"",
                 footer: "Molimo vas da nas sačuvate u svojim dovama.",
-                version: "v1.0.19"
+                version: "v1.0.20"
             },
             common: {
                 translationCredit: 'Prijevodi preuzeti sa Allahin99ismi.com',
                 TranslationCredit: 'Prijevodi preuzeti sa Allahin99ismi.com',
+            },
+            rating: {
+                title: 'Sviđa li vam se Husna?',
+                message: 'Vaša recenzija pomaže da više ljudi otkrije i nauči 99 Allahovih imena — podijelite nagradu širenja dobra!',
+                rateNow: 'Ocijenite Husnu',
+                later: 'Možda kasnije',
+                never: 'Ne, hvala',
             }
         }
     },
@@ -405,11 +426,18 @@ const resources = {
                 duaArabic: "اللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ",
                 duaTranslation: "\"Allahım, onları bağışla ve onlara merhamet et, onları esenlikte kıl ve kusurlarını affet. Konakladıkları yeri onurlandır ve girişlerini kolaylaştır; onları su, kar ve dolu ile yıka; beyaz elbiseyi kirden temizlediğin gibi onları da günahlardan arındır.\"",
                 footer: "Lütfen bizi dualarınızda eksik etmeyin.",
-                version: "v1.0.19"
+                version: "v1.0.20"
             },
             common: {
                 translationCredit: 'Çeviriler Allahin99ismi.com tarafından sağlanmıştır',
                 TranslationCredit: 'Çeviriler Allahin99ismi.com tarafından sağlanmıştır',
+            },
+            rating: {
+                title: "Husna'yı beğendiniz mi?",
+                message: "Yorumunuz daha fazla insanın Allah'ın 99 ismini keşfedip öğrenmesine yardımcı olur — hayrı yaymanın sevabına ortak olun!",
+                rateNow: "Husna'yı Değerlendir",
+                later: 'Belki daha sonra',
+                never: 'Hayır, teşekkürler',
             }
         }
     },
@@ -501,11 +529,18 @@ const resources = {
                 duaArabic: "اللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ",
                 duaTranslation: "\"اے اللہ، انہیں بخش دے اور ان پر رحم کر، انہیں عافیت دے اور ان سے درگزر فرما، ان کی مہمانی کو معزز بنا اور ان کے داخلے کو وسیع کر؛ انہیں پانی، برف اور اولوں سے دھو دے؛ اور انہیں گناہوں سے ایسے پاک کر دے جیسے سفید کپڑے کو میل کچیل سے پاک کیا جاتا ہے۔\"",
                 footer: "براہ کرم ہمیں اپنی دعاؤں میں یاد رکھیں۔",
-                version: "v1.0.19"
+                version: "v1.0.20"
             },
             common: {
                 translationCredit: 'ترجمہ بشکریہ Allahin99ismi.com',
                 TranslationCredit: 'ترجمہ بشکریہ Allahin99ismi.com',
+            },
+            rating: {
+                title: 'کیا آپ کو حُسنیٰ پسند آئی؟',
+                message: 'آپ کا تبصرہ مزید لوگوں کو اللہ کے 99 ناموں کو دریافت کرنے اور سیکھنے میں مدد دیتا ہے — نیکی پھیلانے کے اجر میں شریک ہوں!',
+                rateNow: 'حُسنیٰ کی درجہ بندی کریں',
+                later: 'شاید بعد میں',
+                never: 'نہیں، شکریہ',
             }
         }
     },
@@ -595,11 +630,18 @@ const resources = {
                 duaArabic: "اللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ",
                 duaTranslation: "\"Ya Allah, ampunilah mereka dan kasihanilah mereka, selamatkanlah mereka dan maafkanlah mereka, muliakanlah tempat tinggal mereka dan luaskanlah pintu masuk mereka; mandikanlah mereka dengan air, salju, dan es; dan bersihkanlah mereka dari dosa sebagaimana pakaian putih dibersihkan dari kotoran.\"",
                 footer: "Mohon doakan kami.",
-                version: "v1.0.19"
+                version: "v1.0.20"
             },
             common: {
                 translationCredit: 'Terjemahan disediakan oleh Allahin99ismi.com',
                 TranslationCredit: 'Terjemahan disediakan oleh Allahin99ismi.com',
+            },
+            rating: {
+                title: 'Suka dengan Husna?',
+                message: 'Ulasan Anda membantu lebih banyak orang menemukan dan mempelajari 99 Nama Allah — raih pahala menyebarkan kebaikan!',
+                rateNow: 'Beri Nilai Husna',
+                later: 'Mungkin nanti',
+                never: 'Tidak, terima kasih',
             }
         }
     },
@@ -689,11 +731,18 @@ const resources = {
                 duaArabic: "اللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ",
                 duaTranslation: "\"হে আল্লাহ, তাঁদের ক্ষমা করুন ও দয়া করুন, তাঁদের শান্তিতে রাখুন এবং তাঁদের ভুলত্রুটি ক্ষমা করুন। তাঁদের অবস্থানকে সম্মানিত করুন এবং তাঁদের প্রবেশপথকে প্রশস্ত করুন; তাঁদের জল, তুষার ও শিলাবৃষ্টি দিয়ে ধৌত করুন; এবং তাঁদের পাপ থেকে এমনভাবে পরিচ্ছন্ন করুন যেমন সাদা পোশাক ময়লা থেকে পরিষ্কার করা হয়।\"",
                 footer: "দয়া করে আমাদের দোয়াতে রাখবেন।",
-                version: "v1.0.19"
+                version: "v1.0.20"
             },
             common: {
                 translationCredit: 'অনুবাদ Allahin99ismi.com থেকে সংগৃহীত',
                 TranslationCredit: 'অনুবাদ Allahin99ismi.com থেকে সংগৃহীত',
+            },
+            rating: {
+                title: 'হুসনা কি আপনার ভালো লেগেছে?',
+                message: 'আপনার রিভিউ আরও অনেক মানুষকে আল্লাহর ৯৯টি নাম আবিষ্কার ও শিখতে সাহায্য করে — ভালো ছড়িয়ে দেওয়ার সওয়াবে অংশ নিন!',
+                rateNow: 'হুসনা রেট করুন',
+                later: 'পরে হবে',
+                never: 'না, ধন্যবাদ',
             }
         }
     },
@@ -783,11 +832,18 @@ const resources = {
                 duaArabic: "اللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ",
                 duaTranslation: "\"بارالها، آنان را بیامرز و مورد رحمت قرار ده، سلامت و عافیت بدار و از آنان درگذر، جایگاهشان را گرامی بدار و ورودشان را وسعت بخش؛ آنان را با آب، برف و تگرگ شستشو ده؛ و آنان را از گناهان پاک کن، همانگونه که جامه سپید از آلودگی پاک می‌شود.\"",
                 footer: "لطفاً ما را در دعای خود یاد کنید.",
-                version: "v1.0.19"
+                version: "v1.0.20"
             },
             common: {
                 translationCredit: 'ترجمه‌ها توسط Allahin99ismi.com ارائه شده است',
                 TranslationCredit: 'ترجمه‌ها توسط Allahin99ismi.com ارائه شده است',
+            },
+            rating: {
+                title: 'از حُسنی راضی هستید؟',
+                message: 'نظر شما کمک می‌کند افراد بیشتری ۹۹ نام خدا را کشف کنند و بیاموزند — در ثواب گسترش نیکی شریک شوید!',
+                rateNow: 'به حُسنی امتیاز دهید',
+                later: 'شاید بعداً',
+                never: 'نه، متشکرم',
             }
         }
     },
@@ -879,7 +935,7 @@ const resources = {
                 duaArabic: "اللَّهُمَّ اغْفِرْ لَهُمْ وَارْحَمْهُمْ، وَعَافِهِمْ وَاعْفُ عَنْهُمْ، وَأَكْرِمْ نُزُلَهُمْ، وَوَسِّعْ مُدْخَلَهُمْ، وَاغْسِلْهُمْ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ، وَنَقِّهِمْ مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الأَبْيَضُ مِنَ الدَّنَسِ",
                 duaTranslation: "\"Ô Allah, pardonne-leur et fais-leur miséricorde, préserve-les et pardonne-leur, honore leur repos et facilite leur entrée ; lave-les avec l'eau, la neige et la grêle, et purifie-les du péché comme un vêtement blanc est purifié de la saleté.\"",
                 footer: "S'il vous plaît, gardez-nous dans vos prières.",
-                version: "v1.0.19"
+                version: "v1.0.20"
             },
             onboarding: {
                 title: 'Bienvenue sur Husna',
@@ -897,6 +953,13 @@ const resources = {
             common: {
                 translationCredit: 'Traduction par Allahin99ismi.com',
                 selectLanguage: 'Choisir la Langue',
+            },
+            rating: {
+                title: 'Vous aimez Husna ?',
+                message: "Votre avis aide plus de personnes à découvrir et apprendre les 99 Noms d'Allah — partagez la récompense de répandre le bien !",
+                rateNow: 'Évaluer Husna',
+                later: 'Peut-être plus tard',
+                never: 'Non merci',
             }
         }
     }

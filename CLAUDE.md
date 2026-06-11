@@ -83,6 +83,6 @@ The SQLite database is auto-created at `husna-api/data/husna.db` on first start.
 
 ## Versions and Deployment
 
-- Current version: `1.0.19` (in `package.json` and `i18n.js` dedication strings)
+- Current version: `1.0.20` (in `package.json` and `i18n.js` dedication strings)
 - EAS project configured in `eas.json` with `development`, `preview` (APK), and `production` profiles
 - API deployed at `husna.alibazlamit.com` behind a reverse proxy (Express trust proxy enabled)
