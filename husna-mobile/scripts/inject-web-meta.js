@@ -33,6 +33,7 @@ const ogSource = path.join(
   'listing',
   'husna_feature_graphic_1024x500_1773675452923.png'
 );
+const iconSource = path.join(root, 'assets', 'icon.png');
 
 if (!fs.existsSync(indexPath)) {
   console.error('[inject-web-meta] dist/index.html not found — run expo export first.');
@@ -67,6 +68,8 @@ const meta = `
     <meta name="keywords" content="${KEYWORDS}" />
     <meta name="theme-color" content="#004d40" />
     <link rel="canonical" href="${SITE}/" />
+    <link rel="apple-touch-icon" href="${SITE}/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="${SITE}/icon-512.png" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Husna" />
@@ -100,6 +103,15 @@ if (fs.existsSync(ogSource)) {
   console.log('[inject-web-meta] copied og-image.png');
 } else {
   console.warn('[inject-web-meta] og source image missing — preview image skipped.');
+}
+
+// Home-screen / bookmark icons (brand icon).
+if (fs.existsSync(iconSource)) {
+  fs.copyFileSync(iconSource, path.join(dist, 'apple-touch-icon.png'));
+  fs.copyFileSync(iconSource, path.join(dist, 'icon-512.png'));
+  console.log('[inject-web-meta] copied apple-touch-icon.png + icon-512.png');
+} else {
+  console.warn('[inject-web-meta] brand icon missing — touch icons skipped.');
 }
 
 // robots.txt
