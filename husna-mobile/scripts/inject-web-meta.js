@@ -68,6 +68,7 @@ const meta = `
     <meta name="keywords" content="${KEYWORDS}" />
     <meta name="theme-color" content="#004d40" />
     <link rel="canonical" href="${SITE}/" />
+    <link rel="icon" type="image/png" href="${SITE}/favicon.png?v=2" />
     <link rel="apple-touch-icon" href="${SITE}/apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="512x512" href="${SITE}/icon-512.png" />
 
@@ -91,6 +92,10 @@ const meta = `
 
 // Replace the bare <title> with the SEO title.
 html = html.replace(/<title>.*?<\/title>/, `<title>${TITLE}</title>`);
+// Expo generates a stale favicon.ico (cached default icon) and links it. A 16px
+// .ico entry beats our large PNGs for the browser tab, so drop that link — the
+// brand favicon.png in the injected meta becomes the only icon source.
+html = html.replace(/<link rel="icon" href="\/favicon\.ico"\s*\/>/, '');
 // Insert the meta block just before </head>.
 html = html.replace(/<\/head>/, `${meta}</head>`);
 
@@ -105,13 +110,14 @@ if (fs.existsSync(ogSource)) {
   console.warn('[inject-web-meta] og source image missing — preview image skipped.');
 }
 
-// Home-screen / bookmark icons (brand icon).
+// Favicon + home-screen / bookmark icons (all from the brand icon).
 if (fs.existsSync(iconSource)) {
+  fs.copyFileSync(iconSource, path.join(dist, 'favicon.png'));
   fs.copyFileSync(iconSource, path.join(dist, 'apple-touch-icon.png'));
   fs.copyFileSync(iconSource, path.join(dist, 'icon-512.png'));
-  console.log('[inject-web-meta] copied apple-touch-icon.png + icon-512.png');
+  console.log('[inject-web-meta] copied favicon.png + apple-touch-icon.png + icon-512.png');
 } else {
-  console.warn('[inject-web-meta] brand icon missing — touch icons skipped.');
+  console.warn('[inject-web-meta] brand icon missing — favicon/touch icons skipped.');
 }
 
 // robots.txt
