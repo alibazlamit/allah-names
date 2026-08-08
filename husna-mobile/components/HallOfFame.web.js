@@ -209,7 +209,7 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
                 <SectionSwitcher />
                 <View style={styles.leaderboardHeader}>
                     <Text style={styles.leaderboardTitle}>{t('hall.title')}</Text>
-                    <Text style={styles.leaderboardSubtitle}>🧠 For those who memorized all 99 Names</Text>
+                    <Text style={styles.leaderboardSubtitle}>{t('hall.memorizeSubtitle')}</Text>
                     <View style={styles.tabContainer}>
                         <TouchableOpacity style={[styles.tabItem, tab === 'country' && styles.tabItemActive]} onPress={() => setTab('country')}>
                             <Text style={[styles.tabLabel, tab === 'country' && styles.tabLabelActive]}>{t('hall.countriesTab') || 'Countries'}</Text>
@@ -219,16 +219,16 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
                         </TouchableOpacity>
                     </View>
                 </View>
-                {loading ? <Text style={styles.loadingText}>Loading rankings...</Text> : (
+                {loading ? <Text style={styles.loadingText}>{t('hall.loading')}</Text> : (
                     <ScrollView style={styles.rankingsList} contentContainerStyle={{ paddingBottom: 100 }}>
                         {leaderboard.length === 0 ? (
-                            <View style={styles.emptyContainer}><Text style={styles.emptyMsg}>No entries yet. Be the first!</Text></View>
+                            <View style={styles.emptyContainer}><Text style={styles.emptyMsg}>{t('hall.noEntries')}</Text></View>
                         ) : leaderboard.map((item, idx) => (
                             <View key={idx} style={styles.rankingCard}>
                                 <Text style={styles.rankNum}>#{idx + 1}</Text>
                                 <View style={styles.rankInfo}>
                                     <Text style={styles.rankMainText}>{tab === 'country' ? item.country : item.name}</Text>
-                                    <Text style={styles.rankSubText}>{tab === 'country' ? `${item.count} Memorizers` : item.country}</Text>
+                                    <Text style={styles.rankSubText}>{tab === 'country' ? `${item.count} ${t('hall.memorizers')}` : item.country}</Text>
                                 </View>
                                 {tab === 'names' && item.time_taken && <Text style={styles.rankMetric}>{formatTime(item.time_taken)}</Text>}
                             </View>
@@ -244,8 +244,8 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
         <View style={styles.container}>
             <SectionSwitcher />
             <ScrollView contentContainerStyle={{ paddingBottom: 100 }}>
-                <Text style={styles.leaderboardTitle}>Quiz Champions</Text>
-                <Text style={styles.leaderboardSubtitle}>⚡ Complete all 99 Names without losing your lives</Text>
+                <Text style={styles.leaderboardTitle}>{t('hall.quizChampions')}</Text>
+                <Text style={styles.leaderboardSubtitle}>{t('hall.quizSubtitle')}</Text>
 
                 {quizResult && !quizSubmitted && (
                     <View style={styles.quizSubmitCard}>
@@ -281,12 +281,12 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
                 )}
 
                 <View style={styles.quizLbSection}>
-                    <Text style={styles.quizLbHeader}>Top Quiz Players</Text>
+                    <Text style={styles.quizLbHeader}>{t('hall.topQuizPlayers')}</Text>
                     {quizLbLoading ? (
                         <Text style={styles.loadingText}>Loading...</Text>
                     ) : quizLeaderboard.length === 0 ? (
                         <View style={styles.emptyContainer}>
-                            <Text style={styles.emptyMsg}>No entries yet. Complete the quiz to be first!</Text>
+                            <Text style={styles.emptyMsg}>{t('hall.noQuizEntries')}</Text>
                         </View>
                     ) : quizLeaderboard.map((item, idx) => (
                         <View key={idx} style={styles.rankingCard}>

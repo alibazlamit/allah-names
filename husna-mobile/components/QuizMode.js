@@ -141,6 +141,17 @@ const QuizMode = ({ isActive, onQuizComplete }) => {
   const [state, setState] = useState(freshState);
   const { questions, qIndex, lives, score, streak, lifeGained, selected, showResult, timeTaken, completedAll } = state;
 
+  // The persisted language loads async after mount, so questions built at mount
+  // can be in the wrong language. Rebuild them while the quiz is untouched.
+  useEffect(() => {
+    setState(s => {
+      if (s.qIndex === 0 && s.score === 0 && s.selected === null && !s.showResult) {
+        return { ...s, questions: buildQuestions(lang), startedAt: Date.now() };
+      }
+      return s;
+    });
+  }, [lang]);
+
   const shakeAnim = useRef(new Animated.Value(0)).current;
   const fadeAnim = useRef(new Animated.Value(1)).current;
 
