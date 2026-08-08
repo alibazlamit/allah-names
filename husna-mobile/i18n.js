@@ -13,6 +13,8 @@ const resources = {
                 quiz: 'Quiz',
             },
             learn: {
+                nameOfDay: 'Name of the Day',
+                dayOfCycle: 'Day {{n}} of 99',
                 title: 'Learn the 99 Names',
                 subtitle: 'Scroll through and reflect on their meanings.',
                 playNasheed: 'Play Nasheed',
@@ -129,6 +131,8 @@ const resources = {
                 quiz: 'اختبار',
             },
             learn: {
+                nameOfDay: 'اسم اليوم',
+                dayOfCycle: 'اليوم {{n}} من 99',
                 title: 'تعلّم أسماء الله الحسنى',
                 subtitle: 'تصفح وتأمل في معانيها.',
                 playNasheed: 'تشغيل النشيد',
@@ -245,6 +249,8 @@ const resources = {
                 quiz: 'Kviz',
             },
             learn: {
+                nameOfDay: 'Ime dana',
+                dayOfCycle: 'Dan {{n}} od 99',
                 title: 'Nauči 99 Allahovih Imena',
                 subtitle: 'Prelistaj i razmisli o njihovim značenjima.',
                 playNasheed: 'Pusti Ilahiju',
@@ -348,6 +354,8 @@ const resources = {
                 quiz: 'Test',
             },
             learn: {
+                nameOfDay: 'Günün İsmi',
+                dayOfCycle: 'Gün {{n}} / 99',
                 title: '99 İsmi Öğren',
                 subtitle: 'İsimler üzerinde düşünün ve anlamlarını keşfedin.',
                 playNasheed: 'İlahi Dinle',
@@ -451,6 +459,8 @@ const resources = {
                 quiz: 'کوئز',
             },
             learn: {
+                nameOfDay: 'آج کا نام',
+                dayOfCycle: 'دن {{n}} از 99',
                 title: '99 نام سیکھیں',
                 subtitle: 'ناموں پر غور کریں اور ان کے معنی دریافت کریں۔',
                 playNasheed: 'نعت سنیں',
@@ -554,6 +564,8 @@ const resources = {
                 quiz: 'Kuis',
             },
             learn: {
+                nameOfDay: 'Nama Hari Ini',
+                dayOfCycle: 'Hari {{n}} dari 99',
                 title: 'Pelajari 99 Nama',
                 subtitle: 'Renungkan dan pahami makna setiap nama.',
                 playNasheed: 'Putar Nasyid',
@@ -655,6 +667,8 @@ const resources = {
                 quiz: 'কুইজ',
             },
             learn: {
+                nameOfDay: 'আজকের নাম',
+                dayOfCycle: 'দিন {{n}} / 99',
                 title: '৯৯টি নাম শিখুন',
                 subtitle: 'নামগুলো নিয়ে ভাবুন এবং অর্থ বোঝার চেষ্টা করুন।',
                 playNasheed: 'নাশিদ শুনুন',
@@ -756,6 +770,8 @@ const resources = {
                 quiz: 'آزمون',
             },
             learn: {
+                nameOfDay: 'نام امروز',
+                dayOfCycle: 'روز {{n}} از 99',
                 title: 'یادگیری ۹۹ نام',
                 subtitle: 'در نام‌ها و معانی آن‌ها تامل کنید.',
                 playNasheed: 'پخش نشید',
@@ -857,6 +873,8 @@ const resources = {
                 quiz: 'Quiz',
             },
             learn: {
+                nameOfDay: 'Nom du jour',
+                dayOfCycle: 'Jour {{n}} sur 99',
                 title: 'Apprendre les 99 Noms',
                 subtitle: 'Parcourez et méditez sur leurs significations.',
                 playNasheed: 'Jouer Nasheed',
