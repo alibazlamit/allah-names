@@ -23,6 +23,12 @@
       "android": {
         "track": "internal",
         "releaseStatus": "completed"
+      },
+      "ios": {
+        "ascAppId": "6799417808",
+        "ascApiKeyPath": "C:/Users/aliba/.appstoreconnect/AuthKey_755PD6WNFV.p8",
+        "ascApiKeyId": "755PD6WNFV",
+        "ascApiKeyIssuerId": "2c104280-77e5-4b09-a694-5d8d16b73e20"
       }
     }
   }

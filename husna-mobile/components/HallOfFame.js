@@ -172,8 +172,8 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
             `🌟 I memorized all 99 Names of Allah (ﷻ)!`,
             name && country?.name ? `🏆 ${name} · ${country.name}` : null,
             timeStr ? `⏱️ Completed in ${timeStr}` : null,
-            ``, `Download Husna on the Play Store:`,
-            `https://play.google.com/store/apps/details?id=com.alibazlamit.husnamobile`,
+            ``, `Try Husna:`,
+            `https://allah-names.alibazlamit.com`,
         ].filter(Boolean);
         try { await Share.share({ message: lines.join('\n') }); } catch (e) { console.error(e); }
     };

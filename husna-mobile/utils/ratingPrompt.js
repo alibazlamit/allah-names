@@ -7,6 +7,10 @@ const COOLDOWN_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
 const MAX_ASKS = 5;
 const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.alibazlamit.husnamobile';
 const MARKET_URL = 'market://details?id=com.alibazlamit.husnamobile';
+const APP_STORE_ID = '6799417808';
+const APP_STORE_URL = APP_STORE_ID
+  ? `https://apps.apple.com/app/id${APP_STORE_ID}?action=write-review`
+  : null;
 
 let showPromptHandler = null;
 
@@ -54,6 +58,8 @@ export async function rateApp() {
   try {
     if (Platform.OS === 'web') {
       window.open(PLAY_STORE_URL, '_blank');
+    } else if (Platform.OS === 'ios') {
+      if (APP_STORE_URL) await Linking.openURL(APP_STORE_URL);
     } else {
       await Linking.openURL(MARKET_URL).catch(() => Linking.openURL(PLAY_STORE_URL));
     }
