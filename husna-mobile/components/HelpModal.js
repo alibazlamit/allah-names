@@ -42,7 +42,7 @@ const HelpModal = ({ visible, onClose }) => {
             <View style={styles.modalOverlay}>
                 <View style={[styles.modalContent, { height: height * 0.75 }]}>
                     <View style={styles.header}>
-                        <View>
+                        <View style={styles.headerText}>
                             <Text style={styles.title}>{t('onboarding.title')}</Text>
                             <Text style={styles.subtitle}>{t('onboarding.subtitle')}</Text>
                         </View>
@@ -106,6 +106,10 @@ const styles = StyleSheet.create({
         alignItems: 'flex-start',
         marginBottom: 20,
         flexShrink: 0,
+    },
+    headerText: {
+        flex: 1,
+        marginRight: 8,
     },
     closeHeaderBtn: {
         padding: 4,
