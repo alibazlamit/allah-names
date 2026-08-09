@@ -185,18 +185,18 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
                 <View style={styles.badgeContainer}>
                     <View style={styles.badgeCard}>
                         <View style={styles.badgeTopDecor} />
-                        <Text style={styles.badgeTitle}>Hafiz al-Asma</Text>
+                        <Text style={styles.badgeTitle}>{t('hall.certTitle')}</Text>
                         <Text style={styles.badgeName}>{name}</Text>
-                        <Text style={styles.badgeText}>Has successfully memorized the 99 Beautiful Names of Allah.</Text>
+                        <Text style={styles.badgeText}>{t('hall.certText')}</Text>
                         <View style={styles.badgeBottomRow}>
                             <Text style={styles.badgeDate}>{new Date().toLocaleDateString()}</Text>
-                            <Text style={styles.badgeCountry}>{country?.name || 'World'}</Text>
+                            <Text style={styles.badgeCountry}>{country?.name || t('hall.world')}</Text>
                         </View>
                         <View style={styles.badgeSeal}><Text style={styles.badgeSealText}>99</Text></View>
                     </View>
                 </View>
                 <TouchableOpacity style={styles.shareBtn} onPress={handleShare}>
-                    <Text style={styles.shareBtnText}>🔗  Share Achievement</Text>
+                    <Text style={styles.shareBtnText}>{t('hall.shareAchievement')}</Text>
                 </TouchableOpacity>
             </>
         );
@@ -210,14 +210,14 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
                 onPress={() => setSection('memorize')}
             >
                 <Ionicons name="grid-outline" size={15} color={section === 'memorize' ? '#121212' : '#b0b3b8'} />
-                <Text style={[styles.sectionBtnText, section === 'memorize' && styles.sectionBtnTextActive]}>Memorize</Text>
+                <Text style={[styles.sectionBtnText, section === 'memorize' && styles.sectionBtnTextActive]}>{t('navigation.memorize')}</Text>
             </TouchableOpacity>
             <TouchableOpacity
                 style={[styles.sectionBtn, section === 'quiz' && styles.sectionBtnActive]}
                 onPress={() => setSection('quiz')}
             >
                 <Ionicons name="bulb-outline" size={15} color={section === 'quiz' ? '#121212' : '#b0b3b8'} />
-                <Text style={[styles.sectionBtnText, section === 'quiz' && styles.sectionBtnTextActive]}>Quiz</Text>
+                <Text style={[styles.sectionBtnText, section === 'quiz' && styles.sectionBtnTextActive]}>{t('navigation.quiz')}</Text>
             </TouchableOpacity>
         </View>
     );
@@ -230,7 +230,7 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
                 <ScrollView contentContainerStyle={styles.oathScroll} showsVerticalScrollIndicator={false}>
                     <View style={styles.oathBadge}>
                         <Ionicons name="grid-outline" size={14} color="#d4af37" />
-                        <Text style={styles.oathBadgeText}>  Memorize Game — Hall of Fame</Text>
+                        <Text style={styles.oathBadgeText}>{'  '}{t('hall.oathBadge')}</Text>
                     </View>
                     <View style={styles.oathCard}>
                         <Text style={styles.oathTitle}>{t('hall.oathTitle')}</Text>
@@ -335,16 +335,16 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
                         <View style={styles.quizResultRow}>
                             <View style={styles.quizResultStat}>
                                 <Text style={styles.quizResultValue}>{quizResult.score}/99</Text>
-                                <Text style={styles.quizResultLabel}>Score</Text>
+                                <Text style={styles.quizResultLabel}>{t('hall.score')}</Text>
                             </View>
                             <View style={styles.quizResultDivider} />
                             <View style={styles.quizResultStat}>
                                 <Text style={styles.quizResultValue}>{formatTime(quizResult.timeTaken)}</Text>
-                                <Text style={styles.quizResultLabel}>Time</Text>
+                                <Text style={styles.quizResultLabel}>{t('hall.time')}</Text>
                             </View>
                         </View>
-                        <Text style={styles.quizSubmitTitle}>Enter the Hall of Fame</Text>
-                        <TextInput style={styles.input} placeholder="Your Name" placeholderTextColor="#888" value={quizName} onChangeText={setQuizName} />
+                        <Text style={styles.quizSubmitTitle}>{t('hall.enterHof')}</Text>
+                        <TextInput style={styles.input} placeholder={t('hall.namePlaceholder')} placeholderTextColor="#888" value={quizName} onChangeText={setQuizName} />
                         <TouchableOpacity style={styles.countryPickerContainer} onPress={() => setQuizPickerVisible(true)} activeOpacity={0.7}>
                             <CountryPicker withFilter withFlag withCountryNameButton withAlphaFilter={false} withCallingCode={false} withEmoji
                                 onSelect={(c) => { setQuizCountry(c); setQuizPickerVisible(false); }}
@@ -357,7 +357,7 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
                         </TouchableOpacity>
                         {!!quizError && <Text style={styles.errorMsg}>{quizError}</Text>}
                         <TouchableOpacity style={styles.submitBtn} onPress={handleQuizSubmit} disabled={quizLoading}>
-                            <Text style={styles.submitBtnText}>{quizLoading ? 'Submitting...' : 'Submit Score'}</Text>
+                            <Text style={styles.submitBtnText}>{quizLoading ? t('hall.submitting') : t('hall.submitScore')}</Text>
                         </TouchableOpacity>
                     </View>
                 )}
@@ -365,7 +365,7 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
                 {quizSubmitted && (
                     <View style={styles.quizSubmittedBanner}>
                         <Ionicons name="checkmark-circle" size={20} color="#34c759" />
-                        <Text style={styles.quizSubmittedText}>  Score submitted! See your ranking below.</Text>
+                        <Text style={styles.quizSubmittedText}>{'  '}{t('hall.scoreSubmitted')}</Text>
                     </View>
                 )}
 
@@ -373,7 +373,7 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
                 <View style={styles.quizLbSection}>
                     <Text style={styles.quizLbHeader}>{t('hall.topQuizPlayers')}</Text>
                     {quizLbLoading ? (
-                        <Text style={styles.loadingText}>Loading...</Text>
+                        <Text style={styles.loadingText}>{t('hall.loading')}</Text>
                     ) : quizLeaderboard.length === 0 ? (
                         <View style={styles.emptyContainer}>
                             <Text style={styles.emptyMsg}>{t('hall.noQuizEntries')}</Text>

@@ -106,7 +106,7 @@ const ResultScreen = ({ score, timeTaken, completedAll, onRestart, onEnterHoF })
         {onEnterHoF && score > 0 && (
           <TouchableOpacity style={styles.hofBtn} onPress={onEnterHoF}>
             <Ionicons name="trophy-outline" size={18} color="#121212" />
-            <Text style={styles.hofBtnText}>Enter Hall of Fame</Text>
+            <Text style={styles.hofBtnText}>{t('hall.enterHof')}</Text>
           </TouchableOpacity>
         )}
 

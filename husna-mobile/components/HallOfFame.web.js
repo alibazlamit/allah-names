@@ -160,13 +160,13 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
                 style={[styles.sectionBtn, section === 'memorize' && styles.sectionBtnActive]}
                 onPress={() => setSection('memorize')}
             >
-                <Text style={[styles.sectionBtnText, section === 'memorize' && styles.sectionBtnTextActive]}>Memorize</Text>
+                <Text style={[styles.sectionBtnText, section === 'memorize' && styles.sectionBtnTextActive]}>{t('navigation.memorize')}</Text>
             </TouchableOpacity>
             <TouchableOpacity
                 style={[styles.sectionBtn, section === 'quiz' && styles.sectionBtnActive]}
                 onPress={() => setSection('quiz')}
             >
-                <Text style={[styles.sectionBtnText, section === 'quiz' && styles.sectionBtnTextActive]}>Quiz</Text>
+                <Text style={[styles.sectionBtnText, section === 'quiz' && styles.sectionBtnTextActive]}>{t('navigation.quiz')}</Text>
             </TouchableOpacity>
         </View>
     );
@@ -252,38 +252,38 @@ const HallOfFame = ({ initialMode, timeTaken, onOathComplete, quizResult, initia
                         <View style={styles.quizResultRow}>
                             <View style={styles.quizResultStat}>
                                 <Text style={styles.quizResultValue}>{quizResult.score}/99</Text>
-                                <Text style={styles.quizResultLabel}>Score</Text>
+                                <Text style={styles.quizResultLabel}>{t('hall.score')}</Text>
                             </View>
                             <View style={styles.quizResultDivider} />
                             <View style={styles.quizResultStat}>
                                 <Text style={styles.quizResultValue}>{formatTime(quizResult.timeTaken)}</Text>
-                                <Text style={styles.quizResultLabel}>Time</Text>
+                                <Text style={styles.quizResultLabel}>{t('hall.time')}</Text>
                             </View>
                         </View>
-                        <Text style={styles.quizSubmitTitle}>Enter the Hall of Fame</Text>
-                        <TextInput style={styles.input} placeholder="Your Name" placeholderTextColor="#888" value={quizName} onChangeText={setQuizName} />
+                        <Text style={styles.quizSubmitTitle}>{t('hall.enterHof')}</Text>
+                        <TextInput style={styles.input} placeholder={t('hall.namePlaceholder')} placeholderTextColor="#888" value={quizName} onChangeText={setQuizName} />
                         <View style={styles.selectWrap}>
                             <Select options={countryOptions} value={quizCountry} onChange={setQuizCountry}
-                                placeholder="Select your country..." styles={selectStyles}
+                                placeholder={t('hall.selectCountry')} styles={selectStyles}
                                 menuPortalTarget={document.body} menuPlacement="auto" />
                         </View>
                         {!!quizError && <Text style={styles.errorMsg}>{quizError}</Text>}
                         <TouchableOpacity style={styles.submitBtn} onPress={handleQuizSubmit} disabled={quizLoading}>
-                            <Text style={styles.submitBtnText}>{quizLoading ? 'Submitting...' : 'Submit Score'}</Text>
+                            <Text style={styles.submitBtnText}>{quizLoading ? t('hall.submitting') : t('hall.submitScore')}</Text>
                         </TouchableOpacity>
                     </View>
                 )}
 
                 {quizSubmitted && (
                     <View style={styles.quizSubmittedBanner}>
-                        <Text style={styles.quizSubmittedText}>✓  Score submitted! See your ranking below.</Text>
+                        <Text style={styles.quizSubmittedText}>✓  {t('hall.scoreSubmitted')}</Text>
                     </View>
                 )}
 
                 <View style={styles.quizLbSection}>
                     <Text style={styles.quizLbHeader}>{t('hall.topQuizPlayers')}</Text>
                     {quizLbLoading ? (
-                        <Text style={styles.loadingText}>Loading...</Text>
+                        <Text style={styles.loadingText}>{t('hall.loading')}</Text>
                     ) : quizLeaderboard.length === 0 ? (
                         <View style={styles.emptyContainer}>
                             <Text style={styles.emptyMsg}>{t('hall.noQuizEntries')}</Text>
