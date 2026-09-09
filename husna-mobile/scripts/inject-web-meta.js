@@ -14,6 +14,8 @@ const path = require('path');
 const SITE = 'https://allah-names.alibazlamit.com';
 const PLAY_URL =
   'https://play.google.com/store/apps/details?id=com.alibazlamit.husnamobile';
+const APP_STORE_URL = 'https://apps.apple.com/app/id6799417808';
+const APP_STORE_ID = '6799417808';
 
 const TITLE = 'Husna — Learn & Memorize the 99 Names of Allah (Asma ul-Husna)';
 const DESCRIPTION =
@@ -51,12 +53,12 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'MobileApplication',
   name: 'Husna',
-  operatingSystem: 'Android, Web',
+  operatingSystem: 'Android, iOS, Web',
   applicationCategory: 'EducationApplication',
   description: DESCRIPTION,
   url: SITE,
-  downloadUrl: PLAY_URL,
-  inLanguage: ['en', 'ar', 'fr', 'tr', 'ur', 'id', 'ms', 'de', 'es'],
+  downloadUrl: [PLAY_URL, APP_STORE_URL],
+  inLanguage: ['en', 'ar', 'fr', 'tr', 'ur', 'id', 'bn', 'fa', 'bs'],
   image: `${SITE}/og-image.png`,
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   author: { '@type': 'Person', name: 'Ali Bazlamit' },
@@ -67,6 +69,7 @@ const meta = `
     <meta id="husna-seo-meta" name="description" content="${DESCRIPTION}" />
     <meta name="keywords" content="${KEYWORDS}" />
     <meta name="theme-color" content="#004d40" />
+    <meta name="apple-itunes-app" content="app-id=${APP_STORE_ID}" />
     <link rel="canonical" href="${SITE}/" />
     <link rel="icon" type="image/png" href="${SITE}/favicon.png?v=2" />
     <link rel="apple-touch-icon" href="${SITE}/apple-touch-icon.png" />
