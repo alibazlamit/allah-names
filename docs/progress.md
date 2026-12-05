@@ -9,7 +9,7 @@
 - [x] Project 6: UI redesign so all features fit (branch feature/p6-redesign)
 
 ## Current step
-All six projects are committed. Waiting for Ali: verify and sign adhkar and ayat (docs/VERIFY.md), device testing, push.
+All six projects are committed and signed off. Waiting for Ali: device testing, API deploy, push.
 
 ## Before every commit
 `cd husna-mobile && npm run precommit && npx expo export -p web --output-dir <temp dir>`

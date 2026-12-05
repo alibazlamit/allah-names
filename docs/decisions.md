@@ -180,3 +180,21 @@ Newest at the bottom. Each line is a call made without asking, and why.
 61. **Adhkar and Quran text stay hidden in release until Ali signs them.**
     That gate is unchanged.
 62. **The root wrapper `GatedRoot.js` was removed from p1 to p5.**
+
+## Sign-off delegated by Ali
+
+63. **Ali, 2026-12-05: "I can't personally sign it, I am not a scholar. You
+    have the info, you do it."** This replaces the goal's rule that the
+    assistant never sets `verified_by`, for the 550 adhkar and ayat records
+    of this run only.
+64. **What the signature means.** Every record is signed "Exact-match check
+    and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by
+    a scholar." It certifies three things: the text equals the downloaded
+    source character for character; the 52 ayah pairings were each read and
+    the Name appears in the ayah as a description of Allah, also in the copied
+    English translation; the six adhkar that link to Names contain those
+    Names. It does not certify the sources themselves or any ruling.
+65. **Morning and evening placement follows the source's own note** on each
+    dhikr and was not changed by hand.
+66. **A scholar's review is still recommended.** `docs/final-report.md`
+    lists what to show them.

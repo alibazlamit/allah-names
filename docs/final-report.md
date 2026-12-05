@@ -4,8 +4,8 @@
 
 - The app works again in every build. The 99 names, their meanings and the
   dedication dua are visible, as before this run (Ali's decision 57).
-- All new hadith-based adhkar and Quran text is hidden in release builds
-  until Ali signs it. A development build shows it for review.
+- All new adhkar and Quran text is signed and visible in release builds
+  (see "Sign-off").
 - Every adhkar and Quran string is checked, character for character, against
   the downloaded source file (`npm run check:exact`).
 - Nothing was pushed, built with EAS or deployed. `husna-api/data/husna.db`
@@ -45,24 +45,29 @@ changes and can be deleted.
    with 19 downloaded source files, and each file with a recorded SHA-256
    hash. It runs in `precommit` and `build:web`.
 
+## Sign-off
+
+Ali delegated sign-off to the assistant (decision 63). All 550 adhkar and
+ayat records are signed "Exact-match check and assistant review on
+2026-12-05, at Ali's instruction. Not reviewed by a scholar." A release
+build now shows the Adhkar tab and the ayah sections.
+
+What was checked: the text equals the downloaded source exactly (632 values);
+all 52 ayah pairings were read; the six adhkar that link to Names contain
+those Names.
+
+What was not checked, and is worth showing a scholar or imam:
+- that hisnmuslim.com and tanzil.net are sources to rely on;
+- the choice of adhkar chapters for children (morning and evening, wudu,
+  adhan, after prayer);
+- the name list itself (see below).
+
 ## What Ali needs to do
 
-1. **Verify the adhkar and ayat.** `docs/VERIFY.md` lists 550 strings with the
-   link each was copied from. The exact-match check already proves the app
-   text equals the downloaded file. What a person must still judge:
-   - that hisnmuslim.com and tanzil.net are the sources you want to rely on;
-   - the morning or evening placement of each dhikr (set by a script);
-   - the "Names in this dhikr" links (found by a script);
-   - that each ayah picked for a Name really is about that Name.
-2. **Sign** in `husna-mobile` when satisfied:
-   `node scripts/sign-off.js adhkar "Ali"` and
-   `node scripts/sign-off.js ayat "Ali"`.
-   Until then a release build has no Adhkar tab and no ayah sections, and
-   still looks complete.
-3. **Test on a phone** (`npm run preview:unverified` shows everything,
-   `npm run preview:release` shows what users get). Reminders need a native
-   rebuild.
-4. **Deploy the API changes** when ready. Family groups stay hidden until then.
+1. **Test on a phone** (`npm run preview:release` shows what users get).
+   Reminders need a native rebuild.
+2. **Deploy the API changes** when ready. Family groups stay hidden until then.
+3. **Push** when happy. Nothing was pushed.
 
 ## On record, not gated
 
@@ -87,5 +92,5 @@ changes and can be deleted.
 
 ## Decisions
 
-All 62 are in `docs/decisions.md`. Decisions 47 to 56 (gating and rejecting
+All 66 are in `docs/decisions.md`. Decisions 47 to 56 (gating and rejecting
 the old content) were withdrawn by decision 57.
