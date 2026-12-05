@@ -7,7 +7,7 @@ import records from './data/legacyRecords.json';
 import { canShow } from './utils/contentGate';
 import { SHOW_UNVERIFIED } from './utils/showUnverified';
 
-const ALL_SIGNED = records.items.every(r => canShow(r.source, SHOW_UNVERIFIED));
+const ALL_SIGNED = records.items.every(r => !r.rejected && canShow(r.source, SHOW_UNVERIFIED));
 
 const Awaiting = () => {
   const { t } = useTranslation();

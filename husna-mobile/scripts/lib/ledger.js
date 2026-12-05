@@ -42,19 +42,13 @@ function recordsOf(file) {
   return collectRecords(json.items, 'items', []);
 }
 
-// Ali's decision of 2026-12-05: the 99-name list keeps its Daif grading on record
-// and is shown only once he signs it. No other weak hadith is allowed.
-function isNamesListException(src) {
-  return src.grading_exception === 'names-list' && src.source_id === 'tirmidhi' && src.reference === '3507';
-}
-
 function validateSource(src, sources) {
   const problems = [];
   if (!isSourced(src)) problems.push('missing source_id, reference or copied_from');
   else {
     const def = sources[src.source_id];
     if (!def) problems.push(`unknown source_id "${src.source_id}"`);
-    else if (def.type === 'hadith' && !gradeAccepted(src.grading) && !isNamesListException(src)) {
+    else if (def.type === 'hadith' && !gradeAccepted(src.grading)) {
       problems.push(`hadith grading "${src.grading || ''}" is not sahih or hasan`);
     }
   }
