@@ -21,11 +21,12 @@ function build(previous = []) {
     const id = `name-${n.id}`;
     items.push({
       id, group: 'names', name_id: n.id, arabic: n.arabic, transliteration: n.transliteration,
+      rejected: 'The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.',
       ...(absent.has(n.id) ? { note: 'Not found in the fetched hadith text by exact spelling. See sources/names-audit.json.' } : {}),
       source: {
         source_id: 'tirmidhi', reference: '3507',
-        grading: 'Daif (Al-Albani, Ahmad Shakir, Zubair Ali Zai)', grading_exception: 'names-list',
-        copied_from: TIRMIDHI_URL, verified_by: keep(id, n.arabic),
+        grading: 'Daif (Al-Albani, Ahmad Shakir, Zubair Ali Zai)',
+        copied_from: TIRMIDHI_URL, verified_by: '',
       },
     });
   }

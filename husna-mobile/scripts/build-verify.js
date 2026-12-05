@@ -16,8 +16,15 @@ const lines = [
 
 const clip = s => (s.length > 220 ? s.slice(0, 220) + '...' : s).replace(/\s+/g, ' ');
 let pending = 0;
+const rejectedLines = [];
 for (const entry of ledger.files.filter(f => f.kind === 'items')) {
-  const all = recordsOf(entry.path).filter(r => r.node.source && !r.node.source.verified_by);
+  const everything = recordsOf(entry.path);
+  const dropped = everything.filter(r => r.node.rejected);
+  if (dropped.length) {
+    const s = dropped[0].node.source;
+    rejectedLines.push(`- ${entry.path}, group "${dropped[0].node.group}": ${dropped.length} strings. Source on record: ${sources[s.source_id]?.title || s.source_id} ${s.reference} (${s.grading}). ${dropped[0].node.rejected}`);
+  }
+  const all = everything.filter(r => !r.node.rejected && r.node.source && !r.node.source.verified_by);
   if (!all.length) continue;
   lines.push(`## ${entry.path}`, '', entry.what || '', '');
   const groups = new Map();
@@ -46,6 +53,7 @@ for (const entry of ledger.files.filter(f => f.kind === 'items')) {
   lines.push('');
 }
 
+if (rejectedLines.length) lines.push('## Rejected: never shown, cannot be signed', '', ...rejectedLines, '');
 lines.splice(3, 0, `**${pending} strings are waiting.** Whole files can be signed with \`node scripts/sign-off.js adhkar "Your Name"\` or \`... ayat ...\`.`, '');
 const out = path.join(ROOT, '..', 'docs', 'VERIFY.md');
 fs.writeFileSync(out, lines.join('\n') + '\n');
