@@ -14,23 +14,24 @@ const lines = [
   '',
 ];
 
-const legacy = ledger.files.filter(f => f.kind === 'legacy' && !f.source?.verified_by);
-if (legacy.length) {
-  lines.push('## Legacy content (shown in the app today, never verified)', '');
-  for (const f of legacy) {
-    lines.push(`### ${f.path}`, '', `- What: ${f.what}`,
-      `- Source: ${sources[f.source.source_id]?.title || f.source.source_id} ${f.source.reference}`,
-      `- Grading: ${f.source.grading || 'n/a'}`, `- Copied from: ${f.source.copied_from}`,
-      `- Note: ${f.note || ''}`, '');
-  }
-}
-
 const clip = s => (s.length > 220 ? s.slice(0, 220) + '...' : s).replace(/\s+/g, ' ');
 let pending = 0;
 for (const entry of ledger.files.filter(f => f.kind === 'items')) {
-  const rows = recordsOf(entry.path).filter(r => r.node.source && !r.node.source.verified_by);
-  if (!rows.length) continue;
+  const all = recordsOf(entry.path).filter(r => r.node.source && !r.node.source.verified_by);
+  if (!all.length) continue;
   lines.push(`## ${entry.path}`, '', entry.what || '', '');
+  const groups = new Map();
+  all.filter(r => r.node.group).forEach(r => groups.set(r.node.group, [...(groups.get(r.node.group) || []), r]));
+  for (const [group, list] of groups) {
+    pending += list.length;
+    const s = list[0].node.source;
+    lines.push(`### Group \`${group}\`: ${list.length} strings`, '',
+      `- Source: ${sources[s.source_id]?.title || s.source_id} ${s.reference}${s.grading ? ` (${s.grading})` : ''}`,
+      `- Copied from: ${s.copied_from}`);
+    list.filter(r => r.node.note).forEach(r => lines.push(`- Note on \`${r.node.id}\`: ${r.node.note}`));
+    lines.push(`- Sign after checking: \`node scripts/sign-off.js ${group} "Your Name"\``, '');
+  }
+  const rows = all.filter(r => !r.node.group);
   for (const { trail, node } of rows) {
     pending++;
     const s = node.source;
@@ -45,7 +46,7 @@ for (const entry of ledger.files.filter(f => f.kind === 'items')) {
   lines.push('');
 }
 
-lines.splice(3, 0, `**${pending} sourced strings and ${legacy.length} legacy files are waiting.**`, '');
+lines.splice(3, 0, `**${pending} strings are waiting.** Whole files can be signed with \`node scripts/sign-off.js adhkar "Your Name"\` or \`... ayat ...\`.`, '');
 const out = path.join(ROOT, '..', 'docs', 'VERIFY.md');
 fs.writeFileSync(out, lines.join('\n') + '\n');
-console.log(`Wrote ${out}: ${pending} strings, ${legacy.length} legacy files`);
+console.log(`Wrote ${out}: ${pending} strings`);
