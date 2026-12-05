@@ -19,9 +19,9 @@ for (const entry of ledger.files) {
     continue;
   }
   if (entry.kind === 'meta') continue;
-  if (entry.kind === 'gated') {
+  if (entry.kind === 'legacy') {
     gated++;
-    if (entry.records !== 'data/legacyRecords.json') errors.push(`${entry.path}: gated file must point to data/legacyRecords.json`);
+    if (!entry.decision) errors.push(`${entry.path}: legacy file without Ali's recorded decision`);
     continue;
   }
   if (entry.kind !== 'items') {
@@ -62,7 +62,7 @@ for (const file of codeFiles) {
 }
 
 console.log(`Sourced records: ${sourced} (verified ${verified}, awaiting review ${sourced - verified})`);
-console.log(`Older files gated through per-string records: ${gated}`);
+console.log(`Legacy files kept visible by Ali's decision: ${gated}`);
 console.log(`Rejected records that are never shown: ${rejected}`);
 if (errors.length) {
   console.error(`\nFAILED: ${errors.length} problem(s)`);

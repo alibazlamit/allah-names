@@ -1,0 +1,21 @@
+{
+  "hisn/ar-15.json": "752e4bef593360487fe815e586994dea5aefe66ac2be8d74fbb18d280488d20c",
+  "hisn/ar-25.json": "040c2f2fa06aa0b92b5e661598dc4b458d8fda116b62d1a66dba8c79d3018cd8",
+  "hisn/ar-27.json": "f7a572a1bcaa0f8ecfb7ce8176b7554d7f1cdab56ccc1dc901d4ba9688269497",
+  "hisn/ar-8.json": "240d8a5cb80cace5dbf468e537f5d3112925cba81f67eedbaffad6669b8e8a0b",
+  "hisn/ar-9.json": "c272a4d278a2bc535e07f2e5b8f85fe2394da46dc59baaa6d0bb3b12f72f1acb",
+  "hisn/en-15.json": "d3c41651b120cc2a4fff361ed3481267eef5635be42c5eb5faa7553a9ca4ff03",
+  "hisn/en-25.json": "e24145140d5258d3dbafd6ba2ebe794440fb5d7b6bc98b3a5410302c168b0e7e",
+  "hisn/en-27.json": "c16bdb4ce666d84048f64b06f975596e6bf67b55d9c0cb2a22b5f2bbe1d4e832",
+  "hisn/en-8.json": "a7c4aded620fb92047cb963881ae9edb4d34851229eb49001dd6e2566a425ed8",
+  "hisn/en-9.json": "ae432c275c4ffc9afff5efdebea67371affa00bca3f146db2876f7199224b029",
+  "quran/tanzil-uthmani.txt": "bf4f57b968d03f4131c070b1e285da9be0e0a108a21c910e872801ca273312c8",
+  "quran/trans-bn.bengali.txt": "175697eaa9b0106bb96ecb388ff145f02a9bceb82e70e2ec879cc227b8bc0a1a",
+  "quran/trans-bs.korkut.txt": "39d6375db45f1e12f8d9ea260dcb1fb594936c236dd564e2870c684366565974",
+  "quran/trans-en.sahih.txt": "a1778a1a56695d9b59ae910809ec46d9f4a55f05961de51cd56e6ebcf9040883",
+  "quran/trans-fa.makarem.txt": "62925b6a3412309914cc3329089e70ba75339a6a76ef560fdbe0354a021ba97b",
+  "quran/trans-fr.hamidullah.txt": "9834cfcd14b506a6c0223d86ac259e896f2bfb44c0823d83d827c27ffea57f03",
+  "quran/trans-id.indonesian.txt": "70428e875c50c3c42d3829654d2bd386e146f0fa68cc20c34fdd4ea3b53e21a8",
+  "quran/trans-tr.diyanet.txt": "a9be7b4f291d8cf6f72dbd22dbc4b58f4716c137e56dbdc562aee3fc8c4bc4af",
+  "quran/trans-ur.jalandhry.txt": "c7e982b49b5e6f275559985caaf24f5e0136950f73f50f1a6c6f6a5281617c6a"
+}
