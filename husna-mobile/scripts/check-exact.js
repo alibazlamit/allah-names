@@ -51,7 +51,18 @@ if (adhkar) {
     }
     return qmaps[lang];
   };
-  const r = checkAdhkar(adhkar, rowsFor, bookFor, quranFor);
+  const machines = {};
+  const machineFor = lang => {
+    if (!(lang in machines)) {
+      const file = path.join(ROOT, 'sources', 'machine', lang + '.json');
+      const review = path.join(ROOT, 'sources', 'machine', 'review.json');
+      machines[lang] = fs.existsSync(file) && fs.existsSync(review)
+        ? { ...JSON.parse(fs.readFileSync(file, 'utf8')), rejected: JSON.parse(fs.readFileSync(review, 'utf8')).rejected[lang] }
+        : null;
+    }
+    return machines[lang];
+  };
+  const r = checkAdhkar(adhkar, rowsFor, bookFor, quranFor, machineFor);
   errors.push(...r.problems);
   compared += r.compared;
 }

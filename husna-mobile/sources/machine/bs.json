@@ -1,0 +1,68 @@
+{
+  "service": "Google Translate",
+  "endpoint": "https://translate.googleapis.com/translate_a/single",
+  "from": "en",
+  "to": "bs",
+  "items": {
+    "13": {
+      "source_text": "(I bear witness that none has the right to be worshipped except Allah, alone without partner, and I bear witness that Muhammad is His slave and Messenger.)",
+      "text": "(Svjedočim da niko nema pravo na obožavanje osim Allaha, sam bez partnera, i svjedočim da je Muhamed Njegov rob i Poslanik.)",
+      "fetched": "2026-12-05"
+    },
+    "22": {
+      "source_text": "‘One repeats just as the mu-aththin (one who calls to prayer) says, except when he says: Hayya AAalas-salah (or) hayya AAalal-falah ‘come to prayer, come to success’ instead, one should say: La hawla wala quwwata illa billah. ‘There is no might nor power except with Allah.’",
+      "text": "Ponavlja se baš kao što kaže mu-athhin (onaj koji poziva na namaz), osim kada kaže: Hayya AAalas-salah (ili) hayya AAalal-falah 'dođi na namaz, dođi do uspjeha', umjesto toga treba reći: La hawla wala quwwata illa billah. ‘Nema moći ni moći osim kod Allaha.’",
+      "fetched": "2026-12-05"
+    },
+    "24": {
+      "source_text": "‘One should then send prayers on the Prophet (sal-Allaahu 'alayhe wa sallam) after answering the call of the mu.adhdhin’.",
+      "text": "'Potom treba uputiti dovu Poslaniku (sal-Allahu alejhe ve sellem) nakon što se odgovori na poziv mu.azhina'.",
+      "fetched": "2026-12-05"
+    },
+    "25": {
+      "source_text": "‘O Allah, Owner of this perfect call and Owner of this prayer to be performed, bestow upon Muhammad al-waseelah and al-fadeelah and send him upon a praised platform which You have promised him.  Verily, You never fail in Your promise.’al-waseelah: A station in paradise.al-fadeelah: A rank above the rest of creation.praised platform: One in which all of creation will praise him on, in order to bring about the account quickly and be relieved from the lengthy standing or the role of intercession.",
+      "text": "O Allahu, Vlasnik ovog savršenog poziva i Vlasnik ove molitve koju treba klanjati, daj Muhammedu al-waseelah i al-fadeelah i pošalji ga na hvaljenu platformu koju si mu obećao.  Zaista, Ti nikada ne iznevjeriš u svom obećanju.’al-waseelah: Stanica u raju.al-fadeelah: Rang iznad ostatka stvorenja.pohvaljena platforma: Onaj na kojem će ga cijelo stvorenje hvaliti, kako bi brzo izvršio račun i bio oslobođen dugog stajanja ili uloge posredovanja.",
+      "fetched": "2026-12-05"
+    },
+    "77": {
+      "source_text": "‘We have reached the morning and at this very time unto Allaah, belongs all sovereignty , and all praise is for Allaah. None has the right to be worshipped except Allaah, alone, without any partner, to Him belong all sovereignty and praise and He is over all things omnipotent. My Lord, I ask You for the good of this day and the good of what follows it and I take refuge in You from the evil of this day and the evil of what follows it . My Lord, I take refuge in You from laziness and senility. My Lord, I take refuge in You from torment in the Fire and punishment in the grave.’",
+      "text": "“Došli smo do jutra i upravo u ovo vrijeme Allahu pripada sva vlast i sva je hvala Allahu. Niko nema pravo da bude obožavan osim Allaha, jedinog, bez ikakvog partnera, Njemu pripada sva vlast i hvala i On je nad svime svemoguć. Gospodaru moj, molim Te za dobro ovog dana i za ono što slijedi i utječem Ti se od zla ovoga dana i zla onoga što slijedi. Gospodaru moj, utječem Ti se od lijenosti i senilnosti. Gospodaru moj, utječem Ti se od muke u vatri i kazne u kaburu.’",
+      "fetched": "2026-12-05"
+    },
+    "80": {
+      "source_text": "(O Allah, verily I have reached the morning and call on You, the bearers of Your throne, Your angles, and all of Your creation to witness that You are Allah, none has the right to be worshipped except You, alone, without partner and that Muhammad is Your Servant and Messenger.) (four times in the morning & evening)(Note: for the evening, one reads (amsaytu) instead of (asbahtu).)",
+      "text": "(O Allahu, zaista sam došao do jutra i pozivam Te, nosioce Tvoga prijestolja, Tvojih uglova i sve tvoje kreacije da svjedočiš da si Ti Allah, niko nema pravo da bude obožavan osim Tebe, sam, bez partnera i da je Muhammed Tvoj rob i poslanik.) (četiri puta ujutro i uveče) (Napomena: umjesto toga čitaj setusama uveče).",
+      "fetched": "2026-12-05"
+    },
+    "86": {
+      "source_text": "(In the name of Allah with whose name nothing is harmed on earth nor in the heavens and He is The All-Seeing, The All-Knowing.’(three times))",
+      "text": "(U ime Allaha čijim imenom se ništa ne povrijedi ni na Zemlji ni na nebesima, a On je Svevideći, Sveznajući.’(tri puta))",
+      "fetched": "2026-12-05"
+    },
+    "90": {
+      "source_text": "(We rise upon the fitrah of Islam, and the word of pure faith, and upon the religion of our Prophet Muhammad  and the religion of our forefather Ibraheem, who was a Muslim and of true faith and was not of those who associate others with Allah.)(fitrah: the religion of Islam, the way of Ibraheem u.)(Note: for the evening, one reads amsayna instead of asbahna.)",
+      "text": "(Mi se dižemo na fitru islama, i riječ čiste vjere, i na vjeru našeg proroka Muhameda i vjeru našeg praoca Ibrahima, koji je bio musliman i istinske vjere i nije bio od onih koji druge pridružuju Allahu.) (fitra: vjera islama, put Ibrahima, umjesto toga čitaj ibrahima, umjesto toga čitaj u.) asbahna.)",
+      "fetched": "2026-12-05"
+    },
+    "92": {
+      "source_text": "(None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise, and He is over all things omnipotent.)( [ten times or once if lazy])",
+      "text": "(Niko nema pravo da bude obožavan osim Allaha, jedinog, bez partnera, Njemu pripada sva vlast i hvala, i On je nad svim stvarima svemoguć.) ([deset puta ili jednom ako je lijen])",
+      "fetched": "2026-12-05"
+    },
+    "95": {
+      "source_text": "(O Allah, I ask You for knowledge which is beneficial and sustenance which is good, and deeds which are acceptable.)",
+      "text": "(O Allahu, tražim od Tebe znanje koje je korisno i hranu koja je dobra, i djela koja su prihvatljiva.)",
+      "fetched": "2026-12-05"
+    },
+    "96": {
+      "source_text": "‘I seek Allaah’s forgiveness and I turn to Him in repentance.’ [one hundred times a day]",
+      "text": "‘Tražim od Allaha oprost i obraćam se Njemu u pokajanju.’ [sto puta dnevno]",
+      "fetched": "2026-12-05"
+    },
+    "98": {
+      "source_text": "‘O Allaah, send prayers and peace upon our Prophet Muhammad.’ [ten times]",
+      "text": "‘O Allahu, uputi dove i mir našem Poslaniku Muhammedu.’ [deset puta]",
+      "fetched": "2026-12-05"
+    }
+  }
+}

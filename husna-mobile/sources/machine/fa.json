@@ -1,0 +1,78 @@
+{
+  "service": "Google Translate",
+  "endpoint": "https://translate.googleapis.com/translate_a/single",
+  "from": "en",
+  "to": "fa",
+  "items": {
+    "22": {
+      "source_text": "‘One repeats just as the mu-aththin (one who calls to prayer) says, except when he says: Hayya AAalas-salah (or) hayya AAalal-falah ‘come to prayer, come to success’ instead, one should say: La hawla wala quwwata illa billah. ‘There is no might nor power except with Allah.’",
+      "text": "همان‌طور که اذان‌دهنده می‌گوید، تکرار می‌کند، مگر اینکه بگوید: «حیا الصلاة» یا «حیا اعلی‌الفلاح» «بیا به نماز بیا توفیق»، باید بگوید: لا حولا ولا قوت الا بالله. «لا حول و قوه الا بالله».",
+      "fetched": "2026-12-05"
+    },
+    "23": {
+      "source_text": "Immediately following the declaration of faith called by the mu-aththin, one says:‘And I too bear witness that none has the right to be worshipped except Allah, alone, without partner, and that Muhammad is His salve and Messenger.  I am pleased with Allah as a Lord, and Muhammad as a Messenger and Islam as a religion.’",
+      "text": "بلافاصله پس از اعلام ایمانی که مؤثین خوانده می‌گوید: «و من نیز شهادت می‌دهم که جز خدای یگانه و بی شریک، حق پرستش نیست و محمد نجات و فرستاده اوست».  من از خداوند به عنوان پروردگار و محمد به عنوان رسول و اسلام به عنوان دین راضی هستم.",
+      "fetched": "2026-12-05"
+    },
+    "24": {
+      "source_text": "‘One should then send prayers on the Prophet (sal-Allaahu 'alayhe wa sallam) after answering the call of the mu.adhdhin’.",
+      "text": "پس از اجابت دعای مذذّبین باید بر پیامبر صلی الله علیه و آله صلوات فرستاد.",
+      "fetched": "2026-12-05"
+    },
+    "25": {
+      "source_text": "‘O Allah, Owner of this perfect call and Owner of this prayer to be performed, bestow upon Muhammad al-waseelah and al-fadeelah and send him upon a praised platform which You have promised him.  Verily, You never fail in Your promise.’al-waseelah: A station in paradise.al-fadeelah: A rank above the rest of creation.praised platform: One in which all of creation will praise him on, in order to bring about the account quickly and be relieved from the lengthy standing or the role of intercession.",
+      "text": "«خدایا صاحب این دعوت کامل و صاحب این دعا، بر محمد وصیله و فضیله عطا کن و او را بر سکوی ستوده‌ای که به او وعده داده‌ای بفرست.  تو هرگز در وعده خود کوتاه نمی آیی.الوسیله: جایگاهی در بهشت.الفضیله: مرتبه ای بالاتر از بقیه آفرینش.سکوی ستایش شده: جایگاهی که همه خلق بر آن ستایش می کنند تا حساب را به سرعت انجام دهد و از قیام طولانی یا شفاعت رهایی یابد.",
+      "fetched": "2026-12-05"
+    },
+    "69": {
+      "source_text": "(How perfect Allah is, all praise is for Allah, and Allah is the greatest.(thirty-three times) (None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise and He is over all things omnipotent.))",
+      "text": "(چقدر خدا کامل است، همه حمد و ستایش مخصوص خداست و الله اکبر است. (سی و سه مرتبه) (هیچ کس را حق پرستش نیست مگر خدای یکتا و بی شریک، فرمانروایی و حمد از آن اوست و او بر هر چیزی تواناست).",
+      "fetched": "2026-12-05"
+    },
+    "77": {
+      "source_text": "‘We have reached the morning and at this very time unto Allaah, belongs all sovereignty , and all praise is for Allaah. None has the right to be worshipped except Allaah, alone, without any partner, to Him belong all sovereignty and praise and He is over all things omnipotent. My Lord, I ask You for the good of this day and the good of what follows it and I take refuge in You from the evil of this day and the evil of what follows it . My Lord, I take refuge in You from laziness and senility. My Lord, I take refuge in You from torment in the Fire and punishment in the grave.’",
+      "text": "«ما به صبح رسیده‌ایم و در این وقت، همه فرمانروایی از آن خداست و حمد و ستایش مخصوص خداست. هیچ کس جز خدا حق پرستش ندارد، یکتا و بدون شریک، حکومت و ستایش از آن اوست و او بر هر چیزی تواناست. پروردگارا من از تو خیر این روز و خیر آن چه را که در پی آن است می خواهم و از شر امروز و بدی های آن روز به تو پناه می برم. پروردگارا از تنبلی و پیری به تو پناه می برم. پروردگارا، از عذاب در آتش و عذاب در قبر به تو پناه می برم.",
+      "fetched": "2026-12-05"
+    },
+    "79": {
+      "source_text": "(O Allah, You are my Lord, none has the right to be worshipped except You, You created me and I am Your servant and I abide to Your covenant and promise as best I can, I take refuge in You from the evil of which I have committed.  I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for verily none can forgive sin except You.)",
+      "text": "(خداوندا، تو پروردگار من هستی، هیچ کس جز تو حق پرستش را ندارد، تو مرا آفریدی و من بنده تو هستم و به عهد و عهد تو تا جایی که می توانم پایبندم، از شرّی که مرتکب شده ام به تو پناه می برم، نعمت تو را بر خود تصدیق می کنم و گناهم را تصدیق می کنم، پس جز اینکه گناهم را نبخشی.)",
+      "fetched": "2026-12-05"
+    },
+    "80": {
+      "source_text": "(O Allah, verily I have reached the morning and call on You, the bearers of Your throne, Your angles, and all of Your creation to witness that You are Allah, none has the right to be worshipped except You, alone, without partner and that Muhammad is Your Servant and Messenger.) (four times in the morning & evening)(Note: for the evening, one reads (amsaytu) instead of (asbahtu).)",
+      "text": "(خدایا من به صبح رسیدم و تو را که صاحبان عرش و زوایا و همه خلقت هستی می‌خوانم تا شهادت بدهی که تو خدایی، هیچ کس جز تو یگانه و بی شریک حق پرستش ندارد و محمد بنده و فرستاده توست.) (چهار بار صبح و شام)",
+      "fetched": "2026-12-05"
+    },
+    "83": {
+      "source_text": "Allah is Sufficient for me, none has the right to be worshipped except Him, upon Him I rely and He is Lord of the exalted throne.’ (Recite seven times in Arabic.)",
+      "text": "خداوند من را بس است و جز او حق پرستش را ندارد، بر او توکل کردم و او پروردگار عرش بلند است.» (هفت مرتبه به زبان عربی بخوان).",
+      "fetched": "2026-12-05"
+    },
+    "87": {
+      "source_text": "(I am pleased with Allah as a Lord, and Islam as a religion and Muhammad  as a Prophet.’(three times))",
+      "text": "(من از خداوند به عنوان پروردگار و اسلام به عنوان دین و محمد به عنوان پیامبر راضی هستم.» (سه بار)",
+      "fetched": "2026-12-05"
+    },
+    "90": {
+      "source_text": "(We rise upon the fitrah of Islam, and the word of pure faith, and upon the religion of our Prophet Muhammad  and the religion of our forefather Ibraheem, who was a Muslim and of true faith and was not of those who associate others with Allah.)(fitrah: the religion of Islam, the way of Ibraheem u.)(Note: for the evening, one reads amsayna instead of asbahna.)",
+      "text": "(ما بر فطره اسلام و كلام ايمان خالص و بر دين پيامبرمان محمّد و دين جدمان ابراهيم قيام مي كنيم كه مسلمان و با ايمان حقيقي بود و از شريكان خدا نبود.) (فطره: دين اسلام، راه ابراهيم )",
+      "fetched": "2026-12-05"
+    },
+    "94": {
+      "source_text": "(How perfect Allah is and I praise Him by the number of His creation and His pleasure, and by the weight of His throne, and the ink of His words.)(three times)",
+      "text": "(چقدر خدا کامل است و او را به تعداد خلقت و رضای او و سنگینی عرش و مرکب کلماتش ستایش می کنم) (سه مرتبه)",
+      "fetched": "2026-12-05"
+    },
+    "97": {
+      "source_text": "(I take refuge in Allah’s perfect words from the evil He has created.)(three times in the evening)",
+      "text": "(از شری که آفریده به کلام کامل خداوند پناه می برم.) (سه بار در شب)",
+      "fetched": "2026-12-05"
+    },
+    "98": {
+      "source_text": "‘O Allaah, send prayers and peace upon our Prophet Muhammad.’ [ten times]",
+      "text": "«خدایا بر پیامبر ما محمد صلوات فرست.» [ده بار]",
+      "fetched": "2026-12-05"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "service": "Google Translate",
+  "endpoint": "https://translate.googleapis.com/translate_a/single",
+  "from": "en",
+  "to": "tr",
+  "items": {
+    "13": {
+      "source_text": "(I bear witness that none has the right to be worshipped except Allah, alone without partner, and I bear witness that Muhammad is His slave and Messenger.)",
+      "text": "(Tek ve ortağı olmayan Allah'tan başka ibadete layık ilah olmadığına ve Muhammed'in O'nun kulu ve elçisi olduğuna şahitlik ederim.)",
+      "fetched": "2026-12-05"
+    },
+    "22": {
+      "source_text": "‘One repeats just as the mu-aththin (one who calls to prayer) says, except when he says: Hayya AAalas-salah (or) hayya AAalal-falah ‘come to prayer, come to success’ instead, one should say: La hawla wala quwwata illa billah. ‘There is no might nor power except with Allah.’",
+      "text": "\"Müessîn'in (namaza çağıran) söylediği gibi tekrarlanır, ancak Hayya a'ales-salah (veya) hayya aalel-felah 'haydi namaza, haydi başarıya' dediğinde, onun yerine: La havle vela kuvvete illa billah demelidir. ‘Allah’tan başka güç ve kuvvet yoktur.’",
+      "fetched": "2026-12-05"
+    },
+    "66": {
+      "source_text": "(I ask Allah for forgiveness.(three times) (O Allah, You are As-Salam and from You is all peace, blessed are You, O Possessor of majesty and honour.) (AS-Salam: The One Who is free from all defects and deficiencies.))",
+      "text": "(Allah'tan mağfiret dilerim.(Üç defa) (Ya Allah, Sen Es-Selâm'sın ve selâm Sendendir, ne mübareksin, Ey azamet ve ikram sahibi.) (Es-Selâm: Her türlü kusur ve noksanlıktan münezzeh olan.)",
+      "fetched": "2026-12-05"
+    },
+    "79": {
+      "source_text": "(O Allah, You are my Lord, none has the right to be worshipped except You, You created me and I am Your servant and I abide to Your covenant and promise as best I can, I take refuge in You from the evil of which I have committed.  I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for verily none can forgive sin except You.)",
+      "text": "(Allahım, Sen benim Rabbimsin, Senden başka ilah yoktur, Sen beni yarattın ve ben senin kulunum ve gücüm yettiğince senin ahdine ve vaadine uyuyorum, işlediğim şerrden sana sığınıyorum. Üzerime olan nimetini itiraf ediyorum ve günahımı da itiraf ediyorum, beni affet, çünkü günahı Senden başkası bağışlayamaz.)",
+      "fetched": "2026-12-05"
+    },
+    "92": {
+      "source_text": "(None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise, and He is over all things omnipotent.)( [ten times or once if lazy])",
+      "text": "(Yalnız ve ortağı olmayan Allah'tan başka ilah yoktur, mülk ve hamd O'nundur ve O, her şeye kadirdir.)( [On defa veya tembel ise bir defa])",
+      "fetched": "2026-12-05"
+    },
+    "93": {
+      "source_text": "(None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise, and He is over all things omnipotent.)((one hundred times every day))",
+      "text": "(Yalnız ve ortağı olmayan Allah'tan başka ilah yoktur, mülk ve hamd O'na aittir ve O, her şeye kadirdir.)((Her gün yüz defa))",
+      "fetched": "2026-12-05"
+    },
+    "98": {
+      "source_text": "‘O Allaah, send prayers and peace upon our Prophet Muhammad.’ [ten times]",
+      "text": "\"Allah'ım, Peygamberimiz Muhammed'e salat ve selam eyle.\" [On defa]",
+      "fetched": "2026-12-05"
+    }
+  }
+}
