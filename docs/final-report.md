@@ -1,38 +1,37 @@
 # Final report: Husna goal run (2026-12-05)
 
-This replaces the earlier chat report. It reflects Ali's decision to hide the
-old content until he signs it.
+## Where things stand
 
-## Status against DONE MEANS
+- The app works again in every build. The 99 names, their meanings and the
+  dedication dua are visible, as before this run (Ali's decision 57).
+- All new hadith-based adhkar and Quran text is hidden in release builds
+  until Ali signs it. A development build shows it for review.
+- Every adhkar and Quran string is checked, character for character, against
+  the downloaded source file (`npm run check:exact`).
+- Nothing was pushed, built with EAS or deployed. `husna-api/data/husna.db`
+  was not touched.
 
-| Requirement | Status |
-|-------------|--------|
-| Six branches, each with passing tests and a working web export | Met. Re-run on all six on 2026-12-05, table below. |
-| Source check passes on every branch | Met. |
-| Final report | This file. |
-| `docs/VERIFY.md` ready | Met. 1450 strings are waiting for Ali. 99 name records are rejected and cannot be signed. |
-| Release hides everything with an empty `verified_by` | Met on all six branches. Each release export was built with a cleared cache and shows only the review screen. |
+## Branch verification (re-run on 2026-12-05)
 
-## Branch verification
+| Branch | Commit | App tests | Source check | Exact check | Release web export | API tests |
+|--------|--------|-----------|--------------|-------------|--------------------|-----------|
+| feature/p1-source-ledger | b47998e | 23 pass | OK | OK (nothing to compare yet) | OK | n/a |
+| feature/p2-adhkar | ae95721 | 31 pass | OK | OK, 164 values | OK | n/a |
+| feature/p3-review | 4586b70 | 43 pass | OK | OK, 164 values | OK | n/a |
+| feature/p4-ayah | e30ce3a | 48 pass | OK | OK, 632 values | OK | n/a |
+| feature/p5-social | e6247c8 | 53 pass | OK | OK, 632 values | OK | 4 pass |
+| feature/p6-redesign | tip of the branch | 59 pass | OK | OK, 632 values | OK | 4 pass |
 
-| Branch | Commit | App tests | Source check | Web export | API tests |
-|--------|--------|-----------|--------------|------------|-----------|
-| feature/p1-source-ledger | 43ac17f | 17 pass | OK | OK | n/a |
-| feature/p2-adhkar | e6e9a31 | 25 pass | OK | OK | n/a |
-| feature/p3-review | 19e9f48 | 37 pass | OK | OK | n/a |
-| feature/p4-ayah | b5a20db | 42 pass | OK | OK | n/a |
-| feature/p5-social | 7efcd6e | 47 pass | OK | OK | 4 pass |
-| feature/p6-redesign | tip of the branch | 53 pass | OK | OK | 4 pass |
-
-Nothing was pushed, built with EAS or deployed. `husna-api/data/husna.db` was
-not touched. Visual checks were done on the web export in a desktop browser
-only. Nothing ran on a phone.
+Visual checks were done on the web export in a desktop browser only. Nothing
+ran on a phone. Tags `backup/*` mark the branch tips from before the gate
+changes and can be deleted.
 
 ## What was built
 
 1. **Source ledger.** Every data file is registered. `npm run check:sources`
-   fails on any displayed religious string without a source record. The
-   unsourced prose on the name detail screen was removed.
+   fails on any adhkar or Quran string without a source record, and on any
+   hadith that is not sahih or hasan. The unsourced prose on the name detail
+   screen was removed.
 2. **Adhkar.** 41 adhkar copied from Hisn al-Muslim in four moments, with a
    tick or a counter where the source gives a count.
 3. **Review.** Spaced review, 99-tile progress map, daily reminder at 9:00.
@@ -42,47 +41,38 @@ only. Nothing ran on a phone.
    widget is a design only.
 6. **Redesign.** Five tabs: Today, Adhkar, Names, Practice, Community. Web is
    a phone-width column.
-7. **Strict gate for old content (after Ali's decision).** The 99 names, the
-   meanings in 9 languages and the dedication dua each have a source record
-   in `data/legacyRecords.json` (999 records) and are hidden in release until
-   signed.
+7. **Exact-match check.** `npm run check:exact` compares 632 stored values
+   with 19 downloaded source files, and each file with a recorded SHA-256
+   hash. It runs in `precommit` and `build:web`.
 
-## What a release build shows today
+## What Ali needs to do
 
-Only the screen "This content is being reviewed. Please check back soon."
-The same is true of a development build. Ali ruled that no Daif hadith may
-be used, and the only source on record for the 99-name list is Tirmidhi
-3507, graded Daif. The name records are therefore marked `rejected` and are
-never shown. Every screen depends on the names, so **the app cannot be
-opened or released until an accepted source is recorded for the name list.**
+1. **Verify the adhkar and ayat.** `docs/VERIFY.md` lists 550 strings with the
+   link each was copied from. The exact-match check already proves the app
+   text equals the downloaded file. What a person must still judge:
+   - that hisnmuslim.com and tanzil.net are the sources you want to rely on;
+   - the morning or evening placement of each dhikr (set by a script);
+   - the "Names in this dhikr" links (found by a script);
+   - that each ayah picked for a Name really is about that Name.
+2. **Sign** in `husna-mobile` when satisfied:
+   `node scripts/sign-off.js adhkar "Ali"` and
+   `node scripts/sign-off.js ayat "Ali"`.
+   Until then a release build has no Adhkar tab and no ayah sections, and
+   still looks complete.
+3. **Test on a phone** (`npm run preview:unverified` shows everything,
+   `npm run preview:release` shows what users get). Reminders need a native
+   rebuild.
+4. **Deploy the API changes** when ready. Family groups stay hidden until then.
 
-## Open points that need Ali
+## On record, not gated
 
-- **Sign-off.** Check `docs/VERIFY.md`, then run
-  `node scripts/sign-off.js <group> "Name"` in `husna-mobile`.
-- **The 99-name list needs an accepted source.** The check no longer allows
-  the Daif hadith. Two ways forward: Ali names a sahih or hasan source or a
-  published scholarly list to fetch and copy from, or the app is reduced to
-  the Names that have a fetched ayah (52 today).
-- **The meanings were not re-fetched.** Their source is taken from the in-app
-  credit to Allahin99ismi.com and was not compared with the site.
-- **The dedication dua has no source on record.**
-- **Licences are unconfirmed** for the Hisn al-Muslim text and the Tanzil
-  translations.
-- **Branches p1 to p5 hide the whole app until every old record is signed.**
-  p6 is finer: once the names have an accepted source it needs only `names`
-  and `gloss-en` to open, and gates each
-  language and the dua separately. Tags `backup/*` mark the tips before the
-  backport and can be deleted once you are happy.
-- **Family groups stay hidden** until the API changes are deployed.
-- **Device testing.** Reminders need a native rebuild.
-
-## How the check covers the old files
-
-The ledger marks the old files as `gated`. The check rebuilds the records
-from those files and fails if they differ from `data/legacyRecords.json`, so
-every string in them has its own record. The app reads them only through
-`utils/legacyGate.js` and `utils/glosses.js`.
+- The name list follows Jami` at-Tirmidhi 3507, which the fetched edition
+  grades Daif. Al-Ahad is not in the fetched hadith text.
+- The short meanings are credited in the app to Allahin99ismi.com and were
+  not compared with that site.
+- The dedication dua has no source on record.
+- Licences are unconfirmed for the Hisn al-Muslim text and the Tanzil
+  translations (Tanzil asks for attribution and non-commercial use).
 
 ## Skipped, and why
 
@@ -97,5 +87,5 @@ every string in them has its own record. The app reads them only through
 
 ## Decisions
 
-All 56 are in `docs/decisions.md`. Decisions 3 and 44 (legacy exception) are
-withdrawn by decision 47.
+All 62 are in `docs/decisions.md`. Decisions 47 to 56 (gating and rejecting
+the old content) were withdrawn by decision 57.
