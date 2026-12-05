@@ -6,7 +6,7 @@ const path = require('path');
 const { pathToFileURL } = require('url');
 
 const LANGS = ['en', 'ar', 'bs', 'tr', 'ur', 'id', 'bn', 'fa', 'fr'];
-const BUNDLES = ['i18nExtra', 'i18nReview', 'i18nAyah', 'i18nSocial', 'i18nNav'];
+const BUNDLES = ['i18nExtra', 'i18nReview', 'i18nAyah', 'i18nSocial', 'i18nNav', 'i18nNotif'];
 const flat = (o, p = '') => Object.entries(o).flatMap(([k, v]) => (v && typeof v === 'object' ? flat(v, `${p}${k}.`) : [`${p}${k}`]));
 
 async function load(name) {

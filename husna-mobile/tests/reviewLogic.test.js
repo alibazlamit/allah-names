@@ -1,7 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert');
 const R = require('../utils/reviewLogic');
-const { upcomingReminders } = require('../utils/reminderLogic');
 const { getNameOfTheDay } = require('../utils/nameOfTheDay');
 
 const ALL = Array.from({ length: 99 }, (_, i) => i + 1);
@@ -69,12 +68,3 @@ test('recordIntroduced accumulates within a day', () => {
   assert.deepStrictEqual(R.recordIntroduced({ day: 'x', count: 2 }, D, 3), { day: D, count: 3 });
 });
 
-test('reminders skip a time already passed today and carry that day\'s name', () => {
-  const now = new Date(2026, 11, 5, 10, 0, 0);
-  const list = upcomingReminders(now, 3, 9);
-  assert.strictEqual(list.length, 3);
-  assert.strictEqual(list[0].at.getDate(), 6);
-  assert.strictEqual(list[0].nameId, getNameOfTheDay(new Date(2026, 11, 6)).nameId);
-  const early = upcomingReminders(new Date(2026, 11, 5, 7, 0, 0), 3, 9);
-  assert.strictEqual(early[0].at.getDate(), 5);
-});

@@ -269,3 +269,14 @@ Newest at the bottom. Each line is a call made without asking, and why.
     says no native speaker or scholar reviewed them. The exact-match check
     compares them with the saved service output.
     Coverage of 36: bn 36, tr 35, fr 35, id 32, bs 29, fa 29, ur 23.
+80. **Ali, 2026-12-05: a reminder for every feature that can use one, each
+    with its own switch.** Five kinds, all scheduled on the phone (no
+    server): Name of the Day and review (09:00), morning adhkar (07:00),
+    evening adhkar (17:00), learning plan (12:00), streak (20:00, skipped on
+    a day already done). All off by default; the old 9:00 reminder carries
+    over if it was on. Settings open from a bell on the Today screen, with a
+    switch and a time (30 minute steps) per kind. A one-time card offers
+    them after the first day with activity. Tapping a notification opens
+    Today or the matching adhkar. Notification text is plain labels, no
+    religious claims. Not built: family group notifications (they need a
+    server push) and web notifications.

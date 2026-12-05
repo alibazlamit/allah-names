@@ -10,6 +10,7 @@ import HallOfFame from './components/HallOfFame';
 import AudioPlayer from './components/AudioPlayer';
 import HelpModal from './components/HelpModal';
 import TodayScreen from './components/TodayScreen';
+import { initNotifications, onNotificationOpened } from './utils/notifications';
 import PracticeScreen from './components/PracticeScreen';
 import CommunityScreen from './components/CommunityScreen';
 import AdhkarMode, { ADHKAR_MOMENTS } from './components/AdhkarMode';
@@ -134,6 +135,18 @@ function HusnaApp() {
 
   useEffect(() => {
     checkFirstUse();
+  }, []);
+
+  useEffect(() => {
+    initNotifications();
+    return onNotificationOpened((data) => {
+      if (data.view === 'adhkar') {
+        setAdhkarRequest({ moment: data.moment, nonce: Date.now() });
+        setCurrentView('adhkar');
+      } else if (data.view === 'today') {
+        setCurrentView('today');
+      }
+    });
   }, []);
 
   useEffect(() => {

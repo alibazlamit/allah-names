@@ -2,6 +2,7 @@ import review from './i18nReview';
 import ayah from './i18nAyah';
 import social from './i18nSocial';
 import nav from './i18nNav';
+import notif from './i18nNotif';
 
 const extra = {
     en: {
@@ -179,7 +180,7 @@ export function mergeExtra(resources) {
             }
         });
     };
-    [extra, review, ayah, social, nav].forEach(bundle => {
+    [extra, review, ayah, social, nav, notif].forEach(bundle => {
         Object.keys(bundle).forEach(lang => {
             if (resources[lang]) merge(resources[lang].translation, bundle[lang]);
         });
