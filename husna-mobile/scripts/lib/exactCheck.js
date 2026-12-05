@@ -1,0 +1,52 @@
+function parseTanzil(text) {
+  const map = new Map();
+  for (const line of text.split('\n')) {
+    const m = line.match(/^(\d+)\|(\d+)\|(.*)$/);
+    if (m) map.set(`${m[1]}:${m[2]}`, m[3].trim());
+  }
+  return map;
+}
+
+function same(problems, where, stored, source) {
+  if (source === undefined) problems.push(`${where}: not found in the downloaded source`);
+  else if (stored !== source) problems.push(`${where}: differs from the downloaded source`);
+}
+
+function checkAdhkar(items, rowsFor) {
+  const problems = [];
+  let compared = 0;
+  for (const item of items) {
+    const where = `adhkar no. ${item.id}`;
+    const ar = (rowsFor('ar', item.chapter) || []).find(r => r.ID === item.id);
+    if (!ar) { problems.push(`${where}: not found in the downloaded source`); continue; }
+    same(problems, `${where} arabic`, item.arabic, ar.ARABIC_TEXT.trim());
+    same(problems, `${where} repeat`, item.repeat, Number(ar.REPEAT) || 1);
+    compared += 2;
+    const en = item.translations && item.translations.en;
+    if (en) {
+      const row = (rowsFor('en', item.chapter) || []).find(r => r.ID === item.id);
+      same(problems, `${where} english`, en.text, row && row.TRANSLATED_TEXT.trim());
+      same(problems, `${where} transliteration`, en.transliteration, row && (row.LANGUAGE_ARABIC_TRANSLATED_TEXT || '').trim());
+      compared += 2;
+    }
+  }
+  return { problems, compared };
+}
+
+function checkAyat(items, arabicMap, translationMaps) {
+  const problems = [];
+  let compared = 0;
+  for (const item of items) {
+    const where = `ayah ${item.reference} (name ${item.name_id})`;
+    same(problems, `${where} arabic`, item.arabic, arabicMap.get(item.reference));
+    compared++;
+    for (const [lang, t] of Object.entries(item.translations || {})) {
+      const map = translationMaps[lang];
+      same(problems, `${where} ${lang}`, t.text, map ? map.get(item.reference) : undefined);
+      compared++;
+    }
+  }
+  return { problems, compared };
+}
+
+module.exports = { parseTanzil, checkAdhkar, checkAyat };

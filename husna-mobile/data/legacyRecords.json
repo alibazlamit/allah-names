@@ -6,7 +6,6 @@
       "name_id": 1,
       "arabic": "الرَّحْمَنُ",
       "transliteration": "Ar-Rahman",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -21,7 +20,6 @@
       "name_id": 2,
       "arabic": "ٱلْرَّحِيْمُ",
       "transliteration": "Ar-Raheem",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -36,7 +34,6 @@
       "name_id": 3,
       "arabic": "ٱلْمَلِكُ",
       "transliteration": "Al-Malik",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -51,7 +48,6 @@
       "name_id": 4,
       "arabic": "ٱلْقُدُّوسُ",
       "transliteration": "Al-Quddus",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -66,7 +62,6 @@
       "name_id": 5,
       "arabic": "ٱلْسَّلَامُ",
       "transliteration": "As-Salam",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -81,7 +76,6 @@
       "name_id": 6,
       "arabic": "ٱلْمُؤْمِنُ",
       "transliteration": "Al-Mu'min",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -96,7 +90,6 @@
       "name_id": 7,
       "arabic": "ٱلْمُهَيْمِنُ",
       "transliteration": "Al-Muhaymin",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -111,7 +104,6 @@
       "name_id": 8,
       "arabic": "ٱلْعَزِيزُ",
       "transliteration": "Al-Aziz",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -126,7 +118,6 @@
       "name_id": 9,
       "arabic": "ٱلْجَبَّارُ",
       "transliteration": "Al-Jabbar",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -141,7 +132,6 @@
       "name_id": 10,
       "arabic": "ٱلْمُتَكَبِّرُ",
       "transliteration": "Al-Mutakabbir",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -156,7 +146,6 @@
       "name_id": 11,
       "arabic": "ٱلْخَالِقُ",
       "transliteration": "Al-Khaaliq",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -171,7 +160,6 @@
       "name_id": 12,
       "arabic": "ٱلْبَارِئُ",
       "transliteration": "Al-Baari'",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -186,7 +174,6 @@
       "name_id": 13,
       "arabic": "ٱلْمُصَوِّرُ",
       "transliteration": "Al-Musawwir",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -201,7 +188,6 @@
       "name_id": 14,
       "arabic": "ٱلْغَفَّارُ",
       "transliteration": "Al-Ghaffaar",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -216,7 +202,6 @@
       "name_id": 15,
       "arabic": "ٱلْقَهَّارُ",
       "transliteration": "Al-Qahhaar",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -231,7 +216,6 @@
       "name_id": 16,
       "arabic": "ٱلْوَهَّابُ",
       "transliteration": "Al-Wahhaab",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -246,7 +230,6 @@
       "name_id": 17,
       "arabic": "ٱلْرَّزَّاقُ",
       "transliteration": "Ar-Razzaaq",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -261,7 +244,6 @@
       "name_id": 18,
       "arabic": "ٱلْفَتَّاحُ",
       "transliteration": "Al-Fattaah",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -276,7 +258,6 @@
       "name_id": 19,
       "arabic": "ٱلْعَلِيمُ",
       "transliteration": "Al-Aleem",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -291,7 +272,6 @@
       "name_id": 20,
       "arabic": "ٱلْقَابِضُ",
       "transliteration": "Al-Qaabidh",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -306,7 +286,6 @@
       "name_id": 21,
       "arabic": "ٱلْبَاسِطُ",
       "transliteration": "Al-Baasit",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -321,7 +300,6 @@
       "name_id": 22,
       "arabic": "ٱلْخَافِضُ",
       "transliteration": "Al-Khaafidh",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -336,7 +314,6 @@
       "name_id": 23,
       "arabic": "ٱلْرَّافِعُ",
       "transliteration": "Ar-Raafi'",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -351,7 +328,6 @@
       "name_id": 24,
       "arabic": "ٱلْمُعِزُّ",
       "transliteration": "Al-Mu'izz",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -366,7 +342,6 @@
       "name_id": 25,
       "arabic": "ٱلْمُذِلُّ",
       "transliteration": "Al-Muzil",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -381,7 +356,6 @@
       "name_id": 26,
       "arabic": "ٱلْسَّمِيعُ",
       "transliteration": "As-Samee'",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -396,7 +370,6 @@
       "name_id": 27,
       "arabic": "ٱلْبَصِيرُ",
       "transliteration": "Al-Baseer",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -411,7 +384,6 @@
       "name_id": 28,
       "arabic": "ٱلْحَكَمُ",
       "transliteration": "Al-Hakam",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -426,7 +398,6 @@
       "name_id": 29,
       "arabic": "ٱلْعَدْلُ",
       "transliteration": "Al-'Adl",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -441,7 +412,6 @@
       "name_id": 30,
       "arabic": "ٱلْلَّطِيفُ",
       "transliteration": "Al-Lateef",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -456,7 +426,6 @@
       "name_id": 31,
       "arabic": "ٱلْخَبِيرُ",
       "transliteration": "Al-Khabeer",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -471,7 +440,6 @@
       "name_id": 32,
       "arabic": "ٱلْحَلِيمُ",
       "transliteration": "Al-Haleem",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -486,7 +454,6 @@
       "name_id": 33,
       "arabic": "ٱلْعَظِيمُ",
       "transliteration": "Al-Azeem",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -501,7 +468,6 @@
       "name_id": 34,
       "arabic": "ٱلْغَفُورُ",
       "transliteration": "Al-Ghafoor",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -516,7 +482,6 @@
       "name_id": 35,
       "arabic": "ٱلْشَّكُورُ",
       "transliteration": "Ash-Shakoor",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -531,7 +496,6 @@
       "name_id": 36,
       "arabic": "ٱلْعَلِيُّ",
       "transliteration": "Al-Aliyy",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -546,7 +510,6 @@
       "name_id": 37,
       "arabic": "ٱلْكَبِيرُ",
       "transliteration": "Al-Kabeer",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -561,7 +524,6 @@
       "name_id": 38,
       "arabic": "ٱلْحَفِيظُ",
       "transliteration": "Al-Hafeez",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -576,7 +538,6 @@
       "name_id": 39,
       "arabic": "ٱلْمُقِيتُ",
       "transliteration": "Al-Muqeet",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -591,7 +552,6 @@
       "name_id": 40,
       "arabic": "ٱلْحَسِيبُ",
       "transliteration": "Al-Haseeb",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -606,7 +566,6 @@
       "name_id": 41,
       "arabic": "ٱلْجَلِيلُ",
       "transliteration": "Al-Jaleel",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -621,7 +580,6 @@
       "name_id": 42,
       "arabic": "ٱلْكَرِيمُ",
       "transliteration": "Al-Kareem",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -636,7 +594,6 @@
       "name_id": 43,
       "arabic": "ٱلْرَّقِيبُ",
       "transliteration": "Ar-Raqeeb",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -651,7 +608,6 @@
       "name_id": 44,
       "arabic": "ٱلْمُجِيبُ",
       "transliteration": "Al-Mujeeb",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -666,7 +622,6 @@
       "name_id": 45,
       "arabic": "ٱلْوَاسِعُ",
       "transliteration": "Al-Waasi'",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -681,7 +636,6 @@
       "name_id": 46,
       "arabic": "ٱلْحَكِيمُ",
       "transliteration": "Al-Hakeem",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -696,7 +650,6 @@
       "name_id": 47,
       "arabic": "ٱلْوَدُودُ",
       "transliteration": "Al-Wadood",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -711,7 +664,6 @@
       "name_id": 48,
       "arabic": "ٱلْمَجِيدُ",
       "transliteration": "Al-Majeed",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -726,7 +678,6 @@
       "name_id": 49,
       "arabic": "ٱلْبَاعِثُ",
       "transliteration": "Al-Baa'ith",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -741,7 +692,6 @@
       "name_id": 50,
       "arabic": "ٱلْشَّهِيدُ",
       "transliteration": "Ash-Shaheed",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -756,7 +706,6 @@
       "name_id": 51,
       "arabic": "ٱلْحَقُّ",
       "transliteration": "Al-Haqq",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -771,7 +720,6 @@
       "name_id": 52,
       "arabic": "ٱلْوَكِيلُ",
       "transliteration": "Al-Wakeel",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -786,7 +734,6 @@
       "name_id": 53,
       "arabic": "ٱلْقَوِيُّ",
       "transliteration": "Al-Qaweyy",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -801,7 +748,6 @@
       "name_id": 54,
       "arabic": "ٱلْمَتِينُ",
       "transliteration": "Al-Mateen",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -816,7 +762,6 @@
       "name_id": 55,
       "arabic": "ٱلْوَلِيُّ",
       "transliteration": "Al-Waliyy",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -831,7 +776,6 @@
       "name_id": 56,
       "arabic": "ٱلْحَمِيدُ",
       "transliteration": "Al-Hameed",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -846,7 +790,6 @@
       "name_id": 57,
       "arabic": "ٱلْمُحْصِيُ",
       "transliteration": "Al-Muhsee",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -861,7 +804,6 @@
       "name_id": 58,
       "arabic": "ٱلْمُبْدِئُ",
       "transliteration": "Al-Mubdi'",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -876,7 +818,6 @@
       "name_id": 59,
       "arabic": "ٱلْمُعِيدُ",
       "transliteration": "Al-Mu'eed",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -891,7 +832,6 @@
       "name_id": 60,
       "arabic": "ٱلْمُحْيِ",
       "transliteration": "Al-Muhyee",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -906,7 +846,6 @@
       "name_id": 61,
       "arabic": "ٱلْمُمِيتُ",
       "transliteration": "Al-Mumeet",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -921,7 +860,6 @@
       "name_id": 62,
       "arabic": "ٱلْحَىُّ",
       "transliteration": "Al-Hayy",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -936,7 +874,6 @@
       "name_id": 63,
       "arabic": "ٱلْقَيُّومُ",
       "transliteration": "Al-Qayyoom",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -951,7 +888,6 @@
       "name_id": 64,
       "arabic": "ٱلْوَاجِدُ",
       "transliteration": "Al-Waajid",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -966,7 +902,6 @@
       "name_id": 65,
       "arabic": "ٱلْمَاجِدُ",
       "transliteration": "Al-Maajid",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -981,7 +916,6 @@
       "name_id": 66,
       "arabic": "ٱلْوَاحِدُ",
       "transliteration": "Al-Waahid",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -996,7 +930,6 @@
       "name_id": 67,
       "arabic": "ٱلْأَحَد",
       "transliteration": "Al-Ahad",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "note": "Not found in the fetched hadith text by exact spelling. See sources/names-audit.json.",
       "source": {
         "source_id": "tirmidhi",
@@ -1012,7 +945,6 @@
       "name_id": 68,
       "arabic": "ٱلْصَّمَدُ",
       "transliteration": "As-Samad",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1027,7 +959,6 @@
       "name_id": 69,
       "arabic": "ٱلْقَادِرُ",
       "transliteration": "Al-Qaadir",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1042,7 +973,6 @@
       "name_id": 70,
       "arabic": "ٱلْمُقْتَدِرُ",
       "transliteration": "Al-Muqtadir",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1057,7 +987,6 @@
       "name_id": 71,
       "arabic": "ٱلْمُقَدِّمُ",
       "transliteration": "Al-Muqaddim",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1072,7 +1001,6 @@
       "name_id": 72,
       "arabic": "ٱلْمُؤَخِّرُ",
       "transliteration": "Al-Mu'akhkhir",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1087,7 +1015,6 @@
       "name_id": 73,
       "arabic": "ٱلأَوَّلُ",
       "transliteration": "Al-Awwal",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1102,7 +1029,6 @@
       "name_id": 74,
       "arabic": "ٱلْآخِرُ",
       "transliteration": "Al-Aakhir",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1117,7 +1043,6 @@
       "name_id": 75,
       "arabic": "ٱلْظَّاهِرُ",
       "transliteration": "Az-Zaahir",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1132,7 +1057,6 @@
       "name_id": 76,
       "arabic": "ٱلْبَاطِنُ",
       "transliteration": "Al-Baatin",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1147,7 +1071,6 @@
       "name_id": 77,
       "arabic": "ٱلْوَالِي",
       "transliteration": "Al-Waali",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1162,7 +1085,6 @@
       "name_id": 78,
       "arabic": "ٱلْمُتَعَالِي",
       "transliteration": "Al-Muta'ali",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1177,7 +1099,6 @@
       "name_id": 79,
       "arabic": "ٱلْبَرُّ",
       "transliteration": "Al-Barr",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1192,7 +1113,6 @@
       "name_id": 80,
       "arabic": "ٱلْتَّوَّابُ",
       "transliteration": "At-Tawwaab",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1207,7 +1127,6 @@
       "name_id": 81,
       "arabic": "ٱلْمُنْتَقِمُ",
       "transliteration": "Al-Muntaqim",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1222,7 +1141,6 @@
       "name_id": 82,
       "arabic": "ٱلْعَفُوُّ",
       "transliteration": "Al-'Afuww",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1237,7 +1155,6 @@
       "name_id": 83,
       "arabic": "الرؤوف",
       "transliteration": "Ar-Ra'oof",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "note": "Not found in the fetched hadith text by exact spelling. See sources/names-audit.json.",
       "source": {
         "source_id": "tirmidhi",
@@ -1253,7 +1170,6 @@
       "name_id": 84,
       "arabic": "مَالِكُ ٱلْمُلْكُ",
       "transliteration": "Maalik-ul-Mulk",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1268,7 +1184,6 @@
       "name_id": 85,
       "arabic": "ذُو ٱلْجَلَالِ وَٱلْإِكْرَامُ",
       "transliteration": "Dhul-Jalaali Wal-Ikraam",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1283,7 +1198,6 @@
       "name_id": 86,
       "arabic": "ٱلْمُقْسِطُ",
       "transliteration": "Al-Muqsit",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1298,7 +1212,6 @@
       "name_id": 87,
       "arabic": "ٱلْجَامِعُ",
       "transliteration": "Al-Jaami'",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1313,7 +1226,6 @@
       "name_id": 88,
       "arabic": "ٱلْغَنِىُّ",
       "transliteration": "Al-Ghaniyy",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1328,7 +1240,6 @@
       "name_id": 89,
       "arabic": "ٱلْمُغْنِىُّ",
       "transliteration": "Al-Mughniyy",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1343,7 +1254,6 @@
       "name_id": 90,
       "arabic": "ٱلْمَانِعُ",
       "transliteration": "Al-Maani'",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1358,7 +1268,6 @@
       "name_id": 91,
       "arabic": "ٱلْضَّارُ",
       "transliteration": "Ad-Daarr",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1373,7 +1282,6 @@
       "name_id": 92,
       "arabic": "ٱلْنَّافِعُ",
       "transliteration": "An-Naafi'",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1388,7 +1296,6 @@
       "name_id": 93,
       "arabic": "ٱلْنُّورُ",
       "transliteration": "An-Noor",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1403,7 +1310,6 @@
       "name_id": 94,
       "arabic": "ٱلْهَادِي",
       "transliteration": "Al-Haadi",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1418,7 +1324,6 @@
       "name_id": 95,
       "arabic": "ٱلْبَدِيعُ",
       "transliteration": "Al-Badee'",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1433,7 +1338,6 @@
       "name_id": 96,
       "arabic": "ٱلْبَاقِي",
       "transliteration": "Al-Baaqi",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1448,7 +1352,6 @@
       "name_id": 97,
       "arabic": "ٱلْوَارِثُ",
       "transliteration": "Al-Waarith",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1463,7 +1366,6 @@
       "name_id": 98,
       "arabic": "ٱلْرَّشِيدُ",
       "transliteration": "Ar-Rasheed",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
@@ -1478,7 +1380,6 @@
       "name_id": 99,
       "arabic": "ٱلْصَّبُورُ",
       "transliteration": "As-Saboor",
-      "rejected": "The only source on record is graded Daif. Never shown until a sahih or hasan source or an ayah is recorded for it.",
       "source": {
         "source_id": "tirmidhi",
         "reference": "3507",
