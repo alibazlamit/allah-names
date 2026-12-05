@@ -8,8 +8,12 @@
   (see "Sign-off").
 - Every adhkar and Quran string is checked, character for character, against
   the downloaded source file (`npm run check:exact`).
-- Nothing was pushed, built with EAS or deployed. `husna-api/data/husna.db`
-  was not touched.
+- Released on 2026-12-05 at Ali's instruction: all branches pushed, `main`
+  holds p6, version 1.2.0. Web is live through Vercel. Android goes to the
+  Play internal track through the GitHub workflow, iOS to TestFlight through
+  EAS. The API deploy workflow fails: the SSH secrets are not set.
+  `husna-api/data/husna.db` was not touched.
+- Reminders: five kinds, each with its own switch and time (decision 80).
 
 ## Branch verification (re-run on 2026-12-05)
 
@@ -94,8 +98,11 @@ in decision 69.
 
 ## What Ali needs to do
 
-1. **Deploy the API changes** when ready. Family groups stay hidden until then.
-2. **Push** when happy. Nothing was pushed.
+1. **API deploy:** add the GitHub secrets `API_SSH_HOST`, `API_SSH_USER` and
+   `API_SSH_KEY`, then re-run "Deploy API to Server". Family groups stay
+   hidden until then.
+2. **Stores:** promote the Play internal build to production, and submit
+   iOS version 1.2 for review in App Store Connect.
 3. Optional: show the "Sign-off" section to an imam or scholar.
 
 ## On record, not gated

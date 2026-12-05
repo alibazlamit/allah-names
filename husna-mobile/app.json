@@ -49,6 +49,7 @@
       "expo-build-properties",
       "./remove-record-audio-plugin",
       "expo-asset",
+      "./remove-push-entitlement-plugin",
       "expo-notifications"
     ]
   }
