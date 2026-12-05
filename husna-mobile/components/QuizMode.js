@@ -7,20 +7,9 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import namesData from '../data/names.json';
 import { maybeAskForRating } from '../utils/ratingPrompt';
+import { getGloss } from '../utils/glosses';
 
 const { width } = Dimensions.get('window');
-
-const translations = {
-  en: require('../data/translations/en.json'),
-  ar: require('../data/translations/ar.json'),
-  bs: require('../data/translations/bs.json'),
-  tr: require('../data/translations/tr.json'),
-  ur: require('../data/translations/ur.json'),
-  id: require('../data/translations/id.json'),
-  bn: require('../data/translations/bn.json'),
-  fa: require('../data/translations/fa.json'),
-  fr: require('../data/translations/fr.json'),
-};
 
 const TOTAL_QUESTIONS = namesData.length; // all 99
 const MAX_LIVES = 3;
@@ -31,9 +20,7 @@ function shuffle(arr) {
 }
 
 function buildQuestions(lang) {
-  const enMap = translations['en'];
-  const langMap = translations[lang] ?? enMap;
-  const getMeaning = (id) => langMap[String(id)] ?? enMap[String(id)] ?? '—';
+  const getMeaning = (id) => getGloss(lang, id) || '—';
 
   return shuffle(namesData).map(correct => {
     const isArabicToMeaning = Math.random() > 0.5;

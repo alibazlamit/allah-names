@@ -7,18 +7,7 @@ import namesData from '../data/names.json';
 import nameAudio from '../data/nameAudio';
 import NameDetailModal from './NameDetailModal';
 import ProgressMap from './ProgressMap';
-
-const translations = {
-    en: require('../data/translations/en.json'),
-    ar: require('../data/translations/ar.json'),
-    bs: require('../data/translations/bs.json'),
-    tr: require('../data/translations/tr.json'),
-    ur: require('../data/translations/ur.json'),
-    id: require('../data/translations/id.json'),
-    bn: require('../data/translations/bn.json'),
-    fa: require('../data/translations/fa.json'),
-    fr: require('../data/translations/fr.json'),
-};
+import { getGloss } from '../utils/glosses';
 
 const LearnMode = ({ isActive, onPlayNasheed, isNasheedPlaying, onShowHelp, onShowLang }) => {
     const { t, i18n } = useTranslation();
@@ -48,7 +37,7 @@ const LearnMode = ({ isActive, onPlayNasheed, isNasheedPlaying, onShowHelp, onSh
 
     const renderItem = ({ item }) => {
         const lang = i18n.language;
-        const localizedMeaning = translations[lang]?.[item.id] || translations['en']?.[item.id] || '';
+        const localizedMeaning = getGloss(lang, item.id);
 
         return (
             <TouchableOpacity style={styles.card} onPress={() => setSelectedName(item)} activeOpacity={0.75}>

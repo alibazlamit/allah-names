@@ -16,6 +16,7 @@ import AdhkarMode, { ADHKAR_MOMENTS } from './components/AdhkarMode';
 import RatingModal from './components/RatingModal';
 import { setRatingPromptHandler, rateApp, markRated, markDeclined } from './utils/ratingPrompt';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { LEGACY } from './utils/legacyGate';
 import './i18n';
 import { useTranslation } from 'react-i18next';
 
@@ -162,6 +163,14 @@ function HusnaApp() {
       <StatusBar barStyle="light-content" backgroundColor="transparent" translucent={true} />
       <View style={styles.container}>
 
+        {!LEGACY.core && (
+          <View style={styles.awaiting}>
+            <Ionicons name="hourglass-outline" size={48} color="#d4af37" />
+            <Text style={styles.awaitingText}>{t('gate.awaiting')}</Text>
+          </View>
+        )}
+
+        {LEGACY.core && (
         <View style={[styles.mainContent, { paddingBottom: 0 }]}>
           <View style={{ flex: 1, display: currentView === 'today' ? 'flex' : 'none' }}>
             <TodayScreen
@@ -204,6 +213,7 @@ function HusnaApp() {
             />
           )}
         </View>
+        )}
 
         <AudioPlayer
           isPlaying={status.playing}
@@ -309,6 +319,7 @@ function HusnaApp() {
           onNever={() => { setRatingModalVisible(false); markDeclined(); }}
         />
 
+        {LEGACY.core && (
         <View style={[styles.bottomNav, { bottom: Math.max(insets.bottom, Platform.OS === 'web' ? 20 : 30) }]}>
           <TouchableOpacity onPress={() => setCurrentView('today')} style={styles.tabBtn}>
             <Ionicons name={currentView === 'today' ? 'home' : 'home-outline'} size={24} color={currentView === 'today' ? '#d4af37' : '#b0b3b8'} />
@@ -333,6 +344,7 @@ function HusnaApp() {
             <Text style={[styles.tabText, currentView === 'community' && styles.activeTabText]} numberOfLines={1}>{t('navigation.community')}</Text>
           </TouchableOpacity>
         </View>
+        )}
 
       </View>
     </SafeAreaView>
@@ -361,6 +373,8 @@ const styles = StyleSheet.create({
   mainContent: {
     flex: 1,
   },
+  awaiting: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 40 },
+  awaitingText: { color: '#f8f9fa', fontSize: 17, textAlign: 'center', marginTop: 16, lineHeight: 26 },
   bottomNav: {
     position: 'absolute',
     bottom: Platform.OS === 'android' ? 20 : 30,

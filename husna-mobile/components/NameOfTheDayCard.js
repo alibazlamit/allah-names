@@ -4,18 +4,7 @@ import { useTranslation } from 'react-i18next';
 import namesData from '../data/names.json';
 import { getNameOfTheDay } from '../utils/nameOfTheDay';
 import { getStreak, markTodayDone } from '../utils/streak';
-
-const translations = {
-    en: require('../data/translations/en.json'),
-    ar: require('../data/translations/ar.json'),
-    bs: require('../data/translations/bs.json'),
-    tr: require('../data/translations/tr.json'),
-    ur: require('../data/translations/ur.json'),
-    id: require('../data/translations/id.json'),
-    bn: require('../data/translations/bn.json'),
-    fa: require('../data/translations/fa.json'),
-    fr: require('../data/translations/fr.json'),
-};
+import { getGloss } from '../utils/glosses';
 
 const NameOfTheDayCard = ({ onOpenName }) => {
     const { t, i18n } = useTranslation();
@@ -37,7 +26,7 @@ const NameOfTheDayCard = ({ onOpenName }) => {
     if (!name) return null;
 
     const lang = i18n.language;
-    const meaning = translations[lang]?.[name.id] || translations['en']?.[name.id] || '';
+    const meaning = getGloss(lang, name.id);
 
     return (
         <TouchableOpacity style={styles.card} onPress={handlePress} activeOpacity={0.8}>

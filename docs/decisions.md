@@ -124,3 +124,22 @@ Newest at the bottom. Each line is a call made without asking, and why.
     `npm run preview:release` to see exactly what users will see.
 46. **Visual checks were done on the web export only**, in a desktop browser.
     Nothing was run on a phone or in Expo Go.
+
+## After the first final report: Ali's decision on old content
+
+47. **Ali chose "hide until I sign" (2026-12-05).** The legacy exception in
+    decisions 3 and 44 is withdrawn. The 99 names, the short meanings in 9
+    languages and the dedication dua now each have their own source record in
+    `data/legacyRecords.json` (999 records) and are hidden in release builds
+    until signed.
+48. **A release build with nothing signed shows one "content is being
+    reviewed" screen.** The app cannot work without the names and the English
+    meanings, so both must be signed before the tabs appear. Other languages
+    fall back to English until their own group is signed.
+49. **The name list keeps its Daif grading on record.** The check allows a
+    weak hadith only for Tirmidhi 3507 with `grading_exception: names-list`.
+    Ali's signature on the `names` group is his decision to keep the list.
+50. **Signing is done by Ali with `node scripts/sign-off.js <group> "Name"`.**
+    The assistant never runs it.
+51. **This strict gate exists on `feature/p6-redesign` only.** The five
+    earlier branches still carry the old exception, so only p6 should ship.

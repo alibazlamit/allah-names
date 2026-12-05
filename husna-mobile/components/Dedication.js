@@ -1,12 +1,13 @@
 import React from 'react';
 import { View, Text, StyleSheet, ScrollView, Animated, Dimensions, Platform, TouchableOpacity } from 'react-native';
 import { useTranslation } from 'react-i18next';
+import { LEGACY } from '../utils/legacyGate';
 import { rateApp } from '../utils/ratingPrompt';
 
 const { height } = Dimensions.get('window');
 
 const Dedication = () => {
-    const { t } = useTranslation();
+    const { t, i18n } = useTranslation();
     // Soft fade-in animation for the text
     const fadeAnim = React.useRef(new Animated.Value(0)).current;
 
@@ -25,9 +26,11 @@ const Dedication = () => {
                     <Text style={styles.ornament}>۞</Text>
                 </View>
 
-                <Text style={styles.bismillah}>
-                    بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
-                </Text>
+                {LEGACY.dedicationDua && (
+                    <Text style={styles.bismillah}>
+                        بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+                    </Text>
+                )}
 
                 <Text style={styles.title}>{t('dedication.title')}</Text>
 
@@ -48,14 +51,18 @@ const Dedication = () => {
                     {t('dedication.prayer2')}
                 </Text>
 
-                <View style={styles.duaBox}>
-                    <Text style={styles.duaArabic}>
-                        {t('dedication.duaArabic')}
-                    </Text>
-                    <Text style={styles.duaTranslation}>
-                        {t('dedication.duaTranslation')}
-                    </Text>
-                </View>
+                {LEGACY.dedicationDua && (
+                    <View style={styles.duaBox}>
+                        <Text style={styles.duaArabic}>
+                            {t('dedication.duaArabic')}
+                        </Text>
+                        {LEGACY.dedicationDuaText(i18n.language) && (
+                            <Text style={styles.duaTranslation}>
+                                {t('dedication.duaTranslation')}
+                            </Text>
+                        )}
+                    </View>
+                )}
 
                 <View style={styles.ornamentContainerBottom}>
                     <Text style={styles.ornament}>۞</Text>

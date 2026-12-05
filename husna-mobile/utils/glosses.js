@@ -1,3 +1,5 @@
+import { LEGACY } from './legacyGate';
+
 const glosses = {
   en: require('../data/translations/en.json'),
   ar: require('../data/translations/ar.json'),
@@ -11,5 +13,8 @@ const glosses = {
 };
 
 export function getGloss(lang, nameId) {
-  return glosses[lang]?.[nameId] || glosses.en?.[nameId] || '';
+  for (const l of [lang, 'en']) {
+    if (LEGACY.gloss[l] && glosses[l]?.[nameId]) return glosses[l][nameId];
+  }
+  return '';
 }
