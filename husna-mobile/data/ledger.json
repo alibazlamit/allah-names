@@ -1,71 +1,82 @@
 {
-  "note": "Every JSON file under data/ must be listed here. kind: items = every item carries a source record and is gated by verified_by; gated = an older file whose strings each have a record in data/legacyRecords.json and are hidden in release until signed; meta = no religious text.",
+  "note": "Every JSON file under data/ must be listed here. kind: items = adhkar and Quran text, every item carries a source record and is hidden in release until signed; legacy = the app's original content, kept visible by Ali's decision, with its origin on record in data/legacyRecords.json; meta = no religious text.",
   "files": [
     {
       "path": "data/names.json",
-      "kind": "gated",
+      "kind": "legacy",
       "what": "The 99 names in Arabic with transliteration",
-      "records": "data/legacyRecords.json"
+      "records": "data/legacyRecords.json",
+      "decision": "Ali, 2026-12-05: the 99 names are correct and stay as they are. Per-string verification applies to hadith, adhkar and Quran text."
     },
     {
       "path": "data/translations/en.json",
-      "kind": "gated",
+      "kind": "legacy",
       "what": "Short meaning of each name (en)",
-      "records": "data/legacyRecords.json"
+      "records": "data/legacyRecords.json",
+      "decision": "Ali, 2026-12-05: the 99 names are correct and stay as they are. Per-string verification applies to hadith, adhkar and Quran text."
     },
     {
       "path": "data/translations/ar.json",
-      "kind": "gated",
+      "kind": "legacy",
       "what": "Short meaning of each name (ar)",
-      "records": "data/legacyRecords.json"
+      "records": "data/legacyRecords.json",
+      "decision": "Ali, 2026-12-05: the 99 names are correct and stay as they are. Per-string verification applies to hadith, adhkar and Quran text."
     },
     {
       "path": "data/translations/bs.json",
-      "kind": "gated",
+      "kind": "legacy",
       "what": "Short meaning of each name (bs)",
-      "records": "data/legacyRecords.json"
+      "records": "data/legacyRecords.json",
+      "decision": "Ali, 2026-12-05: the 99 names are correct and stay as they are. Per-string verification applies to hadith, adhkar and Quran text."
     },
     {
       "path": "data/translations/tr.json",
-      "kind": "gated",
+      "kind": "legacy",
       "what": "Short meaning of each name (tr)",
-      "records": "data/legacyRecords.json"
+      "records": "data/legacyRecords.json",
+      "decision": "Ali, 2026-12-05: the 99 names are correct and stay as they are. Per-string verification applies to hadith, adhkar and Quran text."
     },
     {
       "path": "data/translations/ur.json",
-      "kind": "gated",
+      "kind": "legacy",
       "what": "Short meaning of each name (ur)",
-      "records": "data/legacyRecords.json"
+      "records": "data/legacyRecords.json",
+      "decision": "Ali, 2026-12-05: the 99 names are correct and stay as they are. Per-string verification applies to hadith, adhkar and Quran text."
     },
     {
       "path": "data/translations/id.json",
-      "kind": "gated",
+      "kind": "legacy",
       "what": "Short meaning of each name (id)",
-      "records": "data/legacyRecords.json"
+      "records": "data/legacyRecords.json",
+      "decision": "Ali, 2026-12-05: the 99 names are correct and stay as they are. Per-string verification applies to hadith, adhkar and Quran text."
     },
     {
       "path": "data/translations/bn.json",
-      "kind": "gated",
+      "kind": "legacy",
       "what": "Short meaning of each name (bn)",
-      "records": "data/legacyRecords.json"
+      "records": "data/legacyRecords.json",
+      "decision": "Ali, 2026-12-05: the 99 names are correct and stay as they are. Per-string verification applies to hadith, adhkar and Quran text."
     },
     {
       "path": "data/translations/fa.json",
-      "kind": "gated",
+      "kind": "legacy",
       "what": "Short meaning of each name (fa)",
-      "records": "data/legacyRecords.json"
+      "records": "data/legacyRecords.json",
+      "decision": "Ali, 2026-12-05: the 99 names are correct and stay as they are. Per-string verification applies to hadith, adhkar and Quran text."
     },
     {
       "path": "data/translations/fr.json",
-      "kind": "gated",
+      "kind": "legacy",
       "what": "Short meaning of each name (fr)",
-      "records": "data/legacyRecords.json"
+      "records": "data/legacyRecords.json",
+      "decision": "Ali, 2026-12-05: the 99 names are correct and stay as they are. Per-string verification applies to hadith, adhkar and Quran text."
     },
     {
       "path": "i18n.js",
-      "kind": "gated",
+      "kind": "legacy",
       "what": "Dedication page: an Arabic dua for the deceased (dedication.duaArabic) with its translation in 9 languages, and the basmala written in components/Dedication.js",
-      "records": "data/legacyRecords.json"
+      "records": "data/legacyRecords.json",
+      "decision": "Ali, 2026-12-05: the 99 names are correct and stay as they are. Per-string verification applies to hadith, adhkar and Quran text."
     },
     {
       "path": "data/details/base.json",
@@ -84,8 +95,9 @@
     },
     {
       "path": "data/legacyRecords.json",
-      "kind": "items",
-      "what": "One source record per older string: the 99 names, their short meanings in 9 languages, and the dedication dua. Built by scripts/build-legacy-records.js. Hidden in release until signed with scripts/sign-off.js."
+      "kind": "legacy",
+      "what": "Origin on record for each older string: the 99 names, their short meanings in 9 languages, and the dedication dua. Built by scripts/build-legacy-records.js. Not a gate.",
+      "decision": "Ali, 2026-12-05: the 99 names are correct and stay as they are. Per-string verification applies to hadith, adhkar and Quran text."
     }
   ]
 }
