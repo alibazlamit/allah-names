@@ -22,8 +22,8 @@
 | feature/p5-social | a00e826 | 53 pass | OK | OK, 632 values | OK | 4 pass |
 | feature/p6-redesign | tip of the branch | 59 pass | OK | OK, 632 values | OK | 4 pass |
 
-Visual checks were done on the web export in a desktop browser only. Nothing
-ran on a phone. Tags `backup/*` mark the branch tips from before the gate
+Visual checks were done on the web export in a desktop browser, and on a
+phone (see "Phone test"). Tags `backup/*` mark the branch tips from before the gate
 changes and can be deleted.
 
 ## What was built
@@ -62,12 +62,24 @@ What was not checked, and is worth showing a scholar or imam:
   adhan, after prayer);
 - the name list itself (see below).
 
+## Phone test
+
+Done on 2026-12-05 on Ali's Huawei VOG-L29 (Android 10) with a local debug
+build of `feature/p6-redesign`. Every tab opened and worked: Today, adhkar
+list and tick, Names and progress map, name detail with ayah, Practice hub,
+daily review, ayah quiz, Quiz, Memorize challenge, Community. Turning the
+reminder on scheduled 14 alarms at 9:00; it was switched off again after.
+No errors in the logs.
+
+Not covered: a release build, a reminder actually firing, family groups,
+oath submission, iOS, languages other than Bosnian. Two cosmetic notes are
+in decision 69.
+
 ## What Ali needs to do
 
-1. **Test on a phone** (`npm run preview:release` shows what users get).
-   Reminders need a native rebuild.
-2. **Deploy the API changes** when ready. Family groups stay hidden until then.
-3. **Push** when happy. Nothing was pushed.
+1. **Deploy the API changes** when ready. Family groups stay hidden until then.
+2. **Push** when happy. Nothing was pushed.
+3. Optional: show the "Sign-off" section to an imam or scholar.
 
 ## On record, not gated
 
@@ -92,5 +104,5 @@ What was not checked, and is worth showing a scholar or imam:
 
 ## Decisions
 
-All 66 are in `docs/decisions.md`. Decisions 47 to 56 (gating and rejecting
+All 69 are in `docs/decisions.md`. Decisions 47 to 56 (gating and rejecting
 the old content) were withdrawn by decision 57.

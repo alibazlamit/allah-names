@@ -198,3 +198,20 @@ Newest at the bottom. Each line is a call made without asking, and why.
     dhikr and was not changed by hand.
 66. **A scholar's review is still recommended.** `docs/final-report.md`
     lists what to show them.
+
+## Phone test
+
+67. **Phone test done on Ali's Huawei VOG-L29 (Android 10), 2026-12-05**, at
+    his request, with a local debug build (`npx expo run:android`, not EAS)
+    of `feature/p6-redesign`. Checked: Today, the jump from Today into an
+    adhkar list, ticking a dhikr, Names with the progress map, a name detail
+    with its ayah, Practice hub, daily review, ayah quiz, Quiz, Memorize
+    challenge, Community, and the daily reminder (14 alarms at 9:00 were
+    scheduled, then switched off again). No errors in the dev server log or
+    logcat.
+68. **Not covered by the phone test:** a release (non-debug) build, a
+    reminder actually firing at 9:00, family groups (API not deployed), oath
+    submission, iOS, and languages other than Bosnian.
+69. **Two cosmetic notes from the phone:** the system navigation bar turns
+    white behind the bottom sheets, and the dev-only "Test Oath" button
+    overlaps the counter in the Memorize screen (debug builds only).
