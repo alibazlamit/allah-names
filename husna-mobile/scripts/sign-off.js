@@ -19,6 +19,7 @@ let signed = 0;
 const visit = node => {
   if (Array.isArray(node)) return node.forEach(visit);
   if (!node || typeof node !== 'object') return;
+  if (node.rejected) return;
   if (node.source && !node.source.verified_by) {
     node.source.verified_by = who;
     signed++;
