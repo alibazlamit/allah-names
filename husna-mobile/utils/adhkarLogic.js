@@ -14,7 +14,11 @@ function translationFor(item, lang, showUnverified) {
   if (lang === 'ar') return null;
   for (const l of [lang, 'en']) {
     const tr = item.translations && item.translations[l];
-    if (tr && canShow(tr.source, showUnverified)) return { ...tr, lang: l };
+    if (tr && canShow(tr.source, showUnverified)) {
+      const en = item.translations.en;
+      const translit = tr.transliteration || (en && canShow(en.source, showUnverified) ? en.transliteration : '');
+      return { ...tr, transliteration: translit, lang: l };
+    }
   }
   return null;
 }
