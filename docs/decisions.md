@@ -89,3 +89,21 @@ Newest at the bottom. Each line is a call made without asking, and why.
     `.gitignore`; `node scripts/build-ayat.js` fetches them again.
 31. **550 strings now wait in VERIFY.md.** 52 ayat times 9 texts, plus adhkar.
     The Arabic and the Name link matter most; start there.
+
+## Project 5: groups, share, plan, widget
+
+32. **Share is text, not an image card.** Image cards need native libraries I
+    cannot test here. Left for a later round.
+33. **The plan is a 30-day plan, not tied to Ramadan dates.** No calendar
+    calculation, so no risk of a wrong date.
+34. **Family groups use a code, no accounts.** Up to 12 members.
+35. **The API was changed but not deployed or restarted.** `husna.db` was not
+    touched: tests use a temp file through the new `HUSNA_DB_PATH` setting.
+    `server.js` now only listens when run directly, so tests can import it.
+36. **The family card hides itself until the API answers**, so shipping the
+    app before the API is safe.
+37. **Group progress is self-reported** (mastered count, streak). It is a
+    family feature, not a competition, so it is not hardened against cheating.
+38. **Widget is designed only**, per the goal file.
+39. **A hung test left a server on port 3005 for a few minutes.** It was my
+    test process on the temp database. I stopped it.

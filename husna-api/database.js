@@ -1,7 +1,7 @@
 const sqlite3 = require('sqlite3').verbose();
 const path = require('path');
 
-const dbPath = path.resolve(__dirname, 'data', 'husna.db');
+const dbPath = process.env.HUSNA_DB_PATH || path.resolve(__dirname, 'data', 'husna.db');
 const db = new sqlite3.Database(dbPath, (err) => {
   if (err) {
     console.error('Error opening database', err.message);
@@ -41,6 +41,22 @@ const db = new sqlite3.Database(dbPath, (err) => {
 
     db.run('CREATE INDEX IF NOT EXISTS idx_quiz_score ON quiz_leaderboard(score)', () => {});
     db.run('CREATE INDEX IF NOT EXISTS idx_quiz_time ON quiz_leaderboard(time_taken)', () => {});
+
+    db.run(`CREATE TABLE IF NOT EXISTS family_groups (
+      code TEXT PRIMARY KEY,
+      name TEXT NOT NULL,
+      created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+    )`, (err) => { if (err) console.error('family_groups table error:', err.message); });
+
+    db.run(`CREATE TABLE IF NOT EXISTS family_members (
+      code TEXT NOT NULL,
+      user_uuid TEXT NOT NULL,
+      display_name TEXT NOT NULL,
+      mastered INTEGER NOT NULL DEFAULT 0,
+      streak INTEGER NOT NULL DEFAULT 0,
+      updated_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+      PRIMARY KEY (code, user_uuid)
+    )`, (err) => { if (err) console.error('family_members table error:', err.message); });
 
     // Runs after all above complete — confirms both tables are ready
     db.run('SELECT 1', () => {

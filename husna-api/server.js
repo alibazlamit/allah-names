@@ -201,6 +201,8 @@ app.post('/api/quiz-leaderboard', submissionLimiter, (req, res) => {
     });
 });
 
+app.use('/api/groups', require('./groups')(db, API_SECRET, submissionLimiter));
+
 // ── Admin endpoints (protected by ADMIN_SECRET) ────────────────────────────
 const ADMIN_SECRET = process.env.ADMIN_SECRET || 'husna-admin-2026';
 
@@ -241,6 +243,10 @@ app.delete('/admin/entries', adminAuth, (req, res) => {
     });
 });
 
-app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-});
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(`Server running on port ${PORT}`);
+    });
+}
+
+module.exports = app;

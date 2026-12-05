@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import {
   Modal, View, Text, ScrollView, TouchableOpacity,
   StyleSheet, Dimensions
@@ -11,6 +11,10 @@ import { getGloss } from '../utils/glosses';
 import ayatData from '../data/ayat.json';
 import { ayahForName, ayahTranslation } from '../utils/ayahLogic';
 import { SHOW_UNVERIFIED } from '../utils/showUnverified';
+import { buildShareText } from '../utils/shareText';
+import { shareText } from '../utils/share';
+
+const APP_LINK = 'https://allah-names.alibazlamit.com';
 
 const { height } = Dimensions.get('screen');
 
@@ -29,6 +33,7 @@ const NameDetailModal = ({ name, onClose, onScrollToName }) => {
   const lang = i18n.language;
 
   const player = useAudioPlayer(name ? nameAudio[name.id] : null);
+  const [copied, setCopied] = useState(false);
 
   if (!name) return null;
 
@@ -39,6 +44,21 @@ const NameDetailModal = ({ name, onClose, onScrollToName }) => {
 
   const playTTS = () => {
     try { player.seekTo(0); player.play(); } catch (_) {}
+  };
+
+  const share = async () => {
+    const result = await shareText(buildShareText({
+      name,
+      meaning,
+      ayah: ayah ? ayah.arabic : null,
+      ayahTranslation: ayahText ? ayahText.text : null,
+      ayahReference: ayah ? t('ayah.reference', { ref: ayah.reference }) : null,
+      link: APP_LINK,
+    }));
+    if (result === 'copied') {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1500);
+    }
   };
 
   const relatedNames = (base.related ?? [])
@@ -80,6 +100,10 @@ const NameDetailModal = ({ name, onClose, onScrollToName }) => {
               <TouchableOpacity style={styles.ttsBtn} onPress={playTTS}>
                 <Ionicons name="volume-high-outline" size={16} color="#d4af37" />
                 <Text style={styles.ttsBtnText}>{t('detail.listen')}</Text>
+              </TouchableOpacity>
+              <TouchableOpacity style={[styles.ttsBtn, styles.shareBtn]} onPress={share}>
+                <Ionicons name="share-outline" size={16} color="#d4af37" />
+                <Text style={styles.ttsBtnText}>{copied ? t('share.copied') : t('share.button')}</Text>
               </TouchableOpacity>
             </View>
 
@@ -178,6 +202,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16, paddingVertical: 8,
     borderRadius: 20, borderWidth: 1, borderColor: 'rgba(212,175,55,0.25)',
   },
+  shareBtn: { marginTop: 10 },
   ttsBtnText: { color: '#d4af37', fontWeight: '600', fontSize: 13 },
   section: {
     backgroundColor: 'rgba(255,255,255,0.05)',
