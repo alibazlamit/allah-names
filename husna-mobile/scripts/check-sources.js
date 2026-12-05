@@ -12,16 +12,16 @@ for (const file of walk(DATA).map(rel)) {
   if (!listed.has(file)) errors.push(`${file}: not listed in data/ledger.json`);
 }
 
-let sourced = 0, verified = 0, legacy = 0;
+let sourced = 0, verified = 0, gated = 0;
 for (const entry of ledger.files) {
   if (!fs.existsSync(path.join(ROOT, entry.path))) {
     errors.push(`${entry.path}: listed in the ledger but missing`);
     continue;
   }
   if (entry.kind === 'meta') continue;
-  if (entry.kind === 'legacy') {
-    legacy++;
-    if (!entry.source) errors.push(`${entry.path}: legacy file without a source record`);
+  if (entry.kind === 'gated') {
+    gated++;
+    if (entry.records !== 'data/legacyRecords.json') errors.push(`${entry.path}: gated file must point to data/legacyRecords.json`);
     continue;
   }
   if (entry.kind !== 'items') {
@@ -38,6 +38,13 @@ for (const entry of ledger.files) {
   }
 }
 
+const { build: buildLegacy, OUT: LEGACY_OUT } = require('./build-legacy-records');
+const blank = items => JSON.stringify(items.map(r => ({ ...r, source: { ...r.source, verified_by: '' } })));
+const current = JSON.parse(fs.readFileSync(LEGACY_OUT, 'utf8')).items;
+if (blank(buildLegacy(current).items) !== blank(current)) {
+  errors.push('data/legacyRecords.json is out of date: run node scripts/build-legacy-records.js');
+}
+
 const CODE_DIRS = ['components', 'utils'];
 const codeFiles = [
   ...CODE_DIRS.flatMap(d => walk(path.join(ROOT, d))),
@@ -50,7 +57,7 @@ for (const file of codeFiles) {
 }
 
 console.log(`Sourced records: ${sourced} (verified ${verified}, awaiting review ${sourced - verified})`);
-console.log(`Legacy files shown without verification: ${legacy}`);
+console.log(`Older files gated through per-string records: ${gated}`);
 if (errors.length) {
   console.error(`\nFAILED: ${errors.length} problem(s)`);
   errors.slice(0, 50).forEach(e => console.error(' - ' + e));
