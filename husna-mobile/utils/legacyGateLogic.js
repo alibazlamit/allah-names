@@ -2,12 +2,12 @@ const { canShow } = require('./contentGate');
 
 function groupVisible(records, group, showUnverified) {
   const list = records.filter(r => r.group === group);
-  return list.length > 0 && list.every(r => canShow(r.source, showUnverified));
+  return list.length > 0 && list.every(r => !r.rejected && canShow(r.source, showUnverified));
 }
 
 function recordVisible(records, id, showUnverified) {
   const record = records.find(r => r.id === id);
-  return !!record && canShow(record.source, showUnverified);
+  return !!record && !record.rejected && canShow(record.source, showUnverified);
 }
 
 function visibility(records, langs, showUnverified) {

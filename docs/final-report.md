@@ -10,7 +10,7 @@ old content until he signs it.
 | Six branches, each with passing tests and a working web export | Met. Re-run on all six on 2026-12-05, table below. |
 | Source check passes on every branch | Met. |
 | Final report | This file. |
-| `docs/VERIFY.md` ready | Met. 1549 strings are waiting for Ali. |
+| `docs/VERIFY.md` ready | Met. 1450 strings are waiting for Ali. 99 name records are rejected and cannot be signed. |
 | Release hides everything with an empty `verified_by` | Met on all six branches. Each release export was built with a cleared cache and shows only the review screen. |
 
 ## Branch verification
@@ -22,7 +22,7 @@ old content until he signs it.
 | feature/p3-review | 373e555 | 37 pass | OK | OK | n/a |
 | feature/p4-ayah | b4c44ec | 42 pass | OK | OK | n/a |
 | feature/p5-social | 5d2a49c | 47 pass | OK | OK | 4 pass |
-| feature/p6-redesign | tip of the branch | 52 pass | OK | OK | 4 pass |
+| feature/p6-redesign | tip of the branch | 53 pass | OK | OK | 4 pass |
 
 Nothing was pushed, built with EAS or deployed. `husna-api/data/husna.db` was
 not touched. Visual checks were done on the web export in a desktop browser
@@ -50,24 +50,28 @@ only. Nothing ran on a phone.
 ## What a release build shows today
 
 Only the screen "This content is being reviewed. Please check back soon."
-No group is signed, because only Ali may sign. This is the gate working as
-written, and it means **the app cannot be released until Ali signs at least
-the `names` and `gloss-en` groups.**
+The same is true of a development build. Ali ruled that no Daif hadith may
+be used, and the only source on record for the 99-name list is Tirmidhi
+3507, graded Daif. The name records are therefore marked `rejected` and are
+never shown. Every screen depends on the names, so **the app cannot be
+opened or released until an accepted source is recorded for the name list.**
 
 ## Open points that need Ali
 
 - **Sign-off.** Check `docs/VERIFY.md`, then run
   `node scripts/sign-off.js <group> "Name"` in `husna-mobile`.
-- **The 99-name list rests on a hadith graded Daif** (Tirmidhi 3507). The
-  check allows a weak hadith for this one reference only. Signing `names` is
-  the decision to keep it. Al-Ahad is not in the fetched hadith text.
+- **The 99-name list needs an accepted source.** The check no longer allows
+  the Daif hadith. Two ways forward: Ali names a sahih or hasan source or a
+  published scholarly list to fetch and copy from, or the app is reduced to
+  the Names that have a fetched ayah (52 today).
 - **The meanings were not re-fetched.** Their source is taken from the in-app
   credit to Allahin99ismi.com and was not compared with the site.
 - **The dedication dua has no source on record.**
 - **Licences are unconfirmed** for the Hisn al-Muslim text and the Tanzil
   translations.
 - **Branches p1 to p5 hide the whole app until every old record is signed.**
-  p6 is finer: it needs only `names` and `gloss-en` to open, and gates each
+  p6 is finer: once the names have an accepted source it needs only `names`
+  and `gloss-en` to open, and gates each
   language and the dua separately. Tags `backup/*` mark the tips before the
   backport and can be deleted once you are happy.
 - **Family groups stay hidden** until the API changes are deployed.
@@ -93,5 +97,5 @@ every string in them has its own record. The app reads them only through
 
 ## Decisions
 
-All 53 are in `docs/decisions.md`. Decisions 3 and 44 (legacy exception) are
+All 56 are in `docs/decisions.md`. Decisions 3 and 44 (legacy exception) are
 withdrawn by decision 47.

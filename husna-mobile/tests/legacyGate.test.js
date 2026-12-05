@@ -42,3 +42,11 @@ test('each language and the dedication dua are signed separately', () => {
   assert.strictEqual(v.dedicationDuaText('en'), true);
   assert.strictEqual(v.dedicationDuaText('fr'), false);
 });
+
+test('a rejected record is never shown, even signed and in dev', () => {
+  const records = make('Ali', 'Ali', 'Ali', 'Ali');
+  records[0].rejected = 'weak source';
+  assert.strictEqual(visibility(records, LANGS, true).names, false);
+  assert.strictEqual(visibility(records, LANGS, true).core, false);
+  assert.strictEqual(visibility(records, LANGS, false).gloss.en, true);
+});

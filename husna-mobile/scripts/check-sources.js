@@ -12,7 +12,7 @@ for (const file of walk(DATA).map(rel)) {
   if (!listed.has(file)) errors.push(`${file}: not listed in data/ledger.json`);
 }
 
-let sourced = 0, verified = 0, gated = 0;
+let sourced = 0, verified = 0, gated = 0, rejected = 0;
 for (const entry of ledger.files) {
   if (!fs.existsSync(path.join(ROOT, entry.path))) {
     errors.push(`${entry.path}: listed in the ledger but missing`);
@@ -29,6 +29,11 @@ for (const entry of ledger.files) {
     continue;
   }
   for (const { trail, node } of recordsOf(entry.path)) {
+    if (node.rejected) {
+      rejected++;
+      if (node.source && node.source.verified_by) errors.push(`${entry.path} ${trail}: a rejected record must not be signed`);
+      continue;
+    }
     const problems = validateSource(node.source, sources);
     if (problems.length) errors.push(`${entry.path} ${trail}: ${problems.join('; ')}`);
     else {
@@ -58,6 +63,7 @@ for (const file of codeFiles) {
 
 console.log(`Sourced records: ${sourced} (verified ${verified}, awaiting review ${sourced - verified})`);
 console.log(`Older files gated through per-string records: ${gated}`);
+console.log(`Rejected records that are never shown: ${rejected}`);
 if (errors.length) {
   console.error(`\nFAILED: ${errors.length} problem(s)`);
   errors.slice(0, 50).forEach(e => console.error(' - ' + e));

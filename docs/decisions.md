@@ -148,6 +148,16 @@ Newest at the bottom. Each line is a call made without asking, and why.
     `backup/p6-redesign` mark the branch tips before this step.
 52. **p6 keeps its own finer gate** (per language, per dua) and does not use
     `GatedRoot.js`. The merge from p5 into p6 changed no files.
-53. **The Daif allowance for Tirmidhi 3507 stays in the check.** It is the
-    only way to record the true grading and still let Ali keep the list by
-    signing. Removing it would mean hiding the grading, which is worse.
+53. **Withdrawn.** The Daif allowance for Tirmidhi 3507 was kept at first.
+54. **Ali ruled "hadith daif no" (2026-12-05).** The allowance is removed
+    from the check. Decision 49 is withdrawn. The 99 name records keep their
+    true source and grading on record but are marked `rejected`: the gate
+    never shows them, in release or in development, and `sign-off.js` skips
+    them.
+55. **Consequence: the app shows only the review screen in every build**,
+    because every screen depends on the name list. It stays that way until a
+    sahih or hasan source, or an ayah, is recorded for the names. No
+    replacement source was added, because none was fetched and checked.
+56. **Not done: rebuilding the app around a smaller, Quran-backed set.**
+    52 Names have a fetched ayah. Using only those would change the games
+    and the leaderboard, and Ali did not choose it.
