@@ -44,3 +44,12 @@ test('ayat are compared with the source by reference', () => {
   assert.strictEqual(checkAyat([{ ...item, reference: '2:256' }], ar, { en }).problems.length, 2);
   assert.strictEqual(checkAyat([item], ar, {}).problems.length, 1);
 });
+
+test('a copied translation must be an exact passage of the downloaded book', () => {
+  const book = () => 'Page 1\nIn the name\n  of Allah.\n12';
+  const withTr = text => dhikr({ translations: { en: { text: 'text', transliteration: 'nass' }, tr: { text } } });
+  assert.deepStrictEqual(checkAdhkar([withTr('In the name of Allah.')], rowsFor, book), { problems: [], compared: 5 });
+  assert.strictEqual(checkAdhkar([withTr('In the Name of Allah.')], rowsFor, book).problems.length, 1);
+  assert.strictEqual(checkAdhkar([withTr('In the name  of Allah.')], rowsFor, book).problems.length, 1);
+  assert.strictEqual(checkAdhkar([withTr('In the name of Allah.')], rowsFor, () => null).problems.length, 1);
+});

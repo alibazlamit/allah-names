@@ -41,7 +41,9 @@ if (adhkar) {
     }
     return cache[name];
   };
-  const r = checkAdhkar(adhkar, rowsFor);
+  const books = {};
+  const bookFor = lang => (lang in books ? books[lang] : (books[lang] = read(`hisn-translations/${lang}.txt`)));
+  const r = checkAdhkar(adhkar, rowsFor, bookFor);
   errors.push(...r.problems);
   compared += r.compared;
 }

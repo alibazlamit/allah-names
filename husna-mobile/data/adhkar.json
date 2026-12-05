@@ -1,42 +1,6 @@
 {
   "items": [
     {
-      "id": 75,
-      "chapter": 27,
-      "moments": [
-        "morning",
-        "evening"
-      ],
-      "repeat": 1,
-      "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيطَانِ الرَّجِيمِ ﴿اللَّهُ لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ الْقَيُّومُ لاَ تَأْخُذُهُ سِنَةٌ وَلاَ نَوْمٌ لَّهُ مَا فِي السَّمَوَاتِ وَمَا فِي الأَرْضِ مَن ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلاَّ بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلاَ يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلاَّ بِمَا شَاء وَسِعَ كُرْسِيُّهُ السَّمَوَاتِ وَالْأَرْضَ وَلاَ يَؤُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ﴾.",
-      "names": [
-        33,
-        36,
-        62,
-        63
-      ],
-      "source": {
-        "source_id": "hisn",
-        "reference": "chapter 27, no. 75",
-        "grading": "",
-        "copied_from": "https://www.hisnmuslim.com/api/ar/27.json",
-        "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
-      },
-      "translations": {
-        "en": {
-          "text": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
-          "transliteration": "Recite Ayat-Al-Kursiy (Al-Baqarah :255)",
-          "source": {
-            "source_id": "hisn_en",
-            "reference": "chapter 27, no. 75",
-            "grading": "",
-            "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
-            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
-          }
-        }
-      }
-    },
-    {
       "id": 76,
       "chapter": 27,
       "moments": [
@@ -98,6 +62,46 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "tr": {
+          "text": "Biz Allah'ın kulu olarak sabahladık. Bütün mülk de Allah’ın olarak sabahladı. Hamt Allah’a mahsustur. Allah’tan başka hak ilah yoktur. O tektir, O’nun ortağı yoktur. Mülk O’nundur. Hamt O’nadır. O her şeye kadirdir. Rabbim! Bu günde bulunanın hayırlısını ve bundan sonra olacak olanın da hayırlısını senden isterim. Bu günde olanın şerrinden ve bundan sonra olacak olanın da şerrinden sana sığınırım. Rabbim! Tembellikten, kocamaktan ve bunamaktan sana sığınırım. Rabbim! Cehennem'deki azaptan ve kabirdeki azaptan sana sığınırım.",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 77",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Kami telah memasuki waktu pagi, kerajaan milik Allah, segala puji bagi Allah. Tidak ada Tuhan yang berhak disembah selain Allah Yang Maha Esa, tiada sekutu bagi-Nya. Bagi-Nya kerajaan dan bagi-Nya pujian. Dia-lah yang Maha Kuasa atas segala sesuatu. Ya Tuhanku, aku mohon kepada-Mu kebaikan hari ini dan kebaikan sesudahnya. Aku berlindung kepada-Mu dari kejahatan hari ini dan kejahatan sesudahnya. Wahai Tuhan-ku, aku berlindung kepada-Mu dari kemalasan dan kejelekan di hari tua. Wahai Tuhanku, aku berlindung kepada-Mu dari siksaan di neraka dan siksaan di kubur“.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 77",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আমরা সকালে উপনীত হয়েছি, অনুরূপ যাবতীয় রাজত্বও সকালে উপনীত হয়েছে, আল্লাহর জন্য। সমুদয় প্রশংসা আল্লাহর জন্য। একমাত্র আল্লাহ ছাড়া কোনো হক্ব ইলাহ নেই, তাঁর কোনো শরীক নেই। রাজত্ব তাঁরই এবং প্রশংসাও তাঁর, আর তিনি সকল কিছুর ওপর ক্ষমতাবান। হে রব্ব! এই দিনের মাঝে এবং এর পরে যা কিছু কল্যাণ আছে আমি আপনার নিকট তা প্রার্থনা করি। আর এই দিনের মাঝে এবং এর পরে যা কিছু অকল্যাণ আছে, তা থেকে আমি আপনার আশ্রয় চাই। হে রব্ব! আমি আপনার কাছে আশ্রয় চাই অলসতা ও খারাপ বার্ধক্য থেকে। হে রব্ব! আমি আপনার কাছে আশ্রয় চাই জাহান্নামে আযাব হওয়া থেকে এবং কবরে আযাব হওয়া থেকে।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 77",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "“Nous voilà au matin et le règne appartient à Allah. Louange à Allah, Il n’y a aucune divinité [digne d’être adorée] en dehors d’Allah, Seul, sans associé. À Lui la royauté, à Lui la louange et Il est capable de toute chose. Seigneur! Je Te demande le bien que contient ce jour et le bien qui vient après. Et je cherche refuge auprès de Toi contre le mal que contient ce jour et le mal qui vient après. Seigneur! Je cherche refuge auprès de Toi contre la paresse et les maux de la vieillesse. Je cherche refuge auprès de Toi contre le châtiment de l’Enfer et contre les tourments de la tombe.”",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 77",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -127,6 +131,66 @@
             "reference": "chapter 27, no. 78",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "Allahu, Tvojom voljom dočekasmo jutro i Tvojom voljom uđosmo u noć. Tvojom voljom živimo, prema Tvojoj volji umiremo i prema Tvojoj volji bivamo ponovo proživljeni (a noćna glasi: Allahu, Tvojom voljom u noć ulazimo i jutro dočekujemo, Tvojom voljom živimo i umiremo i Tebi se vraćamo).",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 78",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "Allah'ım! Senin lütfunla sabaha ulaştık, senin lütfunla akşama erdik.. Sen isteyince dirilir, bizi yaşatan da öldüren de sensin, diriliş sonrası dönüş sanadır.",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 78",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Ya Allah, dengan rahmat dan pertolongan-Mu kami memasuki waktu pagi, dan dengan rahmat dan pertolongan-Mu kami memasuki waktu sore. Dengan rahmat dan pertolongan-Mu kami hidup dan dengan kehendak-Mu kami mati. Dan kepada-Mu kebangkitan (bagi semua makhluk)“.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 78",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“হে আল্লাহ! আমরা আপনার জন্য সকালে উপনীত হয়েছি এবং আপনারই জন্য আমরা বিকালে উপনীত হয়েছি। আর আপনার দ্বারা আমরা জীবিত থাকি, আপনার দ্বারাই আমরা মারা যাব, আর আপনার দিকেই উত্থিত হব।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 78",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "بار الها! با لطف تو صبح كرديم، و با عنايت تو به شب رسيديم، و به خواست تو زنده‏ايم، و به خواست تو مى‏ميريم، و رستاخيز ما بسوى تو است",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 78",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "“Ô Allah! C’est par Toi que nous nous retrouvons au matin et c’est par Toi que nous nous retrouvons au soir. C’est par Toi que nous vivons et c’est par Toi que nous mourons et c’est vers Toi que se fera la Résurrection.”",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 78",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -160,6 +224,36 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "bs": {
+          "text": "Allahu, Ti si Gospodar moj, nema boga osim Tebe, stvorio si me i ja sam Tvoj rob, ja sam na tragu zavjeta Tebi datog, i obećanja Tvog u svojim granicama. Tebi se sklanjam pred zlom koje sam počinio, priznajem blagodati Tvoje prema meni, Tebi priznajem svoje grijehe. Stoga, oprosti mi, jer osim Tebe niko drugi grijehe ne oprašta.",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 79",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Ya Allah, Engkau adalah Tuhanku, tiada Tuhan yang berhak disembah kecuali Engkau, Engkaulah yang menciptakan aku. Aku adalah hamba-Mu. Aku akan setia pada perjanjianku dengan-Mu semampuku. Aku berlindung kepada-Mu dari kejelekan yang aku perbuat. Aku mengakui nikmat-Mu kepadaku dan aku mengakui dosaku, oleh karena itu, ampunilah dosaku. Sesungguhnya tiada yang dapat mengampuni dosa kecuali Engkau “.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 79",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“হে আল্লাহ! আপনি আমার রব্ব, আপনি ছাড়া আর কোনো হক্ব ইলাহ নেই। আপনি আমাকে সৃষ্টি করেছেন এবং আমি আপনার বান্দা। আর আমি আমার সাধ্য মতো আপনার (তাওহীদের) অঙ্গীকার ও (জান্নাতের) প্রতিশ্রুতির ওপর রয়েছি। আমি আমার কৃতকর্মের অনিষ্ট থেকে আপনার আশ্রয় চাই। আপনি আমাকে আপনার যে নিয়ামত দিয়েছেন তা আমি স্বীকার করছি, আর আমি স্বীকার করছি আমার অপরাধ। অতএব, আপনি আমাকে মাফ করুন। নিশ্চয় আপনি ছাড়া আর কেউ গুনাহসমূহ মাফ করে না।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 79",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -191,66 +285,24 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
-        }
-      }
-    },
-    {
-      "id": 81,
-      "chapter": 27,
-      "moments": [
-        "morning",
-        "evening"
-      ],
-      "repeat": 1,
-      "arabic": "((اللَّهُمَّ مَا أَصْبَحَ بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ فَمِنْكَ وَحْدَكَ لاَ شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ)). [وإذا أمسى قال: اللَّهم ما أمسى بي...]",
-      "names": [],
-      "source": {
-        "source_id": "hisn",
-        "reference": "chapter 27, no. 81",
-        "grading": "",
-        "copied_from": "https://www.hisnmuslim.com/api/ar/27.json",
-        "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
-      },
-      "translations": {
-        "en": {
-          "text": "(O Allah, what blessing I or any of Your creation have risen upon, is from You alone, without partner, so for You is all praise and unto You all thanks.)(…whoever says this in the morning has indeed offered his day’s thanks and whoever says this in the evening has indeed offered his night’s thanks.)(Note: for the evening, one reads (amsa) instead of (asbaha).)",
-          "transliteration": "(Allahumma ma asbaha bee min niAAmatin, aw bi-ahadin min khalqik, faminka wahdaka la shareeka lak, falakal-hamdu walakash-shukr.)(Note: for the evening, one reads (amsa) instead of (asbaha).)",
+        },
+        "id": {
+          "text": "“Ya Allah, sesungguhnya aku di waktu pagi bersaksi kepada-Mu, malaikat yang memikul ‘Arasy-Mu, malaikat-malaikat dan seluruh makhluk-Mu, sesungguhnya Engkau adalah Allah, tiada Tuhan yang berhak disembah kecuali Engkau Yang Maha Esa, tiada sekutu bagi-Mu dan sesungguhnya Muhammad adalah hamba dan utusan-Mu“.",
           "source": {
-            "source_id": "hisn_en",
-            "reference": "chapter 27, no. 81",
+            "source_id": "hisn_id",
+            "reference": "no. 80",
             "grading": "",
-            "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
-        }
-      }
-    },
-    {
-      "id": 82,
-      "chapter": 27,
-      "moments": [
-        "morning",
-        "evening"
-      ],
-      "repeat": 3,
-      "arabic": "((اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لاَ إِلَهَ إِلاَّ أَنْتَ. اللَّهُمَّ  إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ، وَالفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ القَبْرِ، لاَ إِلَهَ إِلاَّ أَنْتَ)) (ثلاثَ مرَّاتٍ).",
-      "names": [],
-      "source": {
-        "source_id": "hisn",
-        "reference": "chapter 27, no. 82",
-        "grading": "",
-        "copied_from": "https://www.hisnmuslim.com/api/ar/27.json",
-        "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
-      },
-      "translations": {
-        "en": {
-          "text": "(O Allah, grant my body health, O Allah, grant my hearing health, O Allah, grant my sight health.  None has the right to be worshipped except You.)(three times) (O Allah, I take refuge with You from disbelief and poverty, and I take refuge with You from the punishment of the grave.  None has the right to be worshipped except You. (three times))",
-          "transliteration": "(Allahumma AAafinee fee badanee, allahumma AAafinee fee samAAee, allahumma AAafinee fee basaree, la ilaha illa ant.(three times).)(Allahumma innee aAAoothu bika minal-kufr, walfaqr, wa-aAAoothu bika min AAathabil-qabr, la ilaha illa ant (three times).)",
+        },
+        "bn": {
+          "text": "“হে আল্লাহ! আমি সকালে উপনীত হয়েছি। আপনাকে আমি সাক্ষী রাখছি, আরও সাক্ষী রাখছি আপনার ‘আরশ বহনকারীদেরকে, আপনার ফিরিশতাগণকে ও আপনার সকল সৃষ্টিকে, (এর উপর) যে- নিশ্চয় আপনিই আল্লাহ, একমাত্র আপনি ছাড়া আর কোনো হক্ব ইলাহ নেই, আপনার কোনো শরীক নেই, আর মুহাম্মাদ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম আপনার বান্দা ও রাসূল।” (৪ বার)",
           "source": {
-            "source_id": "hisn_en",
-            "reference": "chapter 27, no. 82",
+            "source_id": "hisn_bn",
+            "reference": "no. 80",
             "grading": "",
-            "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -284,6 +336,56 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "bs": {
+          "text": "Allah mi je sam dostatan, nema boga osim Njega. Na Njega se oslanjam, i On je Gospodar Arša Uzvišenog (uči se 7 puta ujutro i navečer).",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 83",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "«Allah bana yeter. O'ndan başka hak ilah yoktur. Ben sadece O'na güvenip dayanırım. O yüce Arş'ın sahibidir.» Yedi defa",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 83",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Cukup bagiku Allah (sebagai pelindung), tiada Tuhan (yang berhak disembah) kecuali Dia. Kepada-Nya aku bertawakkal dan Dia adalah Tuhan ‘Arasy yang Agung “.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 83",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আল্লাহই আমার জন্য যথেষ্ট, তিনি ছাড়া আর কোনো হক্ব ইলাহ নেই। আমি তাঁর ওপরই ভরসা করি। আর তিনি মহান ‘আরশের রব্ব।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 83",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Allah me suffit, il n’y a de divinité que Lui, c’est en Lui que je place ma confiance et Il est le Seigneur du Trône immense.",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 83",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -315,6 +417,46 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "bs": {
+          "text": "Allahu, molim Te za oprost i Tvoju zaštitu na dunjaluku i na ahiretu. Allahu, molim Te za oprost i zaštitu Tvoju u vjeri, na dunjaluku, u porodici i mojoj imovini. Allahu, zakloni moja sramna djela, a umiri moju bojazan. Allahu, sačuvaj me sa moje prednje strane, te od svega što me može zadesiti sa leđa, zdesne ili lijeve strane i odozgo. Prizivam Tvoju Veličinu da ne budem ščepan odozdo.",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 84",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Ya Allah, sesungguhnya aku mohon kepada-Mu ampunan dan keselamatan di dunia dan akhirat. Ya Allah sesungguhnya aku mohon kepada-Mu ampunan dan keselamatan: dalam agamaku, (kehidupan) duniaku, keluargaku, hartaku. Ya Allah tutuplah auratku (aib dan sesuatu yang tidak layak di lihat orang lain) dan berilah ketentraman di hatiku. Ya Allah, peliharalah aku dari arah depan, belakang, kanan, kiri dan atasku. Aku berlindung dengan kebesaran-Mu, agar aku tidak mendapat bahaya dari bawahku“.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 84",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“হে আল্লাহ! আমি আপনার নিকট দুনিয়া ও আখেরাতে ক্ষমা ও নিরাপত্তা প্রার্থনা করছি। হে আল্লাহ! আমি আপনার নিকট ক্ষমা এবং নিরাপত্তা চাচ্ছি আমার দীন, দুনিয়া, পরিবার ও অর্থ-সম্পদের। হে আল্লাহ! আপনি আমার গোপন ত্রুটিসমূহ ঢেকে রাখুন, আমার উদ্বিগ্নতাকে রূপান্তরিত করুন নিরাপত্তায়। হে আল্লাহ! আপনি আমাকে হিফাযত করুন আমার সামনের দিক থেকে, আমার পিছনের দিক থেকে, আমার ডান দিক থেকে, আমার বাম দিক থেকে এবং আমার উপরের দিক থেকে। আর আপনার মহত্ত্বের উসীলায় আশ্রয় চাই আমার নিচ থেকে হঠাৎ আক্রান্ত হওয়া থেকে”।",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 84",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "الهى! عفـو و عافيت دنـيا و آخرت را از تـو مى‏خواهم. بار الها! عفو و عافيت دين، دنيا، خانواده و مالم را از تو مسألت مى‏نمايم. بار الها! عيوب مرا بپوشان و ترس مرا به ايمنى مبدّل ساز. الهى! مرا از جلو، پشت سر، سمت راست و چپ و بالاى سرم، محافظت بفرما، و به بزرگى و عظمت تو پناه مى‏برم از اينكه بطور ناگهانى از طرف پايين كشته شوم",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 84",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -344,6 +486,56 @@
             "reference": "chapter 27, no. 85",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "Allahu, Poznavaoče skrivenog i pojavnog (svijeta), Sazdavatelju nebesa i Zemlje, Gospodaru svega i njegov Posjedovatelju, svjedočim da nema boga osim Tebe, Tebi se sklanjam pred zlom svoje duše, i pred zlom šejtana i njegovog širka, te da me sačuvaš od činjenja zla prema sebi ili bilo kome muslimanu.",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 85",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "Ey gizliyi ve açığı bilen, göklerin ve yerin yaratıcısı, her şeyin Rabbi ve sahibi olan Allah'ım! Senden başka hiçbir hak ilah olmadığına şahitlik ederim. Nefsimin şerrinden, Şeytan'ın şerrinden ve tuzağından, nefsime kötülük etmekten veya o kötülüğü bir Müslümana götürmekten sana sığınırım.",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 85",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Ya Allah, Yang Maha Mengetahui yang ghaib dan yang nyata. Wahai Tuhan Pencipta langit dan bumi, Tuhan segala sesuatu yang merajainya. Aku bersaksi bahwa tiada tuhan yang berhak disembah kecuali Engkau. Aku berlindung kepada-Mu dari kejahatan diriku, setan dan bala tentaranya, atau aku menjalankan kejelekan terhadap diriku atau mendorong orang Islam padanya“.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 85",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“হে আল্লাহ! হে গায়েব ও উপস্থিতের জ্ঞানী, হে আসমানসমূহ ও যমীনের স্রষ্টা, হে সব কিছুর রব্ব ও মালিক! আমি সাক্ষ্য দিচ্ছি যে, আপনি ছাড়া আর কোনো হক্ব ইলাহ নেই। আমি আপনার কাছে আশ্রয় চাই আমার আত্মার অনিষ্ট থেকে, শয়তানের অনিষ্টতা থেকে ও তার শির্ক বা তার ফাঁদ থেকে, আমার নিজের ওপর কোনো অনিষ্ট করা অথবা কোনো মুসলিমের দিকে তা টেনে নেওয়া থেকে।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 85",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "بار الها! اى داننده‏ى نهان و آشكار، آفريدگار آسمان‏ها و زمين، پروردگار و مالك هر چيز، من گواهى مى‏دهم كه بجز تو، معبود ديگرى«بحق» نيست، از شرّ نفس و از شرّ شيطان و دام فريبش، و از اينكه خود مرتكب كار بدى شوم و يا به مسلمانى، بدى برسانم، به تو پناه مى‏برم",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 85",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -380,6 +572,46 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "tr": {
+          "text": "Yerde de gökte de O’nun ismiyle birlikte hiçbir şeyin zarar veremeyeceği Allah’ın adıyla. O, her şeyi işitendir, her şeyi bilendir.",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 86",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আল্লাহর নামে, যার নামের সাথে আসমান ও যমীনে কোনো কিছুই ক্ষতি করতে পারে না। আর তিনি সর্বশ্রোতা, মহাজ্ঞানী।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 86",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "به نام خدايى كه با نام وى هيچ چيز در زمين و آسمان، گزندى نمى‏رساند، و او شنوا و دانا است",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 86",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Au Nom d’Allah dont la mention empêche toute chose de nuire, tant sur la terre que dans le ciel, et Il est l’Audient et l’Omniscient.",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 86",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -409,6 +641,36 @@
             "reference": "chapter 27, no. 87",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "Zadovoljan sam da mi je Allah Gospodar, vjera islam, Muhammed, a.s., vjerovjesnik (3X).",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 87",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "«Rab olarak Allah'tan razı oldum, din olarak İslam'dan razı oldum, Peygamber olarak Muhammed -sallallahu aleyhi ve sellem-'den razı oldum.» Üç kere okunur",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 87",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আল্লাহকে রব, ইসলামকে দীন ও মুহাম্মাদ সাল্লাল্লাহু আলাইহি ওয়াসাল্লামকে নবীরূপে গ্রহণ করে আমি সন্তুষ্ট।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 87",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -442,35 +704,54 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
-        }
-      }
-    },
-    {
-      "id": 89,
-      "chapter": 27,
-      "moments": [
-        "morning",
-        "evening"
-      ],
-      "repeat": 1,
-      "arabic": "((أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ، اللَّهُـمَّ إِنِّي أَسْأَلُكَ خَيْرَ هَذَا الْيَوْمِ:فَتْحَهُ، وَنَصْرَهُ، وَنورَهُ، وَبَرَكَتَهُ، وَهُدَاهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِيهِ وَشَرِّ مَا بَعْدَهُ)). [وإذا أمسى قال: أمسينا وأمسى الملك للَّه ربّ العالمين اللَّهم إني أسألك خير هذه الليلة: فتحها، ونصرها، ونورها، وبركتها، وهداها، وأعوذ بك من شر ما فيها، وشر ما بعدها.]",
-      "names": [],
-      "source": {
-        "source_id": "hisn",
-        "reference": "chapter 27, no. 89",
-        "grading": "",
-        "copied_from": "https://www.hisnmuslim.com/api/ar/27.json",
-        "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
-      },
-      "translations": {
-        "en": {
-          "text": "(We have reached the morning and at this very time all sovereignty belongs to Allah, Lord of the worlds. O Allah, I ask You for the good of this day, its triumphs and its victories, its light and its blessings and its guidance, and I take refuge in You from the evil of this day and the evil that follows it.)[For the evening, the supplication is read as follows:](We have reached the evening and at this very time all sovereignty belongs to Allah, Lord of the worlds. O Allah, I ask You for the good of tonight, its triumphs and its victories, its light and its blessings and its guidance, and I take refuge in You from the evil of tonight and the evil that follows it.)",
-          "transliteration": "(Asbahna wa-asbahal-mulku lillahi rabbil-AAalameen, allahumma innee as-aluka khayra hathal-yawm, fat-hahu, wanasrahu, wanoorahu, wabarakatahu, wahudahu, wa-aAAoothu bika min sharri ma feehi, washarri ma baAAdah.)[For the evening, the supplication is read as follows: ](Amsayna wa-amsal-mulku lillahi rabbil-AAalameen, allahumma innee as-aluka khayra hathihil-laylah, fat-haha, wanasraha, wanooraha, wabarakataha, wahudaha, wa-aAAoothu bika min sharri ma feeha washarri ma baAAdaha.)",
+        },
+        "bs": {
+          "text": "O Ti, Živi, Postojani Održavatelju, molim Te za Tvoju obilatu milost – popravi moje stanje u svakom pogledu i ne prepusti me meni samome ni jednoga trena.",
           "source": {
-            "source_id": "hisn_en",
-            "reference": "chapter 27, no. 89",
+            "source_id": "hisn_bs",
+            "reference": "no. 88",
             "grading": "",
-            "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Wahai Yang Maha Hidup dan Maha Terjaga, dengan rahmat-Mu aku minta pertolongan, perbaikilah segala urusanku dan jangan Engkau limpahkan (semua urusan) terhadap diriku walau sekejap mata“.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 88",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“হে চিরঞ্জীব, হে চিরস্থায়ী! আমি আপনার রহমতের অসীলায় আপনার কাছে উদ্ধার কামনা করি, আপনি আমার সার্বিক অবস্থা সংশোধন করে দিন, আর আমাকে আমার নিজের কাছে নিমেষের জন্যও সোপর্দ করবেন না।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 88",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "اى زنـده و پا بـرجا! بـه وسيله‏ى رحمت تـو از تـو كمك مى‏خواهم، همه‏ى امورم را اصلاح بفرما، و مرا به اندازه‏ى يك چشم به هم زدن به حال خود رها مكن",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 88",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Ô Vivant! Ô Toi qui es le Seul à être imploré pour ce que nous désirons! C’est à Ta Miséricorde que j’en appelle. Améliore ma situation et ne me livre pas à moi-même, ne serait-ce qu’un seul instant.",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 88",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -504,6 +785,26 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "tr": {
+          "text": "Biz, İslâm fıtratı üzere, ihlâs kelimesi üzere, Peygamberimiz Muhammed -sallallahu aleyhi ve sellem-'in dini üzere ve hanîf bir Müslüman olup müşriklerden olmayan atamız İbrahim'in dini üzere sabaha ulaştık.",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 90",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আমরা সকালে উপনীত হয়েছি ইসলামের ফিত্বরাতের ওপর, নিষ্ঠাপূর্ণ বাণী (তাওহীদ)-এর ওপর, আমাদের নবী মুহাম্মাদ সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের দীনের ওপর, আর আমাদের পিতা ইবরাহীম আলাইহিস সালামের মিল্লাতের ওপর- যিনি ছিলেন একনিষ্ঠ মুসলিম এবং যিনি মুশরিকদের অন্তর্ভুক্ত ছিলেন না”।",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 90",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -533,6 +834,66 @@
             "reference": "chapter 27, no. 91",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "Neka je slavljen i hvaljen Allah.",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 91",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "Allah'a hamt ederek, O'nu bütün eksiklik ve noksanlıklardan tenzih ederim.",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 91",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Maha Suci Allah dan segala puji (bagi-Nya)“. Dibaca seratus kali.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 91",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আমি আল্লাহর প্রশংসাসহ পবিত্রতা ও মহিমা ঘোষণা করছি।” (১০০ বার)",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 91",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "پاك و منزّه است خداوند، و من ستايش او را بيان مى‏كنم",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 91",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Gloire et pureté à Allah et à Lui la louange.",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 91",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -566,6 +927,36 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "bn": {
+          "text": "“একমাত্র আল্লাহ ছাড়া কোনো হক্ব ইলাহ নেই, তাঁর কোনো শরীক নেই, রাজত্ব তাঁরই, সমস্ত প্রশংসাও তাঁর, আর তিনি সকল কিছুর ওপর ক্ষমতাবান।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 92",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "بجز الله معبود ديگرى «بحق» نيست، او شريكى ندارد، پادشاهى از آنِ اوست، و او بر هر چيز توانا است",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 92",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Nulle divinité n’est digne d’être adorée en dehors d’Allah, Seul et sans associé. À lui appartiennent la Souveraineté absolue et la louange, et Il est Omnipotent",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 92",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -594,6 +985,36 @@
             "reference": "chapter 27, no. 93",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "Nema boga osim Allaha, Jedinoga, Koji druga nema. Njemu pripada vlast nad svim i sva pohvala. On sve može (nad svim ima moć).",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 93",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“একমাত্র আল্লাহ ছাড়া কোনো হক্ব ইলাহ নেই, তাঁর কোনো শরীক নেই, রাজত্ব তাঁরই, সমস্ত প্রশংসাও তাঁর, আর তিনি সকল কিছুর ওপর ক্ষমতাবান।” (সকালবেলা ১০০ বার বলবে)",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 93",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "هيچ معبودى«بحق» به جز الله وجود ندارد، يكتاست و شريكى براى او نيست، پادشاهى و حمد از آنِ اوست، و او بر هر چيز تواناست",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 93",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -626,6 +1047,56 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "bs": {
+          "text": "Neka je slavljen i hvaljen Allah u razmjerama brojnosti Njegovih stvorenih bića, u razmjeri Njegovog zadovoljstva, težine Njegova prijestolja (Arša) i mnoštva osebujnosti Njegovih riječi.",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 94",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "«Yarattıklarının sayısınca, kendisinin razı olacağı kadar, arşının ağırlığınca ve kelimelerinin çokluğunca Allah'a hamt ederek O'nu tüm noksanlıklardan tenzih ederim» Sabahlayınca üç kere okunur",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 94",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Maha Suci Allah, aku memuji-Nya sebanyak makhluk-Nya, sejauh kerelaan-Nya, seberat timbangan ‘Arasy-Nya dan sebanyak tinta tulisan kalimat-Nya “. Dibaca tiga kali.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 94",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আমি আল্লাহর প্রশংসাসহ পবিত্রতা ও মহিমা ঘোষণা করছি- তাঁর সৃষ্ট বস্তুসমূহের সংখ্যার সমান, তাঁর নিজের সন্তোষের সমান, তাঁর ‘আরশের ওজনের সমান ও তাঁর বাণীসমূহ লেখার কালি পরিমাণ (অগণিত অসংখ্য)”।",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 94",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Gloire, pureté et louange à Allah, autant de fois qu’il n’y a de créatures, autant qu’il ne faut pour obtenir Son agrément, autant que ne pèse Son Trône et autant qu’il ne faudrait d’encre pour écrire Ses paroles.",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 94",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -654,6 +1125,56 @@
             "reference": "chapter 27, no. 95",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "«Allah'ım! Senden faydalı ilim, helal rızık ve kabul olunan amel dilerim.» Sabahladığı zaman",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 95",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Ya Allah, sesungguhnya aku mohon kepada-Mu ilmu yang bermanfaat, rezki yang baik dan amal yang diterima“. Dibaca pagi hari.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 95",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“হে আল্লাহ! আমি আপনার নিকট উপকারী জ্ঞান, পবিত্র রিযিক এবং কবুলযোগ্য আমল প্রার্থনা করি।” (সকাল বেলা বলবে)",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 95",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "بار الها! از تو علم سودمند، رزق پاك و عمل مقبول مسألت مى‏نمايم",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 95",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Ô Seigneur! Fais-moi don d’une science utile, d’une saine subsistance et d’une œuvre agréée.",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 95",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -687,6 +1208,46 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "tr": {
+          "text": "Allah’tan beni bağışlamasını diler ve O'na tövbe ederim",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 96",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আমি আল্লাহর কাছে ক্ষমা প্রার্থনা করছি এবং তাঁর নিকটই তাওবা করছি”। (প্রতি দিন ১০০ বার)",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 96",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "من از الله طلب آمرزش مى‏كنم و به سوى او برمى‏گردم",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 96",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "J’implore le pardon d’Allah et à Lui je me repens.",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 96",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -715,6 +1276,56 @@
             "reference": "chapter 27, no. 97",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "Pomoću savršenih Allahovih riječi, zaštićujem se od zla svega onoga što je On stvorio (3X).",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 97",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "«Allah’ın yarattığı mahlukatın şerrinden, Allah’ın eksiksiz kelimelerine sığınırım.» Akşama ulaşınca üç kere okunur",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 97",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan apa yang Dia ciptakan“. Dibaca tiga kali pada sore hari.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 97",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আল্লাহর পরিপূর্ণ কালেমাসমূহের উসীলায় আমি তাঁর নিকট তাঁর সৃষ্টির ক্ষতি থেকে আশ্রয় চাই।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 97",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Je me réfugie auprès des paroles parfaites d’Allah contre le mal de ce qu’Il a créé .",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 97",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -748,6 +1359,26 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/27.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "bn": {
+          "text": "“হে আল্লাহ! আপনি সালাত ও সালাম পেশ করুন আমাদের নবী মুহাম্মাদের ওপর।” [সকাল-বিকাল ১০ বার করে]",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 98",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Ô Seigneur! Accorde Tes bénédictions et la paix à notre Prophète Muhammad.",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 98",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -777,6 +1408,66 @@
             "reference": "chapter 8, no. 12",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/8.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "U ime Allaha.",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 12",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "Bismillah",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 12",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Dengan nama Allah (aku berwudhu)”.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 12",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "‘আল্লাহর নামে’",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 12",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "به نام خدا",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 12",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "‘Au nom d'Allah.’",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 12",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -810,35 +1501,34 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/9.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
-        }
-      }
-    },
-    {
-      "id": 14,
-      "chapter": 9,
-      "moments": [
-        "before_prayer"
-      ],
-      "section": "afterWudu",
-      "repeat": 1,
-      "arabic": "(اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ)",
-      "names": [],
-      "source": {
-        "source_id": "hisn",
-        "reference": "chapter 9, no. 14",
-        "grading": "",
-        "copied_from": "https://www.hisnmuslim.com/api/ar/9.json",
-        "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
-      },
-      "translations": {
-        "en": {
-          "text": "(O Allah, make me of those who return to You often in repentance and make me of those who remain clean and pure.)",
-          "transliteration": "(Allahummaj-AAalnee minat-tawwabeena wajAAalnee minal-mutatahhireen.)",
+        },
+        "id": {
+          "text": "“Aku bersaksi, bahwa tiada Tuhan yang haq kecuali Allah, Yang Maha Esa dan tiada sekutu bagi-Nya. Aku bersaksi, bahwa Muhammad adalah hamba dan utusan-Nya”.",
           "source": {
-            "source_id": "hisn_en",
-            "reference": "chapter 9, no. 14",
+            "source_id": "hisn_id",
+            "reference": "no. 13",
             "grading": "",
-            "copied_from": "https://www.hisnmuslim.com/api/en/9.json",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আমি সাক্ষ্য দিচ্ছি যে, একমাত্র আল্লাহ ছাড়া কোনো হক্ব ইলাহ নেই, তাঁর কোনো শরীক নেই। আমি আরও সাক্ষ্য দিচ্ছি যে, মুহাম্মাদ তাঁর বান্দা ও রাসূল”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 13",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "شهادت مى‏دهم كه بجز الله، معبودى «بحق» وجود ندارد، يكتاست وشريكى براى او نيست، وشهادت مى‏دهم كه محمد، بنده و فرستاده‏ى اوست",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 13",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -872,6 +1562,66 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/9.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "bs": {
+          "text": "Tebi pripada slava i pohvala, Allahu moj. Svjedočim da nema boga osim Tebe. Od Tebe oprost tražim i samo se Tebi kajem.",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 15",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "Allah'ım! Sana hamt ederek, seni tüm noksan sıfatlardan tenzih ederim. Senden başka hak ilah olmadığına şehadet ederim. Senden bağışlanma diler ve sana tevbe ederim.",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 15",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Maha Suci Engkau, ya Allah, aku memuji kepada-Mu. Aku bersaksi, bahwa tiada Tuhan yang haq di sembah selain Engkau, aku minta ampun dan bertaubat kepada-Mu”.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 15",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“হে আল্লাহ! আপনার প্রশংসাসহ পবিত্রতা ও মহিমা ঘোষণা করছি। আমি সাক্ষ্য দেই যে, আপনি ছাড়া কোনো হক্ব ইলাহ নেই, আমি আপনার কাছে ক্ষমা প্রার্থনা করছি এবং আপনার নিকট তাওবা করছি”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 15",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "خداوندا! پاكى تو را بيان مى‏كنم، و تو را ستايش مى‏نمايم، و گواهى مى‏دهم كه بجز تو، ديگر معبودى «بحق» نيست، از تو طلب مغفرت مى‏كنم، و در حضورت توبه مى‏نمايم",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 15",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Gloire à Toi Seigneur, et par Ta louange, j’atteste qu’il n’est de divinité que Toi, je Te demande pardon et je me repens auprès de Toi.",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 15",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -901,6 +1651,36 @@
             "reference": "chapter 15, no. 22",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/15.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Seseorang yang mendengarkan adzan, hendaklah mengucapkan sebagaimana yang diucapkan oleh muadzin, kecuali dalam kalimat: Hayya ‘alash shalaah dan Hayya ‘alal falaah. Maka mengucapkan: ’Laa haula wala quwwata Illa billah’.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 22",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "আল্লাহর সাহায্য ছাড়া (পাপ কাজ থেকে দূরে থাকার) কোনো উপায় এবং (সৎকাজ করার) কোনো শক্তি কারো নেই",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 22",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Répéter après le muʾadhdhin sauf après “Venez à la prière, accourrez au succès!”, alors on dit: Il n’y a de puissance ni de force qu’en Allah.",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 22",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -934,6 +1714,56 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/15.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "bs": {
+          "text": "I ja svjedočim da nema boga osim Allaha, Jedinoga, Koji druga nema, te svjedočim da je Muhammed rob Njegov i Poslanik Njegov. Zadovoljan sam time što je moj Gospodar Allah, što je moj poslanik Muhammed, što je moja vjera islam.",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 23",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "Ben de tek olan ve ortağı bulunmayan Allah’tan başka hak ilah olmadığına ve Muhammed'in - sallallahu aleyhi ve sellem- O’nun kulu ve rasûlü olduğuna şahitlik ederim. Rab olarak Allah'tan razı oldum, rasûl olarak Muhammed'den -sallallahu aleyhi ve sellem- razı oldum ve din olarak İslam'dan razı oldum.",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 23",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Aku bersaksi, bahwa tiada Tuhan yang haq selain Allah, Yang Maha Esa, tidak ada sekutu bagi-Nya dan sesungguhnya Muhammad adalah hamba dan utusan-Nya. Aku rela Allah sebagai Tuhanku, Muhammad sebagai Rasul dan Islam sebagai agama (yang benar).",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 23",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আমি সাক্ষ্য দিচ্ছি যে, একমাত্র আল্লাহ ছাড়া কোনো হক্ব ইলাহ নেই, তাঁর কোনো শরীক নেই। আমি আরো সাক্ষ্য দিচ্ছি যে, মুহাম্মাদ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম তাঁর বান্দাহ ও রাসূল। আমি আল্লাহকে রব্ব, মুহাম্মাদ সাল্লাল্লাহু আলাইহি ওয়াসাল্লামকে রাসূল এবং ইসলামকে দীন হিসেবে গ্রহণ করে সন্তুষ্ট।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 23",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Moi aussi j’atteste qu’il n’y a nule de divinité digne d’adoration qu’Allah Seul sans associé et que Mohammed est son serviteur et Son messager: j’agrée Allah comme mon Seigneur, Mohammed comme messager et l’islam comme religion.",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 23",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -963,6 +1793,36 @@
             "reference": "chapter 15, no. 24",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/15.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "Müezzinin söylediklerini tekrar ettikten sonra Peygamber -sallallahu aleyhi ve sellem-'e salâtu selâm getirir.",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 24",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "মুয়াযযিনের কথার জবাব দেওয়া শেষ করার পর রাসূলুল্লাহ্‌ সাল্লাল্লাহু আলাইহি ওয়াসাল্লামের ওপর দুরূদ পড়বে।",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 24",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "‘Après avoir répondu à l'appel du muʾadhdhin, on doit dire le salut sur le prophète’",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 24",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -996,6 +1856,26 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/15.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "tr": {
+          "text": "Ey şu eksiksiz davetin ve kılınacak namazın Rabbi Allah'ım! Muhammed -sallallahu aleyhi ve sellem-'e vesileyi ve fazileti ver. Onu, kendisine vadettiğin Makâm-ı Mahmûd'a ulaştır. [Şüphesiz ki sen sözünden dönmezsin.]",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 25",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“হে আল্লাহ! এই পরিপূর্ণ আহ্বান এবং প্রতিষ্ঠিত সালাতের রব্ব! মুহাম্মাদ সাল্লাল্লাহু আলাইহি ওয়াসাল্লামকে উসীলা তথা জান্নাতের একটি স্তর এবং ফযীলত তথা সকল সৃষ্টির ওপর অতিরিক্ত মর্যাদা দান করুন। আর তাঁকে মাকামে মাহমূদে (প্রশংসিত স্থানে) পৌঁছে দিন, যার প্রতিশ্রুতি আপনি তাঁকে দিয়েছেন। নিশ্চয় আপনি প্রতিশ্রুতি ভঙ্গ করেন না।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 25",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -1025,6 +1905,66 @@
             "reference": "chapter 15, no. 26",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/15.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "Za sebe se moli Allahu između ezana i ikameta, jer se tada dova ne odbija.",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 26",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "Ezan ile kamet arasında kendisi için dua eder; zira o vakit yapılan dua reddedilmez.",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 26",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "Berdo’a untuk diri sendiri antara adzan dan iqamah, sebab do’ pada waktu itu dikabulkan.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 26",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আযান ও ইকামতের মধ্যবর্তী সময়ে নিজের জন্য দো‘আ করবে। কেননা ঐ সময়ের দো‘আ প্রত্যাখ্যান করা হয় না।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 26",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "شخص در بين اذان و اقامه براى خودش دعا كند، چرا كه دعا در اين هنگام رد نمى‏شود",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 26",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Invoquer Allah pour soi entre le premier appel et le second car l’invocation à ce moment-là n’est jamais rejetée.",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 26",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -1059,6 +1999,36 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/25.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "bs": {
+          "text": "Allaha za oprost molim (3X), Allahu, Ti si Es-Selam i od Tebe je selam, blagodaran si Ti, Koji posjeduješ veličinu i plemenitost.",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 66",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Aku minta ampun kepada Allah “(dibaca tiga kali), “ Ya Allah, Engkau pemberi keselamatan, dan dari-Mu keselamatan, Maha Suci Engkau, wahai Tuhan Yang Maha Agung dan Maha Mulia “.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 66",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "از الله طلب آمرزش مى‏كنم [سه مرتبه] الهى تو سلامى، و سلامتى از جانب تو است، تو بسيار بابركتى، اى صاحب عظمت و بزرگى",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 66",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -1087,6 +2057,46 @@
             "reference": "chapter 25, no. 67",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/25.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "Nema boga osim Allaha, Jedinoga, Koji druga nema. Njemu pripada sva vlast i On nad svakom stvari ima moć. Allahu, niko ne može spriječiti ono što si Ti dao, a niti dati ono što Ti ne daješ. Nikome ko posjeduje moć (bogatstvo, porijeklo) neće protiv Tebe koristi njegova moć.",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 67",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Tiada Tuhan selain Allah Yang Maha Esa, tidak ada sekutu bagi-Nya. Bagi-Nya puji dan bagi-Nya Kerajaan. Dia Maha Kuasa atas segala sesuatu. Ya Allah tidak ada yang dapat mencegah apa yang Engkau berikan dan tidak ada yang mampu memberi apa yang Engkau cegah. Nasib baik seseorang tiada berguna untuk menyelamatkan ancaman dari-Mu",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 67",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“একমাত্র আল্লাহ ছাড়া কোনো হক্ব ইলাহ নেই, তাঁর কোনো শরীক নেই, রাজত্ব তাঁরই, সমস্ত প্রশংসাও তাঁর, আর তিনি সকল কিছুর ওপর ক্ষমতাবান।” (তিনবার) হে আল্লাহ, আপনি যা প্রদান করেছেন তা বন্ধ করার কেউ নেই, আর আপনি যা রুদ্ধ করেছেন তা প্রদান করার কেউ নেই। আর কোনো ক্ষমতা-প্রতিপত্তির অধিকারীর ক্ষমতা ও প্রতিপত্তি আপনার কাছে কোনো উপকারে আসবে না।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 67",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "معبودى «بحق» بجز الله، وجود ندارد. شريكى ندارد، پادشاهى از آنِ اوست، ستايش شايسته‏ى اوست، و او بر هر چيزى توانا است، الهى! آن‏چه تـو بـدهى، هيچ كس مانع آن نمى‏گردد، و آنچه تو منع كنى، هيچ كس نمى‏تواند آنرا بدهد. توانگر، او را ثروتش از عذاب تو نجات نمى‏دهد، و «تمامى شكوه و» ثروت از آنِ تو است",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 67",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -1119,6 +2129,56 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/25.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "bs": {
+          "text": "Nema boga osim Allaha, Jedinoga, Koji druga nema. Njemu pripada sva vlast i sva zahvalnost. On nad svačim ima moć. Nema snage niti moći osim s Allahovom snagom i moći. Nema boga osim Allaha i nikoga mimo Njega ne obožavamo. Njemu pripada sva blagodat, obilje i lijepa pohvala. Nema boga osim Allaha. Njemu iskreno vjeru ispovijedamo, makar se to bezbožnicima i ne dopadalo.",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 68",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "Bir ve ortağı olmayan Allah’tan başka hak ilah yoktur. Mülk O’nundur, hamt O’nadır, O’nun her şeye gücü yeter. Ondan başka güç ve kuvvet yoktur. O'ndan başka hak ilah yoktur. Ancak ona ibadet ederiz, nimet O'nundur, fazilet O'nundur. Güzel övgü O'nadır. Allah'tan başka hak ilah yoktur. Kâfirler hoş görmese de dini yalnızca O'na halis kılarız.",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 68",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Tiada Tuhan yang berhak disembah selain Allah, Yang Maha Esa, tidak ada sekutu bagi-Nya. Bagi-Nya kerajaan dan pujaan. Dia Maha Kuasa atas segala sesuatu. Tidak ada daya dan kekuatan kecuali (dengan pertolongan) Allah. Tiada Tuhan yang berhak disembah selain Allah. Kami tidak menyembah kecuali kepada-Nya. Baginya nikmat, anugerah, dan pujaan yang baik. Tiada Tuhan yang berhak disembah selain Allah, dengan memurnikan ibadah kepada-Nya, sekalipun orang-orang kafir membencinya “.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 68",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“একমাত্র আল্লাহ ছাড়া কোনো হক্ব ইলাহ নেই, তাঁর কোনো শরীক নেই, রাজত্ব তাঁরই, সমস্ত প্রশংসাও তাঁর, আর তিনি সকল কিছুর ওপর ক্ষমতাবান। আল্লাহর সাহায্য ছাড়া (পাপ কাজ থেকে দূরে থাকার) কোনো উপায় এবং (সৎকাজ করার) কোনো শক্তি নেই। আল্লাহ ছাড়া কোনো হক্ব ইলাহ নেই, আমরা কেবল তাঁরই ইবাদত করি, নি‘আমতসমূহ তাঁরই, যাবতীয় অনুগ্রহও তাঁর এবং উত্তম প্রশংসা তাঁরই। আল্লাহ ছাড়া কোনো হক্ব ইলাহ নেই, আমরা তাঁর দেওয়া দীনকে একনিষ্ঠভাবে মান্য করি, যদিও কাফিররা তা অপছন্দ করে”।",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 68",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "معبودى بجز الله «بحق» وجود ندارد، يگانه اوست و شريكى ندارد، پادشاهى از آنِ اوست، و ستايش مخصوص اوست، و او بر هر چيز توانا است. هيچ نيروى بازدارنده از گناهان و توفيق دهنده به نيكى، به جز الله وجود ندارد. هيچ معبودى جز او «بحق» نيست. جز او كسى ديگر را عبادت نمى‏كنيم، نعمت و فضل از آنِ اوست، ستايش نيكو مخصوص اوست، معبودى بجز او وجود ندارد، همه‏ى ما با اخلاص او را بندگى مى‏كنيم هر چند كافران دوست نداشته باشند",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 68",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -1147,6 +2207,36 @@
             "reference": "chapter 25, no. 69",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/25.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "Slava Allahu i svaka Mu hvala. Allah je najveći (33X), nema boga osim Allaha, Jedinoga, Koji druga nema. Njemu pripada vlast i hvala. On nad svim ima moć.",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 69",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Maha Suci Allah, Segala puji bagi Allah, Allah Maha Besar “ (di-baca 33 kali), “Tiada Tuhan yang berhak disembah selain Allah semata, tidak ada sekutu bagi-Nya, bagi-Nya kerajaan, bagi-Nya pujian dan Dia berkuasa atas segala sesuatu “.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 69",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আল্লাহ কতই না পবিত্র-মহান। সকল প্রশংসা আল্লাহর জন্য। আল্লাহ সবচেয়ে বড়।” (৩৩ বার) “একমাত্র আল্লাহ ছাড়া কোনো হক্ব ইলাহ নেই, তাঁর কোনো শরীক নেই, রাজত্ব তাঁরই, সকল প্রশংসা তাঁরই এবং তিনি সবকিছুর ওপর ক্ষমতাবান।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 69",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }
@@ -1217,6 +2307,36 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/25.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "id": {
+          "text": "“Allah, tidak ada Tuhan (yang berhak disembah), melainkan Dia yang hidup kekal, lagi terus menerus mengurus (makhluk-Nya). Tidak mengantuk dan tidak tidur. Kepunyaan-Nya apa yang di langit dan di bumi. Tiada yang dapat memberi syafa’at di sisi Allah tanpa seizin-Nya. Allah mengetahui apa-apa yang ada di hadapan mereka dan di belakang mereka. Dan mereka tidak mengetahui apa-apa dari ilmu Allah, melainkan apa yang dikehendaki-Nya. Kursi Allah meliputi langit dan bumi. Dan Allah tidak merasa berat memelihara keduanya. Dan Allah Maha Tinggi lagi Maha Besar”.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 71",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“আল্লাহ, তিনি ছাড়া কোনো সত্য ইলাহ্ নেই। তিনি চিরঞ্জীব, সর্বসত্তার ধারক। তাঁকে তন্দ্রাও স্পর্শ করতে পারে না, নিদ্রাও নয়। আসমানসমূহে যা রয়েছে ও যমীনে যা রয়েছে সবই তাঁর। কে সে, যে তাঁর অনুমতি ব্যতীত তাঁর কাছে সুপারিশ করবে? তাদের সামনে ও পিছনে যা কিছু আছে তা তিনি জানেন। আর যা তিনি ইচ্ছে করেন তা ছাড়া তাঁর জ্ঞানের কোনো কিছুকেই তারা পরিবেষ্টন করতে পারে না। তাঁর ‘কুরসী’ আসমানসমূহ ও যমীনকে পরিব্যাপ্ত করে আছে; আর এ দু’টির রক্ষণাবেক্ষণ তাঁর জন্য বোঝা হয় না। আর তিনি সুউচ্চ সুমহান।”",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 71",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "خداوند هيچ معبودى «بحق» جز او نيست، خداوندى كه زنده و قائم به ذات خويش است، هيچ گاه خواب سبك و سنگين او را فرا نمى‏گيرد، براى اوست آنچه در آسمان‏ها و زمين است، كيست كه نزد او جز به فرمانش شفاعت كند، آنچه را پيش روى آنها «بندگان» و پشت سر آنهاست مى‏داند، و از گذشته و آينده‏ى آنان آگاه است، آنها جز به مقدارى كه او بخواهد احاطه به علم او ندارند، كرسى او آسمان‏ها و زمين را دربرگرفته و حفظ و نگهدارى آسمان و زمين براى او گران نيست، و او بلند مرتبه و باعظمت است",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 71",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -1247,6 +2367,56 @@
             "copied_from": "https://www.hisnmuslim.com/api/en/25.json",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "bs": {
+          "text": "Nema boga osim Allaha, Jedinoga, Koji druga nema. Njemu pripada sva vlast i zahvalnost. On oživljava i usmrćuje, i On nad svim ima moć (uči se deset puta poslije sabahskog i akšamskog namaza).",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 72",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "«Allah'tan başka hak ilah yoktur. O birdir, hiçbir ortağı yoktur. Mülk O’nundur, hamt O’nadır. Diriltir ve öldürür ve O'nun her şeye gücü yeter.» (Bu zikir) akşam ve sabah namazından sonra on defa okunur.",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 72",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Tiada Tuhan yang berhak disembah selain Allah semata, tidak ada sekutu bagi-Nya, bagi-Nya kerajaan, bagi-Nya pujian, Dia Menghidupkan dan Mematikan dan Dia berkuasa atas segala sesuatu”, Dibaca sepuluh kali setelah shalat Maghrib dan Subuh.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 72",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“একমাত্র আল্লাহ ছাড়া কোনো হক্ব ইলাহ নেই, তাঁর কোনো শরীক নেই, রাজত্ব তারই এবং সকল প্রশংসা তাঁর। তিনিই জীবিত করেন এবং মৃত্যু দান করেন। আর তিনি সকল কিছুর ওপর ক্ষমতাবান”। মাগরিব ও ফজরের সালাতের পর উপরোক্ত যিকির ১০ বার করে করবে।",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 72",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "معبودى«بحق» بجز الله يگانه نيست، شريكى ندارد، پادشاهى از آنِ اوست و ستايش مر او راست، زنده مى‏كند و مى‏ميراند، و او بر هر چيز تواناست",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 72",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
         }
       }
     },
@@ -1275,6 +2445,66 @@
             "reference": "chapter 25, no. 73",
             "grading": "",
             "copied_from": "https://www.hisnmuslim.com/api/en/25.json",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "Allahu, od Tebe molim korisno znanje, lijepu nafaku i djelo prihvaćeno kod Tebe (uči se nakon selama sabahskog farza).",
+          "source": {
+            "source_id": "hisn_bs",
+            "reference": "no. 73",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "Allah'ım! Senden faydalı ilim, helal rızık ve kabul olunmuş amel isterim.",
+          "source": {
+            "source_id": "hisn_tr",
+            "reference": "no. 73",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "id": {
+          "text": "“Ya Allah, sesungguhnya aku mohon kepada-Mu ilmu yang bermanfaat, rezki yang baik dan amal yang diterima “ . Diucapkan setelah salam khusus shalat Subuh.",
+          "source": {
+            "source_id": "hisn_id",
+            "reference": "no. 73",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bn": {
+          "text": "“হে আল্লাহ! আমি আপনার নিকট উপকারী জ্ঞান, পবিত্র রিযিক এবং কবুলযোগ্য আমল প্রার্থনা করি।” এটি ফজর সালাতের সালাম ফিরানোর পর পড়বে।",
+          "source": {
+            "source_id": "hisn_bn",
+            "reference": "no. 73",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "الهى! از تـو علم سـودمنـد، روزى پاك و عمل مقبـول را مى‏خواهم",
+          "source": {
+            "source_id": "hisn_fa",
+            "reference": "no. 73",
+            "grading": "",
+            "copied_from": "https://islamhouse.com/fa/books/647/",
+            "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Ô Seigneur! Fais-moi don d’une science utile, d’une saine subsistance et d’une œuvre agrée.",
+          "source": {
+            "source_id": "hisn_fr",
+            "reference": "no. 73",
+            "grading": "",
+            "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
         }

@@ -229,3 +229,25 @@ Newest at the bottom. Each line is a call made without asking, and why.
     no other language, and no structured, attributed source for the other 7
     languages was found. The rule forbids producing translations, so nothing
     was written. Users of those languages see Arabic with the English text.
+73. **Adhkar translations copied from published books (replaces 72).** At
+    Ali's instruction ("try to find them translated already"), the published
+    Hisn al-Muslim book files on IslamHouse.com were downloaded for Bosnian,
+    Turkish, Indonesian, Bengali, Persian and French. A dua's translation is
+    stored only when it is one exact, unbroken passage of the book text;
+    `npm run check:exact` enforces this. Coverage of the 36 adhkar: bn 33,
+    id 25, bs 21, tr 21, fa 20, fr 19. Gaps show the English text. Passages
+    were left out on review when the book drops part of the dua, loses the
+    honorific symbol, gives only an instruction, or prints an obvious error
+    (`left_out_on_review` in `sources/hisn-translations/*.json`).
+    Nothing was translated by the assistant or a machine.
+74. **Urdu adhkar stay in English.** The IslamHouse Urdu files are scans. The
+    only clean Urdu text found is a different, abridged edition
+    (islamicurdubooks.com, Zubair Ali Zai) marked "All rights reserved", so it
+    was not copied. Needs Ali's decision.
+75. **Five adhkar left out as weak.** That Urdu edition prints a grading under
+    each entry. It marks nos. 14, 75, 81, 82 and 89 as weak (da'if), so
+    following "hadith daif no" they are no longer built into the app (41 to
+    36). The notes are in `sources/hisn-gradings.json`. Other scholars grade
+    some of these differently; restoring one is a one-line change for Ali.
+76. **The book files are not committed.** `sources/raw/hisn-translations/` is
+    ignored like the Quran files; their hashes are in `raw-hashes.json`.

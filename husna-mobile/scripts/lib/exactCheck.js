@@ -12,7 +12,9 @@ function same(problems, where, stored, source) {
   else if (stored !== source) problems.push(`${where}: differs from the downloaded source`);
 }
 
-function checkAdhkar(items, rowsFor) {
+const squash = s => s.replace(/\s+/g, ' ').trim();
+
+function checkAdhkar(items, rowsFor, bookFor) {
   const problems = [];
   let compared = 0;
   for (const item of items) {
@@ -28,6 +30,15 @@ function checkAdhkar(items, rowsFor) {
       same(problems, `${where} english`, en.text, row && row.TRANSLATED_TEXT.trim());
       same(problems, `${where} transliteration`, en.transliteration, row && (row.LANGUAGE_ARABIC_TRANSLATED_TEXT || '').trim());
       compared += 2;
+    }
+    for (const [lang, t] of Object.entries(item.translations || {})) {
+      if (lang === 'en') continue;
+      const book = bookFor ? bookFor(lang) : null;
+      if (book === null || book === undefined) problems.push(`${where} ${lang}: not found in the downloaded source`);
+      else if (!t.text || t.text !== squash(t.text) || !squash(book).includes(t.text)) {
+        problems.push(`${where} ${lang}: is not an exact passage of the downloaded book`);
+      }
+      compared++;
     }
   }
   return { problems, compared };

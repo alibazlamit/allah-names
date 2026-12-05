@@ -84,8 +84,10 @@ in decision 69.
 - Labels: every new label exists in all 9 languages, enforced by a test.
   They were written by the assistant and are not religious text.
 - Ayat: all 52 have the 8 published translations from Tanzil.
-- Adhkar: Arabic and English only. No source was found for the other 7
-  languages, and translations may not be produced (decision 72).
+- Adhkar: 36 items (5 left out as weak, decision 75). Translations copied
+  from published books, each checked as an exact passage: Bengali 33,
+  Indonesian 25, Bosnian 21, Turkish 21, Persian 20, French 19 of 36.
+  Gaps and all of Urdu show the English text (decisions 73, 74).
 
 ## What Ali needs to do
 

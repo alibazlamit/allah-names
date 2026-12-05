@@ -12,6 +12,13 @@ const CHAPTERS = [
   { chapter: 25, moment: 'after_prayer' },
 ];
 const OUT = path.join(__dirname, '..', 'data', 'adhkar.json');
+const SOURCES = path.join(__dirname, '..', 'sources');
+const LANGS = ['bs', 'tr', 'id', 'bn', 'fa', 'fr'];
+const readJson = file => JSON.parse(fs.readFileSync(file, 'utf8'));
+
+const gradings = readJson(path.join(SOURCES, 'hisn-gradings.json')).items;
+const WEAK = new Set(Object.keys(gradings).filter(id => gradings[id].note.includes('ضعيف')).map(Number));
+const published = Object.fromEntries(LANGS.map(l => [l, readJson(path.join(SOURCES, 'hisn-translations', l + '.json'))]));
 
 // The matcher only compares spelling. These two hits are ordinary words, not Names:
 // no. 83 'the Throne, the Great' and no. 73 'after the salam of the prayer'.
@@ -43,6 +50,7 @@ async function chapter(lang, id) {
     const ar = await chapter('ar', ch);
     const en = await chapter('en', ch);
     for (const row of ar.rows) {
+      if (WEAK.has(row.ID)) continue;
       const enRow = en.rows.find(r => r.ID === row.ID);
       const prev = prevById.get(row.ID);
       const arabic = row.ARABIC_TEXT.trim();
@@ -78,11 +86,27 @@ async function chapter(lang, id) {
           },
         };
       }
+      for (const lang of LANGS) {
+        const text = published[lang].items[row.ID];
+        if (!text) continue;
+        const prevTr = prev && prev.translations[lang];
+        item.translations[lang] = {
+          text,
+          source: {
+            source_id: 'hisn_' + lang,
+            reference: `no. ${row.ID}`,
+            grading: '',
+            copied_from: published[lang].source_url,
+            verified_by: keep(prevTr && { text: prevTr.text, verified_by: prevTr.source.verified_by }, text),
+          },
+        };
+      }
       items.push(item);
     }
   }
   fs.writeFileSync(OUT, JSON.stringify({ items }, null, 2) + '\n');
   const count = m => items.filter(i => i.moments.includes(m)).length;
+  console.log(`left out as weak: ${[...WEAK].join(', ')}`);
   console.log(`adhkar: ${items.length} items. morning ${count('morning')}, evening ${count('evening')}, before prayer ${count('before_prayer')}, after prayer ${count('after_prayer')}`);
   for (const i of items) console.log(i.id, i.moments.join('+'), 'x' + i.repeat, 'names:', i.names.join(','));
 })().catch(e => { console.error(e); process.exit(1); });
