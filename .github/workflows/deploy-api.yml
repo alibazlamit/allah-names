@@ -19,9 +19,5 @@ jobs:
           host: ${{ secrets.API_SSH_HOST }}
           username: ${{ secrets.API_SSH_USER }}
           key: ${{ secrets.API_SSH_KEY }}
-          script: |
-            cd ~/allah-names
-            git pull origin main
-            cd husna-api
-            npm install --production
-            pm2 restart husna-api || pm2 start server.js --name husna-api
+          # The key is locked on the server to /root/husna/deploy.sh (backup, pull, docker compose up).
+          script: deploy
