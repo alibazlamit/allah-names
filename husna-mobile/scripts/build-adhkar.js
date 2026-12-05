@@ -1,0 +1,88 @@
+const fs = require('fs');
+const path = require('path');
+const { fetchRaw } = require('./lib/fetchRaw');
+const { findNames } = require('./lib/nameMatch');
+
+const BASE = 'https://www.hisnmuslim.com/api';
+const CHAPTERS = [
+  { chapter: 27, moment: 'daily' },
+  { chapter: 8, moment: 'before_prayer', section: 'beforeWudu' },
+  { chapter: 9, moment: 'before_prayer', section: 'afterWudu' },
+  { chapter: 15, moment: 'before_prayer', section: 'adhan' },
+  { chapter: 25, moment: 'after_prayer' },
+];
+const OUT = path.join(__dirname, '..', 'data', 'adhkar.json');
+
+// The matcher only compares spelling. These two hits are ordinary words, not Names:
+// no. 83 'the Throne, the Great' and no. 73 'after the salam of the prayer'.
+const NOT_A_NAME = { 83: [33], 73: [5] };
+
+const MORNING_ONLY = /\([^()]*إذا أصبحَ?\)\.?\s*$/;
+const EVENING_ONLY = /\([^()]*إذا أمسى\)\.?\s*$/;
+
+function momentsFor(moment, arabic) {
+  if (moment !== 'daily') return [moment];
+  if (MORNING_ONLY.test(arabic)) return ['morning'];
+  if (EVENING_ONLY.test(arabic)) return ['evening'];
+  return ['morning', 'evening'];
+}
+
+async function chapter(lang, id) {
+  const url = `${BASE}/${lang}/${id}.json`;
+  const json = JSON.parse(await fetchRaw(url, `hisn/${lang}-${id}.json`));
+  return { url, rows: Object.values(json)[0] };
+}
+
+(async () => {
+  const previous = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')).items : [];
+  const prevById = new Map(previous.map(i => [i.id, i]));
+  const keep = (prev, text) => (prev && prev.text === text ? prev.verified_by || '' : '');
+
+  const items = [];
+  for (const { chapter: ch, moment, section } of CHAPTERS) {
+    const ar = await chapter('ar', ch);
+    const en = await chapter('en', ch);
+    for (const row of ar.rows) {
+      const enRow = en.rows.find(r => r.ID === row.ID);
+      const prev = prevById.get(row.ID);
+      const arabic = row.ARABIC_TEXT.trim();
+      const item = {
+        id: row.ID,
+        chapter: ch,
+        moments: momentsFor(moment, arabic),
+        ...(section ? { section } : {}),
+        repeat: Number(row.REPEAT) || 1,
+        arabic,
+        names: findNames(arabic).filter(n => !(NOT_A_NAME[row.ID] || []).includes(n)),
+        source: {
+          source_id: 'hisn',
+          reference: `chapter ${ch}, no. ${row.ID}`,
+          grading: '',
+          copied_from: ar.url,
+          verified_by: keep(prev && { text: prev.arabic, verified_by: prev.source.verified_by }, arabic),
+        },
+        translations: {},
+      };
+      if (enRow && enRow.TRANSLATED_TEXT && enRow.TRANSLATED_TEXT.trim()) {
+        const text = enRow.TRANSLATED_TEXT.trim();
+        const prevEn = prev && prev.translations.en;
+        item.translations.en = {
+          text,
+          transliteration: (enRow.LANGUAGE_ARABIC_TRANSLATED_TEXT || '').trim(),
+          source: {
+            source_id: 'hisn_en',
+            reference: `chapter ${ch}, no. ${row.ID}`,
+            grading: '',
+            copied_from: en.url,
+            verified_by: keep(prevEn && { text: prevEn.text, verified_by: prevEn.source.verified_by }, text),
+          },
+        };
+      }
+      items.push(item);
+    }
+  }
+  fs.writeFileSync(OUT, JSON.stringify({ items }, null, 2) + '\n');
+  const count = m => items.filter(i => i.moments.includes(m)).length;
+  console.log(`adhkar: ${items.length} items. morning ${count('morning')}, evening ${count('evening')}, before prayer ${count('before_prayer')}, after prayer ${count('after_prayer')}`);
+  for (const i of items) console.log(i.id, i.moments.join('+'), 'x' + i.repeat, 'names:', i.names.join(','));
+})().catch(e => { console.error(e); process.exit(1); });

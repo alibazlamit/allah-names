@@ -12,6 +12,7 @@ import Dedication from './components/Dedication';
 import AudioPlayer from './components/AudioPlayer';
 import HelpModal from './components/HelpModal';
 import QuizMode from './components/QuizMode';
+import AdhkarMode, { ADHKAR_MOMENTS } from './components/AdhkarMode';
 import RatingModal from './components/RatingModal';
 import { setRatingPromptHandler, rateApp, markRated, markDeclined } from './utils/ratingPrompt';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -202,6 +203,11 @@ function HusnaApp() {
               onOathComplete={() => setCurrentView('hall')}
             />
           )}
+          {ADHKAR_MOMENTS.length > 0 && (
+            <View style={{ flex: 1, display: currentView === 'adhkar' ? 'flex' : 'none' }}>
+              <AdhkarMode isActive={currentView === 'adhkar'} />
+            </View>
+          )}
           <View style={{ flex: 1, display: currentView === 'dedication' ? 'flex' : 'none' }}>
             <Dedication />
           </View>
@@ -334,6 +340,13 @@ function HusnaApp() {
             <Text style={[styles.tabText, currentView === 'learn' && styles.activeTabText]}>{t('navigation.learn')}</Text>
           </TouchableOpacity>
 
+          {ADHKAR_MOMENTS.length > 0 && (
+            <TouchableOpacity onPress={() => setCurrentView('adhkar')} style={styles.tabBtn}>
+              <Ionicons name={currentView === 'adhkar' ? 'sunny' : 'sunny-outline'} size={24} color={currentView === 'adhkar' ? '#d4af37' : '#b0b3b8'} />
+              <Text style={[styles.tabText, currentView === 'adhkar' && styles.activeTabText]}>{t('navigation.adhkar')}</Text>
+            </TouchableOpacity>
+          )}
+
           <TouchableOpacity onPress={() => setCurrentView('memorize')} style={styles.tabBtn}>
             <Ionicons name={currentView === 'memorize' ? 'flash' : 'flash-outline'} size={24} color={currentView === 'memorize' ? '#d4af37' : '#b0b3b8'} />
             <Text style={[styles.tabText, currentView === 'memorize' && styles.activeTabText]}>{t('navigation.memorize')}</Text>
@@ -405,8 +418,8 @@ const styles = StyleSheet.create({
   tabBtn: {
     alignItems: 'center',
     justifyContent: 'center',
-    padding: 5,
-    minWidth: 60,
+    paddingVertical: 5,
+    flex: 1,
   },
   tabText: {
     fontSize: 10,

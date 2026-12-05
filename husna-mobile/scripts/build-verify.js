@@ -38,6 +38,7 @@ for (const entry of ledger.files.filter(f => f.kind === 'items')) {
     lines.push(`- [ ] \`${trail}\` ${title} ${s.reference}${s.grading ? ` (${s.grading})` : ''}`);
     const text = node.arabic || node.text;
     if (text) lines.push(`  - ${clip(text)}`);
+    if (node.moments) lines.push(`  - Shown under: ${node.moments.join(', ')}. Repeat: ${node.repeat}. Linked Names (ids): ${(node.names || []).join(', ') || 'none'}`);
     lines.push(`  - ${s.copied_from}`);
   }
   lines.push('');

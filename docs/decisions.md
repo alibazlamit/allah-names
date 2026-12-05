@@ -26,3 +26,34 @@ Newest at the bottom. Each line is a call made without asking, and why.
    verification does not depend on the network.
 8. **Web parity:** `App.web.js` only wraps `App.js`, so shared components cover
    both. Only `HallOfFame` has a separate web file.
+
+## Project 2: adhkar
+
+9. **Adhkar text is shown exactly as the source gives it**, including its
+   brackets and inline notes such as "three times". No cleanup, to avoid
+   editing religious text.
+10. **The counter uses the source's own REPEAT field.** Where that field says 1
+    but the text asks for more (no. 83, seven times), there is a tick only and
+    the text carries the count.
+11. **Morning or evening is decided by the source's closing note**: "when
+    morning comes" puts a dhikr in morning only (93, 94, 95), "when evening
+    comes" in evening only (97). Everything else appears in both. This split
+    is derived by script and listed in VERIFY.md.
+12. **Linked Names are candidates, not facts.** A spelling matcher found 6
+    adhkar containing a Name in its definite form. Two hits were ordinary
+    words and are excluded in the script (no. 83, no. 73). The rest are gated
+    with their dhikr and printed in VERIFY.md.
+13. **Translations exist in English only.** hisnmuslim.com serves Arabic and
+    English. The other seven languages see Arabic plus the English
+    translation. Finding licensed translations is left open.
+14. **Licence unknown for the Hisn al-Muslim text and its English
+    translation.** Recorded in `data/sources.json`. Ali should confirm before
+    release.
+15. **No adhkar audio.** The source links are plain http MP3 files on a third
+    party server.
+16. **No times of day are stated** for morning or evening. That is a fiqh
+    question, so the app just offers both lists.
+17. **UI labels in the 9 languages were written by the assistant** (tab names,
+    buttons). They are not religious text, but a native speaker should glance
+    at them. They live in `i18nExtra.js`.
+18. **Bottom nav tabs now share width equally** so six fit on a small phone.

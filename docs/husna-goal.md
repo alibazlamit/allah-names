@@ -1,7 +1,7 @@
 # Husna autonomous goal
 
 ## GOAL
-Finish all five Husna projects below, end to end, without stopping to ask
+Finish all six Husna projects below, end to end, without stopping to ask
 me questions. Make Husna an app people open several times a day, while
 never showing religious content that is not sourced and verified.
 
@@ -11,6 +11,8 @@ never showing religious content that is not sourced and verified.
 3. Spaced review, 99-name progress map, daily notification
 4. Ayah per name and the ayah quiz
 5. Family groups, share cards, Ramadan plan, widget
+6. UI redesign: one navigation and layout where every feature above has a
+   clear home, on phone and web (added by Ali during the run)
 
 ## HOW TO WORK
 - Do not ask me questions. Make the sensible call, write it in
@@ -44,7 +46,9 @@ never showing religious content that is not sourced and verified.
 - Repeat counters only where the cited hadith gives the count.
 - The existing streak also counts a completed adhkar moment.
 - No guilt messaging anywhere. A missed day resets quietly.
-- Widget is last. If it needs leaving Expo Go, write the design and
+- Until project 6, new features go inside existing tabs where possible, so
+  the redesign has less to undo.
+- Widget is last among the features. If it needs leaving Expo Go, write the design and
   skip the build.
 
 ## LIMITS
@@ -55,7 +59,7 @@ never showing religious content that is not sourced and verified.
   before each commit, and do not commit on a failure.
 
 ## DONE MEANS
-- Five branches, each with passing tests and a working web export.
+- Six branches, each with passing tests and a working web export.
 - The source check passes on every branch.
 - A final report: what was built per project, every decision you made,
   everything skipped and why, and docs/VERIFY.md ready for me.

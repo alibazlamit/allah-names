@@ -1,6 +1,7 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { mergeExtra } from './i18nExtra';
 
 const resources = {
     en: {
@@ -1146,6 +1147,8 @@ const resources = {
 };
 
 const LANGUAGE_KEY = '@app_language';
+
+mergeExtra(resources);
 
 const languageDetector = {
     type: 'languageDetector',

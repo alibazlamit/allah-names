@@ -145,6 +145,11 @@
       "path": "data/ledger.json",
       "kind": "meta",
       "what": "This file"
+    },
+    {
+      "path": "data/adhkar.json",
+      "kind": "items",
+      "what": "Adhkar for morning, evening, before prayer and after prayer. Arabic, repeat counts, English translation and transliteration copied from hisnmuslim.com. The morning/evening split and the linked Names are derived by script and need checking."
     }
   ]
 }

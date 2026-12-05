@@ -10,5 +10,17 @@
     "type": "legacy",
     "fetched_via": "https://allahin99ismi.com/",
     "license": "Credited in the app's language menu; reuse terms not confirmed"
+  },
+  "hisn": {
+    "title": "Hisn al-Muslim (Sa'id ibn Ali al-Qahtani), Arabic",
+    "type": "adhkar",
+    "fetched_via": "https://www.hisnmuslim.com/api/ar/husn_ar.json",
+    "license": "Published through the hisnmuslim.com public API; reuse terms not stated"
+  },
+  "hisn_en": {
+    "title": "Hisn al-Muslim, English translation",
+    "type": "adhkar",
+    "fetched_via": "https://www.hisnmuslim.com/api/en/husn_en.json",
+    "license": "Published through the hisnmuslim.com public API; translator and reuse terms not stated"
   }
 }
