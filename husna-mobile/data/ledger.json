@@ -1,135 +1,71 @@
 {
-  "note": "Every JSON file under data/ must be listed here. kind: items = every item carries a source record and is gated by verified_by; legacy = shipped before the Religious Content Rule, still shown, awaiting review; meta = no religious text.",
+  "note": "Every JSON file under data/ must be listed here. kind: items = every item carries a source record and is gated by verified_by; gated = an older file whose strings each have a record in data/legacyRecords.json and are hidden in release until signed; meta = no religious text.",
   "files": [
     {
       "path": "data/names.json",
-      "kind": "legacy",
+      "kind": "gated",
       "what": "The 99 names in Arabic with transliteration",
-      "source": {
-        "source_id": "tirmidhi",
-        "reference": "3507",
-        "grading": "Daif (Al-Albani, Ahmad Shakir, Zubair Ali Zai)",
-        "copied_from": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-tirmidhi/3507.json",
-        "verified_by": ""
-      },
-      "note": "Audit in sources/names-audit.json: 97 of 99 names appear in the fetched hadith text. Al-Ahad (67) is not in it; Ar-Ra'oof (83) differs only in hamza spelling. The enumeration is graded Daif, which the rule does not accept, so this list stays visible only as a legacy exception until Ali decides. Transliterations have no source."
+      "records": "data/legacyRecords.json"
     },
     {
       "path": "data/translations/en.json",
-      "kind": "legacy",
+      "kind": "gated",
       "what": "Short meaning of each name (en)",
-      "source": {
-        "source_id": "allahin99ismi",
-        "reference": "99 names list",
-        "grading": "",
-        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
-        "verified_by": ""
-      },
-      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+      "records": "data/legacyRecords.json"
     },
     {
       "path": "data/translations/ar.json",
-      "kind": "legacy",
+      "kind": "gated",
       "what": "Short meaning of each name (ar)",
-      "source": {
-        "source_id": "allahin99ismi",
-        "reference": "99 names list",
-        "grading": "",
-        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
-        "verified_by": ""
-      },
-      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+      "records": "data/legacyRecords.json"
     },
     {
       "path": "data/translations/bs.json",
-      "kind": "legacy",
+      "kind": "gated",
       "what": "Short meaning of each name (bs)",
-      "source": {
-        "source_id": "allahin99ismi",
-        "reference": "99 names list",
-        "grading": "",
-        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
-        "verified_by": ""
-      },
-      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+      "records": "data/legacyRecords.json"
     },
     {
       "path": "data/translations/tr.json",
-      "kind": "legacy",
+      "kind": "gated",
       "what": "Short meaning of each name (tr)",
-      "source": {
-        "source_id": "allahin99ismi",
-        "reference": "99 names list",
-        "grading": "",
-        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
-        "verified_by": ""
-      },
-      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+      "records": "data/legacyRecords.json"
     },
     {
       "path": "data/translations/ur.json",
-      "kind": "legacy",
+      "kind": "gated",
       "what": "Short meaning of each name (ur)",
-      "source": {
-        "source_id": "allahin99ismi",
-        "reference": "99 names list",
-        "grading": "",
-        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
-        "verified_by": ""
-      },
-      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+      "records": "data/legacyRecords.json"
     },
     {
       "path": "data/translations/id.json",
-      "kind": "legacy",
+      "kind": "gated",
       "what": "Short meaning of each name (id)",
-      "source": {
-        "source_id": "allahin99ismi",
-        "reference": "99 names list",
-        "grading": "",
-        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
-        "verified_by": ""
-      },
-      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+      "records": "data/legacyRecords.json"
     },
     {
       "path": "data/translations/bn.json",
-      "kind": "legacy",
+      "kind": "gated",
       "what": "Short meaning of each name (bn)",
-      "source": {
-        "source_id": "allahin99ismi",
-        "reference": "99 names list",
-        "grading": "",
-        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
-        "verified_by": ""
-      },
-      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+      "records": "data/legacyRecords.json"
     },
     {
       "path": "data/translations/fa.json",
-      "kind": "legacy",
+      "kind": "gated",
       "what": "Short meaning of each name (fa)",
-      "source": {
-        "source_id": "allahin99ismi",
-        "reference": "99 names list",
-        "grading": "",
-        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
-        "verified_by": ""
-      },
-      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+      "records": "data/legacyRecords.json"
     },
     {
       "path": "data/translations/fr.json",
-      "kind": "legacy",
+      "kind": "gated",
       "what": "Short meaning of each name (fr)",
-      "source": {
-        "source_id": "allahin99ismi",
-        "reference": "99 names list",
-        "grading": "",
-        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
-        "verified_by": ""
-      },
-      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+      "records": "data/legacyRecords.json"
+    },
+    {
+      "path": "i18n.js",
+      "kind": "gated",
+      "what": "Dedication page: an Arabic dua for the deceased (dedication.duaArabic) with its translation in 9 languages, and the basmala written in components/Dedication.js",
+      "records": "data/legacyRecords.json"
     },
     {
       "path": "data/details/base.json",
@@ -145,6 +81,11 @@
       "path": "data/ledger.json",
       "kind": "meta",
       "what": "This file"
+    },
+    {
+      "path": "data/legacyRecords.json",
+      "kind": "items",
+      "what": "One source record per older string: the 99 names, their short meanings in 9 languages, and the dedication dua. Built by scripts/build-legacy-records.js. Hidden in release until signed with scripts/sign-off.js."
     }
   ]
 }
