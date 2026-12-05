@@ -251,3 +251,10 @@ Newest at the bottom. Each line is a call made without asking, and why.
     some of these differently; restoring one is a one-line change for Ali.
 76. **The book files are not committed.** `sources/raw/hisn-translations/` is
     ignored like the Quran files; their hashes are in `raw-hashes.json`.
+77. **Passages the book prints in pieces are joined.** Where a page break, a
+    footnote or the Arabic text splits a translation, the exact pieces are
+    stored in book order (`parts`) and shown joined by a space. The check
+    requires every piece to be an exact passage, in order. Adds Turkish 67,
+    69, 80, 84, 88 and French 25, 66, 67, 69, 80, 85, 93. Coverage of 36:
+    bn 35, tr 29, fr 29, id 27, bs 24, fa 22, ur 3 (Quran passages only).
+78. **Ali, 2026-12-05: the five weak-graded adhkar stay out.**

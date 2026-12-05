@@ -100,11 +100,13 @@ async function chapter(lang, id) {
         };
       }
       for (const lang of LANGS) {
-        const text = published[lang].items[row.ID];
+        const parts = (published[lang].joined || {})[row.ID];
+        const text = published[lang].items[row.ID] || (parts && parts.join(' '));
         if (!text) continue;
         const prevTr = prev && prev.translations[lang];
         item.translations[lang] = {
           text,
+          ...(parts ? { parts } : {}),
           source: {
             source_id: 'hisn_' + lang,
             reference: `no. ${row.ID}`,

@@ -85,7 +85,8 @@ in decision 69.
   They were written by the assistant and are not religious text.
 - Ayat: all 52 have the 8 published translations from Tanzil.
 - Adhkar: 36 items (5 left out as weak, decision 75). Translations copied
-  from published books, each checked as an exact passage: Bengali 33,
+  from published books, each checked as an exact passage (decision 77 for
+  current counts). First pass: Bengali 33,
   Indonesian 25, Bosnian 21, Turkish 21, Persian 20, French 19 of 36.
   The three Quran passages (nos. 70, 71, 76) use the Tanzil translations
   where the book has no clean passage, in all 7 languages including Urdu.
