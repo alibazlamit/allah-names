@@ -7,14 +7,15 @@
     "android": "expo run:android",
     "ios": "expo run:ios",
     "web": "expo start --web",
-    "build:web": "node scripts/assert-release-env.js && npm run check:sources && expo export -p web --clear && node scripts/inject-web-meta.js",
+    "build:web": "node scripts/assert-release-env.js && npm run check:sources && npm run check:exact && expo export -p web --clear && node scripts/inject-web-meta.js",
     "test": "node --test \"tests/*.test.js\"",
     "build:android": "expo run:android",
     "check:sources": "node scripts/check-sources.js",
     "verify:list": "node scripts/build-verify.js",
-    "precommit": "npm test && npm run check:sources && npm run verify:list",
+    "precommit": "npm test && npm run check:sources && npm run check:exact && npm run verify:list",
     "preview:unverified": "EXPO_PUBLIC_SHOW_UNVERIFIED=1 expo start --clear",
-    "preview:release": "EXPO_PUBLIC_SHOW_UNVERIFIED=0 expo start --clear"
+    "preview:release": "EXPO_PUBLIC_SHOW_UNVERIFIED=0 expo start --clear",
+    "check:exact": "node scripts/check-exact.js"
   },
   "dependencies": {
     "@expo/metro-runtime": "^55.0.6",

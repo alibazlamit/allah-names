@@ -1,7 +1,7 @@
 import records from '../data/legacyRecords.json';
 import { visibility } from './legacyGateLogic';
-import { SHOW_UNVERIFIED } from './showUnverified';
 
 const LANGS = ['en', 'ar', 'bs', 'tr', 'ur', 'id', 'bn', 'fa', 'fr'];
 
-export const LEGACY = visibility(records.items, LANGS, SHOW_UNVERIFIED);
+// Ali's decision of 2026-12-05: the names, meanings and dedication dua are not gated.
+export const LEGACY = visibility(records.items, LANGS, true);

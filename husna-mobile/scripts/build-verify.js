@@ -53,6 +53,12 @@ for (const entry of ledger.files.filter(f => f.kind === 'items')) {
   lines.push('');
 }
 
+const legacy = ledger.files.filter(f => f.kind === 'legacy');
+if (legacy.length) {
+  lines.push('## Not in this list: the original content of the app', '',
+    legacy[0].decision, '',
+    'On record for transparency: the names follow the list in Jami` at-Tirmidhi 3507, graded Daif (Al-Albani, Ahmad Shakir, Zubair Ali Zai). The short meanings are credited in the app to Allahin99ismi.com and were not compared with it. The dedication dua has no source on record.', '');
+}
 if (rejectedLines.length) lines.push('## Rejected: never shown, cannot be signed', '', ...rejectedLines, '');
 lines.splice(3, 0, `**${pending} strings are waiting.** Whole files can be signed with \`node scripts/sign-off.js adhkar "Your Name"\` or \`... ayat ...\`.`, '');
 const out = path.join(ROOT, '..', 'docs', 'VERIFY.md');

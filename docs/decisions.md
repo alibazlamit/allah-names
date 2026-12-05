@@ -161,3 +161,22 @@ Newest at the bottom. Each line is a call made without asking, and why.
 56. **Not done: rebuilding the app around a smaller, Quran-backed set.**
     52 Names have a fetched ayah. Using only those would change the games
     and the leaderboard, and Ali did not choose it.
+
+## Ali's clarification on what must be verified
+
+57. **Ali, 2026-12-05: "The names were correct, the 99 names. Where I said to
+    verify is the hadith and Quran. We must be deterministic about them."**
+    Decisions 47 to 56 on gating and rejecting the old content are withdrawn.
+58. **The 99 names, their short meanings and the dedication dua are visible
+    again in every build**, as they were before this run. Their origin stays
+    on record in `data/legacyRecords.json` and at the end of `docs/VERIFY.md`,
+    including the Daif grading of Tirmidhi 3507. They are not gated.
+59. **No Daif allowance exists in the check.** Any hadith added as an item
+    must be sahih or hasan.
+60. **New exact-match check, `npm run check:exact`.** It compares every stored
+    adhkar and Quran string, character for character, with the downloaded
+    source file, and each source file with a recorded SHA-256 hash
+    (`sources/raw-hashes.json`). It runs in `precommit` and `build:web`.
+61. **Adhkar and Quran text stay hidden in release until Ali signs them.**
+    That gate is unchanged.
+62. **The root wrapper `GatedRoot.js` was removed from p1 to p5.**
