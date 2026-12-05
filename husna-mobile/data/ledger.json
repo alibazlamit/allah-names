@@ -150,6 +150,11 @@
       "path": "data/adhkar.json",
       "kind": "items",
       "what": "Adhkar for morning, evening, before prayer and after prayer. Arabic, repeat counts, English translation and transliteration copied from hisnmuslim.com. The morning/evening split and the linked Names are derived by script and need checking."
+    },
+    {
+      "path": "data/ayat.json",
+      "kind": "items",
+      "what": "One ayah per Name where a script found the Name clearly referring to Allah (after the word Allah, after He, in a chain of Names, or as a closing pair). Arabic is the Tanzil Uthmani text; translations are published ones from Tanzil. The link between Name and ayah is derived by script and needs checking."
     }
   ]
 }

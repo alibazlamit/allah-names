@@ -1,4 +1,5 @@
 import review from './i18nReview';
+import ayah from './i18nAyah';
 
 const extra = {
     en: {
@@ -167,7 +168,7 @@ export function mergeExtra(resources) {
             }
         });
     };
-    [extra, review].forEach(bundle => {
+    [extra, review, ayah].forEach(bundle => {
         Object.keys(bundle).forEach(lang => {
             if (resources[lang]) merge(resources[lang].translation, bundle[lang]);
         });

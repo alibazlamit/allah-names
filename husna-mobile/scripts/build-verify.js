@@ -39,6 +39,7 @@ for (const entry of ledger.files.filter(f => f.kind === 'items')) {
     const text = node.arabic || node.text;
     if (text) lines.push(`  - ${clip(text)}`);
     if (node.moments) lines.push(`  - Shown under: ${node.moments.join(', ')}. Repeat: ${node.repeat}. Linked Names (ids): ${(node.names || []).join(', ') || 'none'}`);
+    if (node.name_id) lines.push(`  - Shown for Name no. ${node.name_id}. Picked by rule: ${node.match_rule}`);
     lines.push(`  - ${s.copied_from}`);
   }
   lines.push('');

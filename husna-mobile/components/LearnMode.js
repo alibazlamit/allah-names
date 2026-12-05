@@ -8,6 +8,7 @@ import nameAudio from '../data/nameAudio';
 import NameDetailModal from './NameDetailModal';
 import NameOfTheDayCard from './NameOfTheDayCard';
 import ReviewCard from './ReviewCard';
+import AyahQuizCard from './AyahQuizCard';
 
 const translations = {
     en: require('../data/translations/en.json'),
@@ -103,6 +104,7 @@ const LearnMode = ({ onPlayNasheed, isNasheedPlaying, onShowHelp, onShowLang }) 
                     <View>
                         <NameOfTheDayCard onOpenName={setSelectedName} />
                         <ReviewCard onOpenName={setSelectedName} />
+                        <AyahQuizCard />
                     </View>
                 }
                 contentContainerStyle={styles.listContent}

@@ -71,3 +71,21 @@ Newest at the bottom. Each line is a call made without asking, and why.
     at startup.
 23. **Reminder hour is fixed at 9:00** for now.
 24. **A finished review counts for the streak**, like a finished adhkar moment.
+
+## Project 4: ayah per name
+
+25. **47 Names have no ayah and that is left as is.** Many Names in the
+    Tirmidhi list do not occur in the Quran in that form. Empty is correct.
+26. **Al-Haqq only matches "Allah, He is the Truth"** because "the truth" is
+    usually an ordinary word. The first run wrongly picked 10:82; the rule was
+    tightened and it now picks 24:25.
+27. **No Quran mention counts.** The old `quran_count` stays hidden.
+28. **Quran text is never blanked or edited** in the quiz, both out of respect
+    and because Tanzil's licence forbids changes.
+29. **Tanzil translations are for non-commercial use with attribution.** The
+    app is free, so this should be fine, but Ali should confirm. Credit line
+    is shown next to each ayah.
+30. **Full Quran files are not committed** (9 MB). `sources/raw/quran/` is in
+    `.gitignore`; `node scripts/build-ayat.js` fetches them again.
+31. **550 strings now wait in VERIFY.md.** 52 ayat times 9 texts, plus adhkar.
+    The Arabic and the Name link matter most; start there.

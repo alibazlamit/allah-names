@@ -22,5 +22,59 @@
     "type": "adhkar",
     "fetched_via": "https://www.hisnmuslim.com/api/en/husn_en.json",
     "license": "Published through the hisnmuslim.com public API; translator and reuse terms not stated"
+  },
+  "quran_tanzil": {
+    "title": "The Quran, Uthmani text (Tanzil Project)",
+    "type": "quran",
+    "fetched_via": "https://tanzil.net/download/",
+    "license": "Creative Commons Attribution 3.0. Verbatim copies only, source must be shown with a link to tanzil.net"
+  },
+  "tanzil_en_sahih": {
+    "title": "Quran translation, English (en.sahih on Tanzil)",
+    "type": "quran_translation",
+    "fetched_via": "https://tanzil.net/trans/en.sahih",
+    "license": "Distributed by Tanzil.net for non-commercial use with attribution; each translator keeps their rights. Translator name is read from the file footer, see sources/raw."
+  },
+  "tanzil_fr_hamidullah": {
+    "title": "Quran translation, French (fr.hamidullah on Tanzil)",
+    "type": "quran_translation",
+    "fetched_via": "https://tanzil.net/trans/fr.hamidullah",
+    "license": "Distributed by Tanzil.net for non-commercial use with attribution; each translator keeps their rights. Translator name is read from the file footer, see sources/raw."
+  },
+  "tanzil_tr_diyanet": {
+    "title": "Quran translation, Turkish (tr.diyanet on Tanzil)",
+    "type": "quran_translation",
+    "fetched_via": "https://tanzil.net/trans/tr.diyanet",
+    "license": "Distributed by Tanzil.net for non-commercial use with attribution; each translator keeps their rights. Translator name is read from the file footer, see sources/raw."
+  },
+  "tanzil_id_indonesian": {
+    "title": "Quran translation, Indonesian (id.indonesian on Tanzil)",
+    "type": "quran_translation",
+    "fetched_via": "https://tanzil.net/trans/id.indonesian",
+    "license": "Distributed by Tanzil.net for non-commercial use with attribution; each translator keeps their rights. Translator name is read from the file footer, see sources/raw."
+  },
+  "tanzil_ur_jalandhry": {
+    "title": "Quran translation, Urdu (ur.jalandhry on Tanzil)",
+    "type": "quran_translation",
+    "fetched_via": "https://tanzil.net/trans/ur.jalandhry",
+    "license": "Distributed by Tanzil.net for non-commercial use with attribution; each translator keeps their rights. Translator name is read from the file footer, see sources/raw."
+  },
+  "tanzil_bn_bengali": {
+    "title": "Quran translation, Bengali (bn.bengali on Tanzil)",
+    "type": "quran_translation",
+    "fetched_via": "https://tanzil.net/trans/bn.bengali",
+    "license": "Distributed by Tanzil.net for non-commercial use with attribution; each translator keeps their rights. Translator name is read from the file footer, see sources/raw."
+  },
+  "tanzil_fa_makarem": {
+    "title": "Quran translation, Persian (fa.makarem on Tanzil)",
+    "type": "quran_translation",
+    "fetched_via": "https://tanzil.net/trans/fa.makarem",
+    "license": "Distributed by Tanzil.net for non-commercial use with attribution; each translator keeps their rights. Translator name is read from the file footer, see sources/raw."
+  },
+  "tanzil_bs_korkut": {
+    "title": "Quran translation, Bosnian (bs.korkut on Tanzil)",
+    "type": "quran_translation",
+    "fetched_via": "https://tanzil.net/trans/bs.korkut",
+    "license": "Distributed by Tanzil.net for non-commercial use with attribution; each translator keeps their rights. Translator name is read from the file footer, see sources/raw."
   }
 }

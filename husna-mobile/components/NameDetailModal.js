@@ -8,6 +8,9 @@ import { Ionicons } from '@expo/vector-icons';
 import { useAudioPlayer } from 'expo-audio';
 import nameAudio from '../data/nameAudio';
 import { getGloss } from '../utils/glosses';
+import ayatData from '../data/ayat.json';
+import { ayahForName, ayahTranslation } from '../utils/ayahLogic';
+import { SHOW_UNVERIFIED } from '../utils/showUnverified';
 
 const { height } = Dimensions.get('screen');
 
@@ -31,6 +34,8 @@ const NameDetailModal = ({ name, onClose, onScrollToName }) => {
 
   const meaning = getGloss(lang, name.id);
   const base = baseData[String(name.id)] ?? {};
+  const ayah = ayahForName(ayatData.items, name.id, SHOW_UNVERIFIED);
+  const ayahText = ayahTranslation(ayah, lang, SHOW_UNVERIFIED);
 
   const playTTS = () => {
     try { player.seekTo(0); player.play(); } catch (_) {}
@@ -80,6 +85,15 @@ const NameDetailModal = ({ name, onClose, onScrollToName }) => {
 
             {!!meaning && (
               <Section label={t('detail.sectionMeaning')}>{meaning}</Section>
+            )}
+
+            {!!ayah && (
+              <View style={styles.section}>
+                <Text style={styles.sectionLabel}>{t('ayah.section')}</Text>
+                <Text style={styles.ayahArabic}>{ayah.arabic}</Text>
+                {!!ayahText && <Text style={[styles.sectionText, styles.ayahTranslation]}>{ayahText.text}</Text>}
+                <Text style={styles.ayahRef}>{t('ayah.reference', { ref: ayah.reference })} · {t('ayah.credit')}</Text>
+              </View>
             )}
 
             {relatedNames.length > 0 && (
@@ -175,6 +189,9 @@ const styles = StyleSheet.create({
     textTransform: 'uppercase', letterSpacing: 1.2, marginBottom: 8,
   },
   sectionText: { fontSize: 14, color: '#e0e0e0', lineHeight: 22 },
+  ayahArabic: { fontSize: 24, lineHeight: 46, color: '#f8f9fa', textAlign: 'right', writingDirection: 'rtl' },
+  ayahTranslation: { marginTop: 10 },
+  ayahRef: { fontSize: 11, color: 'rgba(176,179,184,0.7)', marginTop: 10 },
   relatedRow: {
     backgroundColor: 'rgba(255,255,255,0.05)',
     borderRadius: 16, padding: 16, marginBottom: 10,
