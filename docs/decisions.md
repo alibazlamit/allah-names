@@ -258,3 +258,14 @@ Newest at the bottom. Each line is a call made without asking, and why.
     69, 80, 84, 88 and French 25, 66, 67, 69, 80, 85, 93. Coverage of 36:
     bn 35, tr 29, fr 29, id 27, bs 24, fa 22, ur 3 (Quran passages only).
 78. **Ali, 2026-12-05: the five weak-graded adhkar stay out.**
+79. **Ali, 2026-12-05: fill the remaining gaps with a translation service,
+    reviewed by the assistant.** The 83 missing passages were sent to Google
+    Translate (from the checked English) and saved as fetched in
+    `sources/machine/`. The assistant read every one against the English: 50
+    accepted, 33 rejected for wrong, garbled, dropped or misleading wording
+    (`sources/machine/review.json`). Rejected passages show the English.
+    Nothing was corrected by hand. Accepted passages carry `machine: true`,
+    a "Machine translation" note in the app, and their own signature that
+    says no native speaker or scholar reviewed them. The exact-match check
+    compares them with the saved service output.
+    Coverage of 36: bn 36, tr 35, fr 35, id 32, bs 29, fa 29, ur 23.

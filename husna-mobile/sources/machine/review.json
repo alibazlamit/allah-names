@@ -1,0 +1,52 @@
+{
+  "reviewed_by": "Assistant read-through against the English on 2026-12-05, at Ali's instruction. Not reviewed by a native speaker or a scholar.",
+  "rule": "A passage with any wrong, garbled, dropped or misleading wording is rejected and the app shows the English instead. Nothing is corrected by hand.",
+  "rejected": {
+    "fr": {
+      "90": "literal \"we rise\", stray letter from the source note"
+    },
+    "tr": {
+      "22": "changes the meaning of la hawla wa la quwwata illa billah"
+    },
+    "id": {
+      "24": "renders sending salawat as sending a dua to the Prophet",
+      "25": "garbled explanation note",
+      "90": "literal \"we rise\", stray letter",
+      "98": "renders sending salawat as sending a dua to the Prophet"
+    },
+    "bs": {
+      "22": "repeated word, loses \"might nor power\"",
+      "24": "renders sending salawat as making dua to the Prophet",
+      "25": "garbled explanation note",
+      "80": "angels rendered as angles, garbled note",
+      "90": "garbled note",
+      "95": "sustenance rendered as food",
+      "98": "renders sending salawat as making dua to the Prophet"
+    },
+    "fa": {
+      "22": "garbled Arabic terms",
+      "23": "slave rendered as salvation",
+      "24": "garbled Arabic terms",
+      "25": "garbled explanation note",
+      "79": "last sentence broken",
+      "80": "angels rendered as angles",
+      "90": "literal \"we rise\""
+    },
+    "bn": {},
+    "ur": {
+      "22": "garbled Arabic terms, repeated word",
+      "23": "awkward literal wording",
+      "25": "garbled explanation note",
+      "66": "As-Salam rendered as peace be upon You",
+      "68": "drops a sentence",
+      "69": "thirty-three rendered as thirty",
+      "72": "drops the instruction",
+      "80": "invented reference to a surah",
+      "84": "pardon and well-being rendered as one word twice",
+      "85": "garbled explanation note",
+      "90": "literal \"we rise\"",
+      "92": "drops the instruction",
+      "97": "ambiguous: reads as refuge from the words"
+    }
+  }
+}

@@ -120,6 +120,7 @@ const AdhkarMode = ({ isActive, request }) => {
             <Text style={styles.translit}>{tr.transliteration}</Text>
           )}
           {!!tr && <Text style={styles.translation}>{tr.text}</Text>}
+          {!!tr?.machine && <Text style={styles.machineNote}>{t('adhkar.machine')}</Text>}
           {names.length > 0 && (
             <View style={styles.chips}>
               {names.map(n => (
@@ -245,6 +246,7 @@ const styles = StyleSheet.create({
   arabic: { fontSize: 26, lineHeight: 48, color: '#f8f9fa', textAlign: 'right', writingDirection: 'rtl' },
   translit: { fontSize: 15, lineHeight: 23, color: '#d4af37', marginTop: 14, fontStyle: 'italic' },
   translation: { fontSize: 16, lineHeight: 25, color: '#d0d3d8', marginTop: 14 },
+  machineNote: { fontSize: 11, color: 'rgba(176,179,184,0.7)', marginTop: 6, fontStyle: 'italic' },
   chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 14 },
   chip: {
     backgroundColor: 'rgba(212,175,55,0.12)', paddingHorizontal: 12, paddingVertical: 6,

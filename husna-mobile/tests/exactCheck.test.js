@@ -70,3 +70,12 @@ test('a passage the book prints in pieces passes only when every piece is exact 
   assert.strictEqual(checkAdhkar([withParts(['first half', 'second Half'])], rowsFor, book).problems.length, 1);
   assert.strictEqual(checkAdhkar([withParts(['first half', 'second half'], 'first half and second half')], rowsFor, book).problems.length, 1);
 });
+
+test('a machine translation must equal the saved service output for the current English and not be rejected', () => {
+  const m = over => () => ({ items: { 1: { source_text: 'text', text: 'ceviri' } }, ...over });
+  const withM = text => dhikr({ translations: { en: { text: 'text', transliteration: 'nass' }, tr: { text, machine: true } } });
+  assert.strictEqual(checkAdhkar([withM('ceviri')], rowsFor, null, null, m()).problems.length, 0);
+  assert.strictEqual(checkAdhkar([withM('Ceviri')], rowsFor, null, null, m()).problems.length, 1);
+  assert.strictEqual(checkAdhkar([withM('ceviri')], rowsFor, null, null, m({ rejected: { 1: 'bad' } })).problems.length, 1);
+  assert.strictEqual(checkAdhkar([withM('ceviri')], rowsFor, null, null, m({ items: { 1: { source_text: 'old', text: 'ceviri' } } })).problems.length, 1);
+});

@@ -118,5 +118,11 @@
     "type": "legacy",
     "fetched_via": "",
     "license": ""
+  },
+  "machine_google": {
+    "title": "Google Translate output of the English Hisn al-Muslim translation",
+    "type": "machine_translation",
+    "fetched_via": "https://translate.googleapis.com/translate_a/single",
+    "license": "Machine output saved as fetched in sources/machine; read through by the assistant, rejected passages listed in sources/machine/review.json"
   }
 }

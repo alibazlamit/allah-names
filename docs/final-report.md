@@ -84,13 +84,13 @@ in decision 69.
 - Labels: every new label exists in all 9 languages, enforced by a test.
   They were written by the assistant and are not religious text.
 - Ayat: all 52 have the 8 published translations from Tanzil.
-- Adhkar: 36 items (5 left out as weak, decision 75). Translations copied
-  from published books, each checked as an exact passage (decision 77 for
-  current counts). First pass: Bengali 33,
-  Indonesian 25, Bosnian 21, Turkish 21, Persian 20, French 19 of 36.
-  The three Quran passages (nos. 70, 71, 76) use the Tanzil translations
-  where the book has no clean passage, in all 7 languages including Urdu.
-  Other gaps, and the rest of Urdu, show the English text (decisions 73, 74).
+- Adhkar: 36 items (5 left out as weak, decisions 75 and 78). Per language, of 36:
+  Bengali 36, Turkish 35, French 35, Indonesian 32, Bosnian 29, Persian 29, Urdu 23.
+  Three kinds of text, each machine-checked against its saved source:
+  passages copied from the published IslamHouse books (decisions 73, 77),
+  Quran passages from Tanzil, and Google Translate output read through by
+  the assistant and labelled "Machine translation" in the app (decision 79:
+  50 accepted, 33 rejected). Remaining gaps show the English text.
 
 ## What Ali needs to do
 

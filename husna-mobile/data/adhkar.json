@@ -291,6 +291,39 @@
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "bs": {
+          "text": "“Došli smo do jutra i upravo u ovo vrijeme Allahu pripada sva vlast i sva je hvala Allahu. Niko nema pravo da bude obožavan osim Allaha, jedinog, bez ikakvog partnera, Njemu pripada sva vlast i hvala i On je nad svime svemoguć. Gospodaru moj, molim Te za dobro ovog dana i za ono što slijedi i utječem Ti se od zla ovoga dana i zla onoga što slijedi. Gospodaru moj, utječem Ti se od lijenosti i senilnosti. Gospodaru moj, utječem Ti se od muke u vatri i kazne u kaburu.’",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 77, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "ur": {
+          "text": "’’ہم صبح کو پہنچ چکے ہیں اور اس وقت تمام بادشاہت اللہ کے لیے ہے اور تمام تعریفیں اللہ کے لیے ہیں۔ اللہ کے سوا کسی کی عبادت کا حق نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کے لیے تمام بادشاہت اور تعریف ہے اور وہ ہر چیز پر قادر ہے۔ اے میرے رب میں تجھ سے اس دن کی بھلائی اور اس کے بعد آنے والی بھلائی کا سوال کرتا ہوں اور اس دن کے شر اور اس کے بعد آنے والے شر سے تیری پناہ مانگتا ہوں۔ اے میرے رب میں سستی اور بڑھاپے سے تیری پناہ میں آتا ہوں۔ اے میرے رب میں آگ کے عذاب اور قبر کے عذاب سے تیری پناہ میں آتا ہوں۔‘‘",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 77, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "fa": {
+          "text": "«ما به صبح رسیده‌ایم و در این وقت، همه فرمانروایی از آن خداست و حمد و ستایش مخصوص خداست. هیچ کس جز خدا حق پرستش ندارد، یکتا و بدون شریک، حکومت و ستایش از آن اوست و او بر هر چیزی تواناست. پروردگارا من از تو خیر این روز و خیر آن چه را که در پی آن است می خواهم و از شر امروز و بدی های آن روز به تو پناه می برم. پروردگارا از تنبلی و پیری به تو پناه می برم. پروردگارا، از عذاب در آتش و عذاب در قبر به تو پناه می برم.",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 77, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
         }
       }
     },
@@ -382,6 +415,17 @@
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "ur": {
+          "text": "(اے اللہ، تیرے حکم سے ہم نے صبح کی اور تیرے حکم سے ہم شام کو پہنچے، تیرے حکم سے ہم جیتے اور مرتے ہیں اور تیری ہی طرف ہمارا جی اُٹھنا ہے۔) [شام کو:] (اے اللہ! تیرے حکم سے ہم شام کو پہنچے اور تیرے حکم سے ہم صبح کو پہنچے، تیرے حکم سے ہم جیتے اور مرتے ہیں اور تیری ہی طرف لوٹنا ہے۔)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 78, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
         }
       }
     },
@@ -442,6 +486,39 @@
             "grading": "",
             "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "(Allahım, Sen benim Rabbimsin, Senden başka ilah yoktur, Sen beni yarattın ve ben senin kulunum ve gücüm yettiğince senin ahdine ve vaadine uyuyorum, işlediğim şerrden sana sığınıyorum. Üzerime olan nimetini itiraf ediyorum ve günahımı da itiraf ediyorum, beni affet, çünkü günahı Senden başkası bağışlayamaz.)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 79, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "ur": {
+          "text": "(اے اللہ تو میرا رب ہے، تیرے سوا کوئی معبود نہیں، تو نے مجھے پیدا کیا اور میں تیرا بندہ ہوں اور میں تیرے عہد اور وعدے پر جہاں تک ہوسکا ہوں، میں تیری پناہ میں آتا ہوں اس برائی سے جو میں نے سرزد کی ہے، میں اپنے اوپر تیرے احسان کا اقرار کرتا ہوں اور میں اپنے گناہ کا اقرار کرتا ہوں، پس مجھے بخش دے، بے شک تیرے سوا کوئی معاف کرنے والا نہیں)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 79, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "fr": {
+          "text": "(Ô Allah, Tu es mon Seigneur, nul n'a le droit d'être adoré sauf Toi, Tu m'as créé et je suis Ton serviteur et je respecte Ton alliance et promets du mieux que je peux, je me réfugie auprès de Toi contre le mal dont j'ai commis. Je reconnais Ta faveur sur moi et je reconnais mon péché, alors pardonne-moi, car en vérité personne ne peut pardonner le péché sauf Toi.)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 79, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
@@ -603,6 +680,28 @@
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "ur": {
+          "text": "میرے لیے اللہ ہی کافی ہے، اس کے سوا کوئی معبود نہیں، اسی پر میں نے بھروسہ کیا اور وہ عرش عظیم کا مالک ہے۔‘‘ (عربی میں سات مرتبہ پڑھیں)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 83, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "fa": {
+          "text": "خداوند من را بس است و جز او حق پرستش را ندارد، بر او توکل کردم و او پروردگار عرش بلند است.» (هفت مرتبه به زبان عربی بخوان).",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 83, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
         }
       }
     },
@@ -687,6 +786,17 @@
             "grading": "",
             "copied_from": "https://islamhouse.com/fa/books/647/",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "Ô Allah, je Te demande pardon et bien-être dans cette vie et dans l'autre. Ô Allah, je Te demande pardon et bien-être dans mes affaires religieuses et mondaines, ainsi que dans ma famille et mes richesses. Ô Allah, voile mes faiblesses et apaise mon désarroi. Ô Allah, préserve-moi devant et derrière et à ma droite et à ma gauche et d'en haut, et je me réfugie auprès de Toi de peur d'être englouti par la terre.",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 84, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
@@ -857,6 +967,39 @@
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "bs": {
+          "text": "(U ime Allaha čijim imenom se ništa ne povrijedi ni na Zemlji ni na nebesima, a On je Svevideći, Sveznajući.’(tri puta))",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 86, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "ur": {
+          "text": "(شروع اللہ کے نام سے جس کے نام سے زمین وآسمان میں کوئی چیز نقصان نہیں پہنچتی اور وہ سب کچھ دیکھنے والا اور سب کچھ جاننے والا ہے۔‘‘ (تین مرتبہ)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 86, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "id": {
+          "text": "(Dengan menyebut nama Allah yang dengan nama-Nya tidak ada sesuatu pun yang membahayakan di bumi dan di langit dan Dialah Yang Maha Melihat lagi Maha Mengetahui.’(tiga kali))",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 86, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
         }
       }
     },
@@ -917,6 +1060,50 @@
             "grading": "",
             "copied_from": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "ur": {
+          "text": "(میں اللہ کے رب ہونے پر، اسلام کے دین ہونے پر اور محمد صلی اللہ علیہ وسلم کے نبی ہونے پر راضی ہوں۔‘‘ (تین مرتبہ)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 87, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "id": {
+          "text": "(Aku ridha kepada Allah sebagai Tuhan, Islam sebagai agama, dan Muhammad sebagai Nabi.’(tiga kali))",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 87, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "fa": {
+          "text": "(من از خداوند به عنوان پروردگار و اسلام به عنوان دین و محمد به عنوان پیامبر راضی هستم.» (سه بار)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 87, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "fr": {
+          "text": "(Je suis satisfait d’Allah comme Seigneur, de l’Islam comme religion et de Muhammad comme Prophète.’(trois fois))",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 87, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
@@ -1012,6 +1199,17 @@
             "grading": "",
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "ur": {
+          "text": "(اے ہمیشہ زندہ رہنے والے، اے سب کی حفاظت کرنے والے، تیری رحمت سے میں مدد چاہتا ہوں، میرے تمام معاملات کو درست فرما اور پلک جھپکنے کے لیے بھی مجھے اپنے حال پر نہ چھوڑنا۔)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 88, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
@@ -1155,6 +1353,17 @@
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "ur": {
+          "text": "(اللہ کتنا کامل ہے اور میں اس کی حمد کرتا ہوں۔) (سو بار)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 91, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
         }
       }
     },
@@ -1215,6 +1424,39 @@
             "grading": "",
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "(Niko nema pravo da bude obožavan osim Allaha, jedinog, bez partnera, Njemu pripada sva vlast i hvala, i On je nad svim stvarima svemoguć.) ([deset puta ili jednom ako je lijen])",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 92, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "tr": {
+          "text": "(Yalnız ve ortağı olmayan Allah'tan başka ilah yoktur, mülk ve hamd O'nundur ve O, her şeye kadirdir.)( [On defa veya tembel ise bir defa])",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 92, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "id": {
+          "text": "(Tidak ada yang berhak disembah kecuali Allah, sendiri, tanpa sekutu, milik-Nya segala kekuasaan dan pujian, dan Dia maha kuasa atas segala sesuatu.)( [sepuluh kali atau satu kali jika malas])",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 92, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
@@ -1289,6 +1531,39 @@
             "grading": "",
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "(Yalnız ve ortağı olmayan Allah'tan başka ilah yoktur, mülk ve hamd O'na aittir ve O, her şeye kadirdir.)((Her gün yüz defa))",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 93, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "ur": {
+          "text": "(اللہ کے سوا کسی کی عبادت کا حق نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کے لیے بادشاہی اور تعریف ہے، اور وہ ہر چیز پر قادر ہے۔) (روزانہ سو مرتبہ)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 93, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "id": {
+          "text": "(Tidak ada yang berhak disembah kecuali Allah, sendiri, tanpa sekutu, milik-Nya segala kekuasaan dan pujian, dan Dia maha kuasa atas segala sesuatu.)((seratus kali setiap hari))",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 93, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
@@ -1370,6 +1645,28 @@
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "ur": {
+          "text": "(اللہ کتنا کامل ہے اور میں اس کی تعریف کرتا ہوں اس کی مخلوق کی تعداد اور اس کی خوشنودی سے، اس کے عرش کے وزن سے اور اس کے کلمات کی سیاہی سے۔) (تین مرتبہ)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 94, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "fa": {
+          "text": "(چقدر خدا کامل است و او را به تعداد خلقت و رضای او و سنگینی عرش و مرکب کلماتش ستایش می کنم) (سه مرتبه)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 94, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
         }
       }
     },
@@ -1450,6 +1747,17 @@
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "ur": {
+          "text": "(اے اللہ میں تجھ سے ایسے علم کا سوال کرتا ہوں جو نفع دینے والا ہو اور وہ رزق جو پاکیزہ ہو اور وہ عمل جو مقبول ہو۔)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 95, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
         }
       }
     },
@@ -1520,6 +1828,39 @@
             "grading": "",
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "‘Tražim od Allaha oprost i obraćam se Njemu u pokajanju.’ [sto puta dnevno]",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 96, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "ur": {
+          "text": "’’میں اللہ سے استغفار کرتا ہوں اور اس کی طرف توبہ کرتا ہوں‘‘ [دن میں ایک سو مرتبہ]",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 96, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "id": {
+          "text": "‘Aku memohon ampun kepada Allah dan aku kembali kepada-Nya dengan bertaubat.’ [seratus kali sehari]",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 96, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
@@ -1601,6 +1942,17 @@
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "fa": {
+          "text": "(از شری که آفریده به کلام کامل خداوند پناه می برم.) (سه بار در شب)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 97, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
         }
       }
     },
@@ -1651,6 +2003,39 @@
             "grading": "",
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "\"Allah'ım, Peygamberimiz Muhammed'e salat ve selam eyle.\" [On defa]",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 98, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "ur": {
+          "text": "’’اے اللہ ہمارے نبی محمد صلی اللہ علیہ وسلم پر درود و سلام بھیج‘‘ [دس مرتبہ]",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 98, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "fa": {
+          "text": "«خدایا بر پیامبر ما محمد صلوات فرست.» [ده بار]",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 98, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
@@ -1743,6 +2128,17 @@
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "ur": {
+          "text": "(اللہ کے نام سے۔)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 12, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
         }
       }
     },
@@ -1803,6 +2199,50 @@
             "grading": "",
             "copied_from": "https://islamhouse.com/fa/books/647/",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "bs": {
+          "text": "(Svjedočim da niko nema pravo na obožavanje osim Allaha, sam bez partnera, i svjedočim da je Muhamed Njegov rob i Poslanik.)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 13, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "tr": {
+          "text": "(Tek ve ortağı olmayan Allah'tan başka ibadete layık ilah olmadığına ve Muhammed'in O'nun kulu ve elçisi olduğuna şahitlik ederim.)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 13, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "ur": {
+          "text": "(میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود برحق نہیں، وہ اکیلا ہے جس کا کوئی شریک نہیں، اور میں گواہی دیتا ہوں کہ محمد صلی اللہ علیہ وسلم اس کے بندے اور رسول ہیں۔)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 13, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "fr": {
+          "text": "(J'atteste que nul n'a le droit d'être adoré sauf Allah, seul sans associé, et j'atteste que Mohammed est Son esclave et Son Messager.)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 13, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
@@ -1894,6 +2334,17 @@
             "grading": "",
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "ur": {
+          "text": "(اے اللہ تو کتنا کامل ہے اور میں تیری حمد کرتا ہوں، میں گواہی دیتا ہوں کہ تیرے سوا کوئی معبود نہیں، میں تجھ سے بخشش چاہتا ہوں اور تیری طرف توبہ کرتا ہوں)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 15, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
@@ -2098,6 +2549,17 @@
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "ur": {
+          "text": "پھر مؤذن کی پکار پر لبیک کہنے کے بعد رسول اللہ صلی اللہ علیہ وسلم پر درود بھیجنا چاہیے۔",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 24, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
         }
       }
     },
@@ -2254,6 +2716,17 @@
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "ur": {
+          "text": "اذان اور اقامت کے درمیانی وقت میں بھی اپنے لیے دعا کرنی چاہیے کیونکہ ایسے وقت میں دعا رد نہیں ہوتی۔",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 26, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
         }
       }
     },
@@ -2329,6 +2802,28 @@
             "grading": "",
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "tr": {
+          "text": "(Allah'tan mağfiret dilerim.(Üç defa) (Ya Allah, Sen Es-Selâm'sın ve selâm Sendendir, ne mübareksin, Ey azamet ve ikram sahibi.) (Es-Selâm: Her türlü kusur ve noksanlıktan münezzeh olan.)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 66, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
+        },
+        "bn": {
+          "text": "(আমি আল্লাহর কাছে ক্ষমা প্রার্থনা করি। (তিনবার) (হে আল্লাহ, আপনি আস-সালাম এবং আপনার কাছ থেকে সমস্ত শান্তি, আপনি বরকতময়, হে মহিমা ও মর্যাদার অধিকারী।) (আস-সালাম: যিনি সমস্ত ত্রুটি ও ঘাটতি থেকে মুক্ত।))",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 66, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
@@ -2428,6 +2923,17 @@
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "ur": {
+          "text": "(اللہ کے سوا کسی کی عبادت کا حق نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کی بادشاہی اور تعریف ہے اور وہ ہر چیز پر قادر ہے، اے اللہ، جو کچھ تو دینا چاہے اسے کوئی نہیں روک سکتا اور جس چیز کو تو روکنا چاہتا ہے اسے کوئی نہیں دے سکتا، اور کوئی مال اور شان کسی کو نفع نہیں دے سکتی، جیسا کہ تمام دولت اور شان تیری ہی طرف سے ہے۔)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 67, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
         }
       }
     },
@@ -2507,6 +3013,17 @@
             "grading": "",
             "copied_from": "https://islamhouse.com/fa/books/647/",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fr": {
+          "text": "(Nul n'a le droit d'être adoré en dehors d'Allah, seul, sans associé, à Lui appartiennent toute souveraineté et louange et Il est sur toutes choses tout-puissant. Il n'y a de force ni de pouvoir qu'en Allah, nul n'a le droit d'être adoré en dehors d'Allah et nous n'adorons que Lui. Pour Lui est toute faveur, grâce et louange glorieuse. Nul n'a le droit d'être adoré en dehors d'Allah et nous sommes sincères dans la foi et le dévouement à Lui bien que les mécréants le détestent.)",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 68, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
@@ -2595,6 +3112,17 @@
             "grading": "",
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "fa": {
+          "text": "(چقدر خدا کامل است، همه حمد و ستایش مخصوص خداست و الله اکبر است. (سی و سه مرتبه) (هیچ کس را حق پرستش نیست مگر خدای یکتا و بی شریک، فرمانروایی و حمد از آن اوست و او بر هر چیزی تواناست).",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 69, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
@@ -3015,6 +3543,17 @@
             "copied_from": "https://islamhouse.com/fa/books/647/",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
           }
+        },
+        "fr": {
+          "text": "(Nul n'a le droit d'être adoré sauf Allah, seul, sans associé, à Lui appartiennent toute la souveraineté et la louange, Il donne la vie et provoque la mort et Il est sur toutes choses tout-puissant. (dix fois après les prières du maghrib et du fajr))",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 72, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
+          }
         }
       }
     },
@@ -3104,6 +3643,17 @@
             "grading": "",
             "copied_from": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
             "verified_by": "Exact-match check and assistant review on 2026-12-05, at Ali's instruction. Not reviewed by a scholar."
+          }
+        },
+        "ur": {
+          "text": "(اے اللہ میں تجھ سے ایسے علم کا سوال کرتا ہوں جو نفع دینے والا ہو اور وہ رزق جو پاکیزہ ہو اور وہ عمل جو مقبول ہو۔) (نماز فجر کے سلام کے بعد کہا جائے",
+          "machine": true,
+          "source": {
+            "source_id": "machine_google",
+            "reference": "no. 73, from the English translation",
+            "grading": "",
+            "copied_from": "https://translate.googleapis.com/translate_a/single",
+            "verified_by": "Google Translate output of the checked English, read through by the assistant on 2026-12-05 at Ali's instruction. Not reviewed by a native speaker or a scholar."
           }
         }
       }
