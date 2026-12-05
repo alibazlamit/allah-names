@@ -23,6 +23,42 @@
     "fetched_via": "https://www.hisnmuslim.com/api/en/husn_en.json",
     "license": "Published through the hisnmuslim.com public API; translator and reuse terms not stated"
   },
+  "hisn_bs": {
+    "title": "Hisn al-Muslim, Bosnian translation (Hisnul-Muslimi ( zaštita svakog muslimana ))",
+    "type": "adhkar",
+    "fetched_via": "https://d1.islamhouse.com/data/bs/ih_books/single1/bs_Hisnul_muslim.pdf",
+    "license": "Book file distributed by IslamHouse.com; publisher: IslamHouse.com; reuse terms not stated"
+  },
+  "hisn_tr": {
+    "title": "Hisn al-Muslim, Turkish translation (Hisnu'l-Muslim (Kur'an ve Sünnetteki Zikirlerden Müslümanın Sığınağı))",
+    "type": "adhkar",
+    "fetched_via": "https://d1.islamhouse.com/data/tr/ih_books/single/risala_tr-hisnul_muslim.pdf",
+    "license": "Book file distributed by IslamHouse.com; translator not stated; reuse terms not stated"
+  },
+  "hisn_id": {
+    "title": "Hisn al-Muslim, Indonesian translation (Kumpulan Doa Dalam Alquran & Hadits (Hisnul Muslim))",
+    "type": "adhkar",
+    "fetched_via": "https://d1.islamhouse.com/data/id/ih_books/single/id_hisn_almuslim.doc",
+    "license": "Book file distributed by IslamHouse.com; translator: H. Mahrus Ali (koreksi dan penulisan ulang: Abdullah Khaidhir, Lc; Fir'adi Nasruddin, Lc; Erwandi Tarmizi); publisher: Maktab Dakwah dan Bimbingan Jaliyat Rabwah, Riyadh, 1430 / 2010; reuse terms not stated"
+  },
+  "hisn_bn": {
+    "title": "Hisn al-Muslim, Bengali translation (কুরআন-সুন্নাহ’র যিকির সংবলিত হিসনুল মুসলিম [মুসলিমের দুর্গ])",
+    "type": "adhkar",
+    "fetched_via": "https://d1.islamhouse.com/data/bn/ih_books/single2/bn_Hisnul_Elmuslim.doc",
+    "license": "Book file distributed by IslamHouse.com; translator: ড. আবু বকর মুহাম্মাদ যাকারিয়া (অনুবাদ ও সম্পাদনা); publisher: IslamHouse.com; reuse terms not stated"
+  },
+  "hisn_fa": {
+    "title": "Hisn al-Muslim, Persian translation (پناهگاه مسلمان [ حصن المسلم ] (حصن المسلم من أذكار الكتاب والسنة))",
+    "type": "adhkar",
+    "fetched_via": "https://islamhouse.com/fa/books/647/",
+    "license": "Book file distributed by IslamHouse.com; translator: يونس يزدان پرست (مراجعه و تصحيح: إسحاق بن عبدالله دبيرى); publisher: المكتب التعاوني للدعوة والإرشاد وتوعية الجاليات في الربوة، نوبت چاپ ششم، 1386 ش / 1429 ق; reuse terms not stated"
+  },
+  "hisn_fr": {
+    "title": "Hisn al-Muslim, French translation (La Citadelle Du Musulman Rapples et Invocations Selon Le Coran et La Sunnah (La citadelle du musulman))",
+    "type": "adhkar",
+    "fetched_via": "https://d1.islamhouse.com/data/fr/ih_books/single/fr-fortress-of-the-muslim.pdf",
+    "license": "Book file distributed by IslamHouse.com; publisher: Osoul Foundation For Dawah Content, Riyadh, 2025, ISBN 978-603-8537-06-0 (distributed by IslamHouse.com); reuse terms not stated"
+  },
   "quran_tanzil": {
     "title": "The Quran, Uthmani text (Tanzil Project)",
     "type": "quran",
