@@ -16,10 +16,10 @@
 | Branch | Commit | App tests | Source check | Exact check | Release web export | API tests |
 |--------|--------|-----------|--------------|-------------|--------------------|-----------|
 | feature/p1-source-ledger | b47998e | 23 pass | OK | OK (nothing to compare yet) | OK | n/a |
-| feature/p2-adhkar | ae95721 | 31 pass | OK | OK, 164 values | OK | n/a |
-| feature/p3-review | 4586b70 | 43 pass | OK | OK, 164 values | OK | n/a |
-| feature/p4-ayah | e30ce3a | 48 pass | OK | OK, 632 values | OK | n/a |
-| feature/p5-social | e6247c8 | 53 pass | OK | OK, 632 values | OK | 4 pass |
+| feature/p2-adhkar | 60213e3 | 31 pass | OK | OK, 164 values | OK | n/a |
+| feature/p3-review | 96574b1 | 43 pass | OK | OK, 164 values | OK | n/a |
+| feature/p4-ayah | 8034134 | 48 pass | OK | OK, 632 values | OK | n/a |
+| feature/p5-social | a00e826 | 53 pass | OK | OK, 632 values | OK | 4 pass |
 | feature/p6-redesign | tip of the branch | 59 pass | OK | OK, 632 values | OK | 4 pass |
 
 Visual checks were done on the web export in a desktop browser only. Nothing
