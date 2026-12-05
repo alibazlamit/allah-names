@@ -112,3 +112,10 @@ The sections above describe the app before this run. What changed:
 - **New UI strings** live in `i18nExtra.js`, `i18nReview.js`, `i18nAyah.js`, `i18nSocial.js`, `i18nNav.js` and are merged into `i18n.js` at startup.
 - **API:** `husna-api/groups.js` adds family groups. Tests: `cd husna-api && npm test` (uses a temp database through `HUSNA_DB_PATH`).
 - **Run log:** `docs/decisions.md`, `docs/progress.md`, `docs/superpowers/specs/2026-12-05-p*.md`.
+
+## Update: release 1.2.0 (2026-12-05)
+
+- **Adhkar translations** come from three places, each checked by `npm run check:exact`: published IslamHouse books (`sources/hisn-translations/*.json`, book text in the ignored `sources/raw/hisn-translations/`), Tanzil for the three Quran passages, and Google Translate output (`sources/machine/*.json`, fetched by `scripts/fetch-machine-translations.js`). Machine passages show a "Machine translation" note. A machine passage found wrong is listed in `sources/machine/review.json` and the app shows the English; never correct one by hand.
+- **Five adhkar (14, 75, 81, 82, 89) are left out as weak** (`sources/hisn-gradings.json`), by Ali's decision.
+- **Reminders:** `utils/notifLogic.js` (pure, tested), `utils/notifications.js` (+ `.web.js` stub), `components/NotificationSettings.js`, labels in `i18nNotif.js`. All local, no push; `remove-push-entitlement-plugin.js` must stay before `expo-notifications` in `app.json` or the iOS build fails.
+- **Release path:** push to `main` runs the Play internal build (workflow needs Node 22). iOS: `eas build -p ios --profile production --non-interactive --auto-submit`. Web deploys from `main` through Vercel. The API deploy workflow needs the `API_SSH_*` secrets, which are not set.

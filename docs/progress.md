@@ -9,7 +9,7 @@
 - [x] Project 6: UI redesign so all features fit (branch feature/p6-redesign)
 
 ## Current step
-All six projects are committed and signed off. Adhkar translations (6 languages, copied from published books) are on every branch from p2. Release is waiting for Ali: translations are partial, see final report.
+Released as 1.2.0 on 2026-12-05 (main pushed; Play internal and TestFlight builds; web live). Reminders added (decision 80). Waiting for Ali: API SSH secrets, promoting the store builds.
 
 ## Before every commit
 `cd husna-mobile && npm run precommit && npx expo export -p web --output-dir <temp dir>`
