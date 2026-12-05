@@ -61,3 +61,12 @@ test('a Quran passage in a dhikr must equal the verses of the downloaded transla
   assert.strictEqual(checkAdhkar([withQ('one  two')], rowsFor, null, () => map).problems.length, 1);
   assert.strictEqual(checkAdhkar([withQ('one two')], rowsFor, null, () => parseTanzil('112|1|one')).problems.length, 1);
 });
+
+test('a passage the book prints in pieces passes only when every piece is exact and in book order', () => {
+  const book = () => 'first half\n[footnote]\nsecond half';
+  const withParts = (parts, text = parts.join(' ')) => dhikr({ translations: { en: { text: 'text', transliteration: 'nass' }, tr: { text, parts } } });
+  assert.strictEqual(checkAdhkar([withParts(['first half', 'second half'])], rowsFor, book).problems.length, 0);
+  assert.strictEqual(checkAdhkar([withParts(['second half', 'first half'])], rowsFor, book).problems.length, 1);
+  assert.strictEqual(checkAdhkar([withParts(['first half', 'second Half'])], rowsFor, book).problems.length, 1);
+  assert.strictEqual(checkAdhkar([withParts(['first half', 'second half'], 'first half and second half')], rowsFor, book).problems.length, 1);
+});

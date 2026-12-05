@@ -14,6 +14,17 @@ function same(problems, where, stored, source) {
 
 const squash = s => s.replace(/\s+/g, ' ').trim();
 
+function inOrder(book, parts) {
+  let pos = -1;
+  for (const p of parts) {
+    if (!p || p !== squash(p)) return false;
+    const i = book.indexOf(p, pos + 1);
+    if (i < 0) return false;
+    pos = i + p.length - 1;
+  }
+  return true;
+}
+
 function checkAdhkar(items, rowsFor, bookFor, quranFor) {
   const problems = [];
   let compared = 0;
@@ -42,7 +53,7 @@ function checkAdhkar(items, rowsFor, bookFor, quranFor) {
       }
       const book = bookFor ? bookFor(lang) : null;
       if (book === null || book === undefined) problems.push(`${where} ${lang}: not found in the downloaded source`);
-      else if (!t.text || t.text !== squash(t.text) || !squash(book).includes(t.text)) {
+      else if (!t.text || !inOrder(squash(book), t.parts || [t.text]) || t.text !== (t.parts || [t.text]).join(' ')) {
         problems.push(`${where} ${lang}: is not an exact passage of the downloaded book`);
       }
       compared++;
