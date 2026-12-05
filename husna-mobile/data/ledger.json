@@ -1,0 +1,150 @@
+{
+  "note": "Every JSON file under data/ must be listed here. kind: items = every item carries a source record and is gated by verified_by; legacy = shipped before the Religious Content Rule, still shown, awaiting review; meta = no religious text.",
+  "files": [
+    {
+      "path": "data/names.json",
+      "kind": "legacy",
+      "what": "The 99 names in Arabic with transliteration",
+      "source": {
+        "source_id": "tirmidhi",
+        "reference": "3507",
+        "grading": "Daif (Al-Albani, Ahmad Shakir, Zubair Ali Zai)",
+        "copied_from": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-tirmidhi/3507.json",
+        "verified_by": ""
+      },
+      "note": "Audit in sources/names-audit.json: 97 of 99 names appear in the fetched hadith text. Al-Ahad (67) is not in it; Ar-Ra'oof (83) differs only in hamza spelling. The enumeration is graded Daif, which the rule does not accept, so this list stays visible only as a legacy exception until Ali decides. Transliterations have no source."
+    },
+    {
+      "path": "data/translations/en.json",
+      "kind": "legacy",
+      "what": "Short meaning of each name (en)",
+      "source": {
+        "source_id": "allahin99ismi",
+        "reference": "99 names list",
+        "grading": "",
+        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
+        "verified_by": ""
+      },
+      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+    },
+    {
+      "path": "data/translations/ar.json",
+      "kind": "legacy",
+      "what": "Short meaning of each name (ar)",
+      "source": {
+        "source_id": "allahin99ismi",
+        "reference": "99 names list",
+        "grading": "",
+        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
+        "verified_by": ""
+      },
+      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+    },
+    {
+      "path": "data/translations/bs.json",
+      "kind": "legacy",
+      "what": "Short meaning of each name (bs)",
+      "source": {
+        "source_id": "allahin99ismi",
+        "reference": "99 names list",
+        "grading": "",
+        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
+        "verified_by": ""
+      },
+      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+    },
+    {
+      "path": "data/translations/tr.json",
+      "kind": "legacy",
+      "what": "Short meaning of each name (tr)",
+      "source": {
+        "source_id": "allahin99ismi",
+        "reference": "99 names list",
+        "grading": "",
+        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
+        "verified_by": ""
+      },
+      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+    },
+    {
+      "path": "data/translations/ur.json",
+      "kind": "legacy",
+      "what": "Short meaning of each name (ur)",
+      "source": {
+        "source_id": "allahin99ismi",
+        "reference": "99 names list",
+        "grading": "",
+        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
+        "verified_by": ""
+      },
+      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+    },
+    {
+      "path": "data/translations/id.json",
+      "kind": "legacy",
+      "what": "Short meaning of each name (id)",
+      "source": {
+        "source_id": "allahin99ismi",
+        "reference": "99 names list",
+        "grading": "",
+        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
+        "verified_by": ""
+      },
+      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+    },
+    {
+      "path": "data/translations/bn.json",
+      "kind": "legacy",
+      "what": "Short meaning of each name (bn)",
+      "source": {
+        "source_id": "allahin99ismi",
+        "reference": "99 names list",
+        "grading": "",
+        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
+        "verified_by": ""
+      },
+      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+    },
+    {
+      "path": "data/translations/fa.json",
+      "kind": "legacy",
+      "what": "Short meaning of each name (fa)",
+      "source": {
+        "source_id": "allahin99ismi",
+        "reference": "99 names list",
+        "grading": "",
+        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
+        "verified_by": ""
+      },
+      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+    },
+    {
+      "path": "data/translations/fr.json",
+      "kind": "legacy",
+      "what": "Short meaning of each name (fr)",
+      "source": {
+        "source_id": "allahin99ismi",
+        "reference": "99 names list",
+        "grading": "",
+        "copied_from": "https://allahin99ismi.com/ (per in-app credit; not re-fetched or compared)",
+        "verified_by": ""
+      },
+      "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
+    },
+    {
+      "path": "data/details/base.json",
+      "kind": "meta",
+      "what": "Related-name links. Also holds quran_count, which has no source and is no longer displayed."
+    },
+    {
+      "path": "data/sources.json",
+      "kind": "meta",
+      "what": "Source definitions"
+    },
+    {
+      "path": "data/ledger.json",
+      "kind": "meta",
+      "what": "This file"
+    }
+  ]
+}

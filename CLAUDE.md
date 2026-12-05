@@ -81,6 +81,18 @@ The SQLite database is auto-created at `husna-api/data/husna.db` on first start.
 
 **Web parity rule:** The web app must always mirror the mobile app in features and UI. Whenever a component or feature is added/changed in the mobile `.js` file, the corresponding `.web.js` file must be updated in the same commit. Key differences between web and mobile versions are implementation-only (e.g. `react-select` instead of `react-native-country-picker-modal`, `localStorage` instead of `AsyncStorage`) — never feature differences. If you touch `HallOfFame.js`, you must also update `HallOfFame.web.js`.
 
+## Religious Content Rule (non-negotiable)
+
+This app teaches religion. A wrong or invented sentence is worse than a missing one.
+
+- **Allowed sources only:** the Quran (verbatim Arabic plus a named published translation), hadith with collection, number and grading (sahih or hasan only), and Hisn al-Muslim for adhkar.
+- **Never write religious text from memory.** Arabic text, translations, hadith wording, hadith numbers, gradings and ayah references must be copied from a fetched primary source in the same session, with the URL or edition recorded. If the source cannot be fetched, leave the field empty and say so.
+- **Never generate** virtues, benefits, rewards, repetition counts, reflections, explanations or tafsir. Counts appear only where the cited hadith itself states them.
+- **Every displayed religious string carries a source record:** source, reference, grading, where it was copied from, and `verified_by`. Anything with an empty `verified_by` must not ship.
+- **Translations are copied, not produced.** Do not translate Quran, hadith or adhkar yourself, and do not paraphrase them.
+- **A human verifies before release.** Passing tests is not verification. List every new or changed religious string for Ali to check against the source.
+- **When in doubt, leave it out** and flag it. Never fill a gap to make a screen look complete.
+
 ## Versions and Deployment
 
 - Current version: `1.0.20` (in `package.json` and `i18n.js` dedication strings)

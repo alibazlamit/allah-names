@@ -1,0 +1,32 @@
+{
+  "source_url": "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-tirmidhi/3507.json",
+  "hadith_number": 3507,
+  "grades": [
+    {
+      "name": "Ahmad Muhammad Shakir",
+      "grade": "Daif"
+    },
+    {
+      "name": "Al-Albani",
+      "grade": "Daif"
+    },
+    {
+      "name": "Zubair Ali Zai",
+      "grade": "Daif"
+    }
+  ],
+  "names_total": 99,
+  "names_found_in_hadith_text": 97,
+  "not_found": [
+    {
+      "id": 67,
+      "arabic": "ٱلْأَحَد",
+      "transliteration": "Al-Ahad"
+    },
+    {
+      "id": 83,
+      "arabic": "الرؤوف",
+      "transliteration": "Ar-Ra'oof"
+    }
+  ]
+}

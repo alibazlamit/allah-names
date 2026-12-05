@@ -1,0 +1,14 @@
+{
+  "tirmidhi": {
+    "title": "Jami` at-Tirmidhi",
+    "type": "hadith",
+    "fetched_via": "https://github.com/fawazahmed0/hadith-api",
+    "license": "Dataset published under The Unlicense"
+  },
+  "allahin99ismi": {
+    "title": "Allahin99ismi.com",
+    "type": "legacy",
+    "fetched_via": "https://allahin99ismi.com/",
+    "license": "Credited in the app's language menu; reuse terms not confirmed"
+  }
+}

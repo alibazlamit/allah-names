@@ -7,27 +7,17 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import { useAudioPlayer } from 'expo-audio';
 import nameAudio from '../data/nameAudio';
+import { getGloss } from '../utils/glosses';
 
 const { height } = Dimensions.get('screen');
 
-const detailsMap = {
-  en: require('../data/details/en.json'),
-  ar: require('../data/details/ar.json'),
-  bs: require('../data/details/bs.json'),
-  tr: require('../data/details/tr.json'),
-  ur: require('../data/details/ur.json'),
-  id: require('../data/details/id.json'),
-  bn: require('../data/details/bn.json'),
-  fa: require('../data/details/fa.json'),
-  fr: require('../data/details/fr.json'),
-};
 const baseData = require('../data/details/base.json');
 const namesData = require('../data/names.json');
 
-const Section = ({ label, children, italic }) => (
+const Section = ({ label, children }) => (
   <View style={styles.section}>
     <Text style={styles.sectionLabel}>{label}</Text>
-    <Text style={[styles.sectionText, italic && styles.italic]}>{children}</Text>
+    <Text style={styles.sectionText}>{children}</Text>
   </View>
 );
 
@@ -39,8 +29,7 @@ const NameDetailModal = ({ name, onClose, onScrollToName }) => {
 
   if (!name) return null;
 
-  const langDetails = detailsMap[lang] ?? detailsMap['en'];
-  const detail = langDetails[String(name.id)] ?? detailsMap['en'][String(name.id)];
+  const meaning = getGloss(lang, name.id);
   const base = baseData[String(name.id)] ?? {};
 
   const playTTS = () => {
@@ -89,30 +78,8 @@ const NameDetailModal = ({ name, onClose, onScrollToName }) => {
               </TouchableOpacity>
             </View>
 
-            {/* Quran count badge */}
-            {base.quran_count > 0 && (
-              <View style={styles.quranBadge}>
-                <Ionicons name="book-outline" size={14} color="#d4af37" />
-                <Text style={styles.quranBadgeText}>
-                  {'  '}{t('detail.mentionedInQuran', { count: base.quran_count })}
-                </Text>
-              </View>
-            )}
-
-            {detail?.extended_meaning && (
-              <Section label={t('detail.sectionMeaning')}>{detail.extended_meaning}</Section>
-            )}
-            {detail?.quran_surahs && (
-              <Section label={t('detail.sectionQuran')}>{detail.quran_surahs}</Section>
-            )}
-            {detail?.why_it_matters && (
-              <Section label={t('detail.sectionWhy')}>{detail.why_it_matters}</Section>
-            )}
-            {detail?.hadith && (
-              <Section label={t('detail.sectionHadith')} italic>{detail.hadith}</Section>
-            )}
-            {detail?.reflection && (
-              <Section label={t('detail.sectionReflection')}>{detail.reflection}</Section>
+            {!!meaning && (
+              <Section label={t('detail.sectionMeaning')}>{meaning}</Section>
             )}
 
             {relatedNames.length > 0 && (
@@ -198,16 +165,6 @@ const styles = StyleSheet.create({
     borderRadius: 20, borderWidth: 1, borderColor: 'rgba(212,175,55,0.25)',
   },
   ttsBtnText: { color: '#d4af37', fontWeight: '600', fontSize: 13 },
-  quranBadge: {
-    flexDirection: 'row', alignItems: 'center',
-    backgroundColor: 'rgba(212,175,55,0.08)',
-    paddingVertical: 8, paddingHorizontal: 14,
-    borderRadius: 12, marginBottom: 16,
-    alignSelf: 'center',
-    borderWidth: 1, borderColor: 'rgba(212,175,55,0.2)',
-  },
-  quranBadgeText: { color: '#b0b3b8', fontSize: 13 },
-  quranBadgeCount: { color: '#d4af37', fontWeight: '800' },
   section: {
     backgroundColor: 'rgba(255,255,255,0.05)',
     borderRadius: 16, padding: 16, marginBottom: 10,
@@ -218,7 +175,6 @@ const styles = StyleSheet.create({
     textTransform: 'uppercase', letterSpacing: 1.2, marginBottom: 8,
   },
   sectionText: { fontSize: 14, color: '#e0e0e0', lineHeight: 22 },
-  italic: { fontStyle: 'italic' },
   relatedRow: {
     backgroundColor: 'rgba(255,255,255,0.05)',
     borderRadius: 16, padding: 16, marginBottom: 10,

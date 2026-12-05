@@ -1,0 +1,13 @@
+# Progress
+
+- [x] Project 1: source ledger and audit (branch feature/p1-source-ledger)
+- [ ] Project 2: adhkar section (branch feature/p2-adhkar)
+- [ ] Project 3: spaced review, progress map, notification (branch feature/p3-review)
+- [ ] Project 4: ayah per name and ayah quiz (branch feature/p4-ayah)
+- [ ] Project 5: family groups, share cards, Ramadan plan, widget (branch feature/p5-social)
+
+## Current step
+Project 2: fetching Hisn al-Muslim.
+
+## Before every commit
+`cd husna-mobile && npm run precommit && npx expo export -p web --output-dir <temp dir>`
