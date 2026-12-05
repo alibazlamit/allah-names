@@ -9,7 +9,7 @@
 - [x] Project 6: UI redesign so all features fit (branch feature/p6-redesign)
 
 ## Current step
-All six projects are committed, signed off and phone-tested on p6. Waiting for Ali: API deploy, push.
+All six projects are committed and signed off. Adhkar translations (6 languages, copied from published books) are on every branch from p2. Release is waiting for Ali: translations are partial, see final report.
 
 ## Before every commit
 `cd husna-mobile && npm run precommit && npx expo export -p web --output-dir <temp dir>`
