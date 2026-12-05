@@ -96,7 +96,7 @@
     {
       "path": "data/adhkar.json",
       "kind": "items",
-      "what": "Adhkar for morning, evening, before prayer and after prayer. Arabic, repeat counts, English translation and transliteration copied from hisnmuslim.com. The morning/evening split and the linked Names are derived by script and need checking."
+      "what": "Adhkar for morning, evening, before prayer and after prayer. Arabic, repeat counts, English translation and transliteration copied from hisnmuslim.com. Translations in Bosnian, Turkish, Indonesian, Bengali, Persian and French are exact passages of the published book files on IslamHouse.com, where one exists; other languages and gaps show the English. Five adhkar that the Urdu abridged edition (Zubair Ali Zai) grades weak are left out, see sources/hisn-gradings.json. The morning/evening split and the linked Names are derived by script and need checking."
     },
     {
       "path": "data/legacyRecords.json",
