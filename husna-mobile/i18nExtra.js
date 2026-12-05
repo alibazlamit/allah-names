@@ -1,3 +1,5 @@
+import review from './i18nReview';
+
 const extra = {
     en: {
         navigation: { adhkar: 'Adhkar' },
@@ -165,8 +167,10 @@ export function mergeExtra(resources) {
             }
         });
     };
-    Object.keys(extra).forEach(lang => {
-        if (resources[lang]) merge(resources[lang].translation, extra[lang]);
+    [extra, review].forEach(bundle => {
+        Object.keys(bundle).forEach(lang => {
+            if (resources[lang]) merge(resources[lang].translation, bundle[lang]);
+        });
     });
     return resources;
 }

@@ -57,3 +57,17 @@ Newest at the bottom. Each line is a call made without asking, and why.
     buttons). They are not religious text, but a native speaker should glance
     at them. They live in `i18nExtra.js`.
 18. **Bottom nav tabs now share width equally** so six fit on a small phone.
+
+## Project 3: review, map, notification
+
+19. **Leitner boxes with fixed intervals** (1, 2, 4, 7, 14, 30 days), five new
+    names a day. Simple enough to test fully.
+20. **Review, map and reminder live in one card in the Learn tab**, per the
+    rule to avoid new tabs before the redesign.
+21. **`expo-notifications` added** and listed in `app.json` plugins. The
+    existing `android/` folder needs a rebuild before reminders work in a
+    native build. Not tested on a device: I can only run the web export.
+22. **The library is loaded lazily** so Expo Go on Android does not complain
+    at startup.
+23. **Reminder hour is fixed at 9:00** for now.
+24. **A finished review counts for the streak**, like a finished adhkar moment.

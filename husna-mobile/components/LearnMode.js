@@ -7,6 +7,7 @@ import namesData from '../data/names.json';
 import nameAudio from '../data/nameAudio';
 import NameDetailModal from './NameDetailModal';
 import NameOfTheDayCard from './NameOfTheDayCard';
+import ReviewCard from './ReviewCard';
 
 const translations = {
     en: require('../data/translations/en.json'),
@@ -98,7 +99,12 @@ const LearnMode = ({ onPlayNasheed, isNasheedPlaying, onShowHelp, onShowLang }) 
                 data={namesData}
                 keyExtractor={(item) => item.id.toString()}
                 renderItem={renderItem}
-                ListHeaderComponent={<NameOfTheDayCard onOpenName={setSelectedName} />}
+                ListHeaderComponent={
+                    <View>
+                        <NameOfTheDayCard onOpenName={setSelectedName} />
+                        <ReviewCard onOpenName={setSelectedName} />
+                    </View>
+                }
                 contentContainerStyle={styles.listContent}
                 onScrollToIndexFailed={({ index }) => {
                     setTimeout(() => flatListRef.current?.scrollToIndex({ index, animated: true }), 200);

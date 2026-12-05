@@ -48,7 +48,8 @@
       ],
       "expo-build-properties",
       "./remove-record-audio-plugin",
-      "expo-asset"
+      "expo-asset",
+      "expo-notifications"
     ]
   }
 }
