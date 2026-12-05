@@ -14,7 +14,7 @@ import { shareText } from '../utils/share';
 
 const ALL_IDS = namesData.map(n => n.id);
 
-const FamilyGroupCard = () => {
+const FamilyGroupCard = ({ onAvailability }) => {
   const { t } = useTranslation();
   const [available, setAvailable] = useState(false);
   const [group, setGroup] = useState(null);
@@ -37,6 +37,7 @@ const FamilyGroupCard = () => {
     (async () => {
       if (!(await groupsAvailable())) return;
       setAvailable(true);
+      if (onAvailability) onAvailability(true);
       const savedName = await AsyncStorage.getItem('user_name');
       if (savedName) setDisplayName(savedName);
       const saved = await getSavedGroup();

@@ -107,3 +107,20 @@ Newest at the bottom. Each line is a call made without asking, and why.
 38. **Widget is designed only**, per the goal file.
 39. **A hung test left a server on port 3005 for a few minutes.** It was my
     test process on the temp database. I stopped it.
+
+## Project 6: redesign
+
+40. **Five tabs: Today, Adhkar, Names, Practice, Community.** The app now
+    opens on Today.
+41. **The Dedication page moved under Community.** It keeps its full content.
+42. **Help and language buttons are on Today and Names.**
+43. **Web is a 560 px centred column** instead of full width.
+44. **Found late: the dedication dua is unsourced.** Added to the ledger as
+    legacy (file `i18n.js`). Ali should check it and its nine translations.
+45. **Found late: Metro caches the unverified-content flag.** A release
+    export made right after a preview export still showed unverified text.
+    Fixed by always building with `--clear`; `npm run build:web` now does
+    that and refuses to run when the flag is set to 1. Use
+    `npm run preview:release` to see exactly what users will see.
+46. **Visual checks were done on the web export only**, in a desktop browser.
+    Nothing was run on a phone or in Expo Go.

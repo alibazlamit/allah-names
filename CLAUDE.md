@@ -98,3 +98,15 @@ This app teaches religion. A wrong or invented sentence is worse than a missing 
 - Current version: `1.0.20` (in `package.json` and `i18n.js` dedication strings)
 - EAS project configured in `eas.json` with `development`, `preview` (APK), and `production` profiles
 - API deployed at `husna.alibazlamit.com` behind a reverse proxy (Express trust proxy enabled)
+
+## Update: December 2026 autonomous run
+
+The sections above describe the app before this run. What changed:
+
+- **Navigation** is now five tabs held in `currentView`: `today`, `adhkar`, `names`, `practice`, `community` (plus `oath`). `TodayScreen`, `PracticeScreen` and `CommunityScreen` are the new containers. `MemorizeMode` and `QuizMode` live inside `PracticeScreen`; `HallOfFame`, `FamilyGroupCard` and `Dedication` live inside `CommunityScreen`.
+- **Religious content** is governed by `data/ledger.json`, `data/sources.json` and `utils/contentGate.js`. Read the Religious Content Rule before touching any of it. `npm run check:sources` must pass; `npm run verify:list` regenerates `docs/VERIFY.md`.
+- **Unverified content is hidden in release builds.** `EXPO_PUBLIC_SHOW_UNVERIFIED` is inlined at build time and Metro caches it, so always pass `--clear` when changing it. `npm run build:web` does this and refuses to run with the flag set to 1.
+- **Generated data:** `data/adhkar.json` (`scripts/build-adhkar.js`) and `data/ayat.json` (`scripts/build-ayat.js`). Do not edit them by hand, except to fill `verified_by`.
+- **New UI strings** live in `i18nExtra.js`, `i18nReview.js`, `i18nAyah.js`, `i18nSocial.js`, `i18nNav.js` and are merged into `i18n.js` at startup.
+- **API:** `husna-api/groups.js` adds family groups. Tests: `cd husna-api && npm test` (uses a temp database through `HUSNA_DB_PATH`).
+- **Run log:** `docs/decisions.md`, `docs/progress.md`, `docs/superpowers/specs/2026-12-05-p*.md`.

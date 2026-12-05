@@ -6,10 +6,10 @@
 - [x] Project 4: ayah per name and ayah quiz (branch feature/p4-ayah)
 - [x] Project 5: family groups, share cards, Ramadan plan, widget (branch feature/p5-social)
 
-- [ ] Project 6: UI redesign so all features fit (branch feature/p6-redesign)
+- [x] Project 6: UI redesign so all features fit (branch feature/p6-redesign)
 
 ## Current step
-Project 6: navigation redesign.
+All six projects are committed. Waiting for Ali: docs/VERIFY.md, device testing, push.
 
 ## Before every commit
 `cd husna-mobile && npm run precommit && npx expo export -p web --output-dir <temp dir>`

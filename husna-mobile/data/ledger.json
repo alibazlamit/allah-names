@@ -132,6 +132,19 @@
       "note": "Origin taken from the credit shown in the language menu. Not checked against the site."
     },
     {
+      "path": "i18n.js",
+      "kind": "legacy",
+      "what": "Dedication page: an Arabic dua for the deceased (dedication.duaArabic) with its translation in 9 languages, and the basmala written in components/Dedication.js",
+      "source": {
+        "source_id": "unknown_legacy",
+        "reference": "dedication.duaArabic",
+        "grading": "",
+        "copied_from": "unknown",
+        "verified_by": ""
+      },
+      "note": "Found during the redesign, missed by the first audit because it lives in the UI strings file. It reads like the funeral supplication put in the plural. Not checked against any source. The translations were not copied from a published one."
+    },
+    {
       "path": "data/details/base.json",
       "kind": "meta",
       "what": "Related-name links. Also holds quran_count, which has no source and is no longer displayed."

@@ -76,5 +76,11 @@
     "type": "quran_translation",
     "fetched_via": "https://tanzil.net/trans/bs.korkut",
     "license": "Distributed by Tanzil.net for non-commercial use with attribution; each translator keeps their rights. Translator name is read from the file footer, see sources/raw."
+  },
+  "unknown_legacy": {
+    "title": "No recorded source",
+    "type": "legacy",
+    "fetched_via": "",
+    "license": ""
   }
 }

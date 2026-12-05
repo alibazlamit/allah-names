@@ -26,7 +26,9 @@ if (typeof document !== 'undefined') {
 export default function App() {
   return (
     <View style={styles.webContainer}>
-      <HusnaApp />
+      <View style={styles.column}>
+        <HusnaApp />
+      </View>
     </View>
   );
 }
@@ -37,5 +39,11 @@ const styles = StyleSheet.create({
     height: '100dvh',
     width: '100%',
     backgroundColor: '#121212',
+    alignItems: 'center',
+  },
+  column: {
+    flex: 1,
+    width: '100%',
+    maxWidth: 560,
   },
 });

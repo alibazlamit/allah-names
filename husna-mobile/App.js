@@ -6,12 +6,12 @@ import * as NavigationBar from 'expo-navigation-bar';
 import * as SystemUI from 'expo-system-ui';
 import { useAudioPlayer, useAudioPlayerStatus } from 'expo-audio';
 import LearnMode from './components/LearnMode';
-import MemorizeMode from './components/MemorizeMode';
 import HallOfFame from './components/HallOfFame';
-import Dedication from './components/Dedication';
 import AudioPlayer from './components/AudioPlayer';
 import HelpModal from './components/HelpModal';
-import QuizMode from './components/QuizMode';
+import TodayScreen from './components/TodayScreen';
+import PracticeScreen from './components/PracticeScreen';
+import CommunityScreen from './components/CommunityScreen';
 import AdhkarMode, { ADHKAR_MOMENTS } from './components/AdhkarMode';
 import RatingModal from './components/RatingModal';
 import { setRatingPromptHandler, rateApp, markRated, markDeclined } from './utils/ratingPrompt';
@@ -27,7 +27,8 @@ const NASHEEDS = [
 
 function HusnaApp() {
   const insets = useSafeAreaInsets();
-  const [currentView, setCurrentView] = useState('learn');
+  const [currentView, setCurrentView] = useState('today');
+  const [adhkarRequest, setAdhkarRequest] = useState(null);
   const [langModalVisible, setLangModalVisible] = useState(false);
   const [helpModalVisible, setHelpModalVisible] = useState(false);
   const [ratingModalVisible, setRatingModalVisible] = useState(false);
@@ -162,72 +163,46 @@ function HusnaApp() {
       <View style={styles.container}>
 
         <View style={[styles.mainContent, { paddingBottom: 0 }]}>
-          <View style={{ flex: 1, display: currentView === 'learn' ? 'flex' : 'none' }}>
-            <LearnMode 
-              onPlayNasheed={() => setNasheedModalVisible(true)} 
-              isNasheedPlaying={!!currentNasheedTitle} 
+          <View style={{ flex: 1, display: currentView === 'today' ? 'flex' : 'none' }}>
+            <TodayScreen
+              isActive={currentView === 'today'}
+              onOpenAdhkar={(moment) => { setAdhkarRequest({ moment, nonce: Date.now() }); setCurrentView('adhkar'); }}
               onShowHelp={() => setHelpModalVisible(true)}
               onShowLang={() => setLangModalVisible(true)}
             />
           </View>
-          <View style={{ flex: 1, display: currentView === 'memorize' ? 'flex' : 'none' }}>
-            <MemorizeMode 
-              isActive={currentView === 'memorize'}
+          {ADHKAR_MOMENTS.length > 0 && (
+            <View style={{ flex: 1, display: currentView === 'adhkar' ? 'flex' : 'none' }}>
+              <AdhkarMode isActive={currentView === 'adhkar'} request={adhkarRequest} />
+            </View>
+          )}
+          <View style={{ flex: 1, display: currentView === 'names' ? 'flex' : 'none' }}>
+            <LearnMode
+              isActive={currentView === 'names'}
+              onPlayNasheed={() => setNasheedModalVisible(true)}
+              isNasheedPlaying={!!currentNasheedTitle}
               onShowHelp={() => setHelpModalVisible(true)}
-              onComplete={(time) => { 
-                setTimeTaken(time); 
-                setCurrentView('oath'); 
-              }} 
+              onShowLang={() => setLangModalVisible(true)}
             />
           </View>
-          {/* DEV: Test button to access oath screen directly */}
-          {__DEV__ && currentView === 'memorize' && (
-            <TouchableOpacity
-              style={{ position: 'absolute', top: 10, left: 20, backgroundColor: '#d4af37', paddingHorizontal: 12, paddingVertical: 6, borderRadius: 15, zIndex: 999 }}
-              onPress={() => { setTimeTaken(120); setCurrentView('oath'); }}
-            >
-              <Text style={{ color: '#000', fontSize: 11, fontWeight: 'bold' }}>Test Oath</Text>
-            </TouchableOpacity>
-          )}
-          <View style={{ flex: 1, display: currentView === 'hall' ? 'flex' : 'none' }}>
-            <HallOfFame
-              initialMode="leaderboard"
-              quizResult={quizResult}
-              initialSection={quizResult ? 'quiz' : 'memorize'}
+          <View style={{ flex: 1, display: currentView === 'practice' ? 'flex' : 'none' }}>
+            <PracticeScreen
+              isActive={currentView === 'practice'}
+              onShowHelp={() => setHelpModalVisible(true)}
+              onMemorizeComplete={(time) => { setTimeTaken(time); setCurrentView('oath'); }}
+              onQuizComplete={(result) => { setQuizResult(result); setCurrentView('community'); }}
             />
+          </View>
+          <View style={{ flex: 1, display: currentView === 'community' ? 'flex' : 'none' }}>
+            <CommunityScreen quizResult={quizResult} />
           </View>
           {currentView === 'oath' && (
             <HallOfFame
               initialMode="oath"
               timeTaken={timeTaken}
-              onOathComplete={() => setCurrentView('hall')}
+              onOathComplete={() => setCurrentView('community')}
             />
           )}
-          {ADHKAR_MOMENTS.length > 0 && (
-            <View style={{ flex: 1, display: currentView === 'adhkar' ? 'flex' : 'none' }}>
-              <AdhkarMode isActive={currentView === 'adhkar'} />
-            </View>
-          )}
-          <View style={{ flex: 1, display: currentView === 'dedication' ? 'flex' : 'none' }}>
-            <Dedication />
-          </View>
-          <View style={{ flex: 1, display: currentView === 'quiz' ? 'flex' : 'none' }}>
-            <QuizMode
-              isActive={currentView === 'quiz'}
-              onQuizComplete={(result) => {
-                setQuizResult(result);
-                setCurrentView('hall');
-              }}
-            />
-            {__DEV__ && currentView === 'quiz' && (
-              <TouchableOpacity
-                style={{ position: 'absolute', top: 10, left: 20, backgroundColor: '#d4af37', paddingHorizontal: 12, paddingVertical: 6, borderRadius: 15, zIndex: 999 }}
-                onPress={() => { setQuizResult({ score: 42, timeTaken: 185 }); setCurrentView('hall'); }}
-              >
-                <Text style={{ color: '#000', fontSize: 11, fontWeight: 'bold' }}>Test Quiz HoF</Text>
-              </TouchableOpacity>
-            )}
-          </View>
         </View>
 
         <AudioPlayer
@@ -335,36 +310,27 @@ function HusnaApp() {
         />
 
         <View style={[styles.bottomNav, { bottom: Math.max(insets.bottom, Platform.OS === 'web' ? 20 : 30) }]}>
-          <TouchableOpacity onPress={() => setCurrentView('learn')} style={styles.tabBtn}>
-            <Ionicons name={currentView === 'learn' ? 'book' : 'book-outline'} size={24} color={currentView === 'learn' ? '#d4af37' : '#b0b3b8'} />
-            <Text style={[styles.tabText, currentView === 'learn' && styles.activeTabText]}>{t('navigation.learn')}</Text>
+          <TouchableOpacity onPress={() => setCurrentView('today')} style={styles.tabBtn}>
+            <Ionicons name={currentView === 'today' ? 'home' : 'home-outline'} size={24} color={currentView === 'today' ? '#d4af37' : '#b0b3b8'} />
+            <Text style={[styles.tabText, currentView === 'today' && styles.activeTabText]} numberOfLines={1}>{t('navigation.today')}</Text>
           </TouchableOpacity>
-
           {ADHKAR_MOMENTS.length > 0 && (
             <TouchableOpacity onPress={() => setCurrentView('adhkar')} style={styles.tabBtn}>
               <Ionicons name={currentView === 'adhkar' ? 'sunny' : 'sunny-outline'} size={24} color={currentView === 'adhkar' ? '#d4af37' : '#b0b3b8'} />
-              <Text style={[styles.tabText, currentView === 'adhkar' && styles.activeTabText]}>{t('navigation.adhkar')}</Text>
+              <Text style={[styles.tabText, currentView === 'adhkar' && styles.activeTabText]} numberOfLines={1}>{t('navigation.adhkar')}</Text>
             </TouchableOpacity>
           )}
-
-          <TouchableOpacity onPress={() => setCurrentView('memorize')} style={styles.tabBtn}>
-            <Ionicons name={currentView === 'memorize' ? 'flash' : 'flash-outline'} size={24} color={currentView === 'memorize' ? '#d4af37' : '#b0b3b8'} />
-            <Text style={[styles.tabText, currentView === 'memorize' && styles.activeTabText]}>{t('navigation.memorize')}</Text>
+          <TouchableOpacity onPress={() => setCurrentView('names')} style={styles.tabBtn}>
+            <Ionicons name={currentView === 'names' ? 'book' : 'book-outline'} size={24} color={currentView === 'names' ? '#d4af37' : '#b0b3b8'} />
+            <Text style={[styles.tabText, currentView === 'names' && styles.activeTabText]} numberOfLines={1}>{t('navigation.names')}</Text>
           </TouchableOpacity>
-
-          <TouchableOpacity onPress={() => setCurrentView('hall')} style={styles.tabBtn}>
-            <Ionicons name={currentView === 'hall' ? 'trophy' : 'trophy-outline'} size={24} color={currentView === 'hall' ? '#d4af37' : '#b0b3b8'} />
-            <Text style={[styles.tabText, currentView === 'hall' && styles.activeTabText]}>{t('navigation.hall')}</Text>
+          <TouchableOpacity onPress={() => setCurrentView('practice')} style={styles.tabBtn}>
+            <Ionicons name={currentView === 'practice' ? 'flash' : 'flash-outline'} size={24} color={currentView === 'practice' ? '#d4af37' : '#b0b3b8'} />
+            <Text style={[styles.tabText, currentView === 'practice' && styles.activeTabText]} numberOfLines={1}>{t('navigation.practice')}</Text>
           </TouchableOpacity>
-
-          <TouchableOpacity onPress={() => setCurrentView('quiz')} style={styles.tabBtn}>
-            <Ionicons name={currentView === 'quiz' ? 'bulb' : 'bulb-outline'} size={24} color={currentView === 'quiz' ? '#d4af37' : '#b0b3b8'} />
-            <Text style={[styles.tabText, currentView === 'quiz' && styles.activeTabText]}>{t('navigation.quiz')}</Text>
-          </TouchableOpacity>
-
-          <TouchableOpacity onPress={() => setCurrentView('dedication')} style={styles.tabBtn}>
-            <Ionicons name={currentView === 'dedication' ? 'heart' : 'heart-outline'} size={24} color={currentView === 'dedication' ? '#d4af37' : '#b0b3b8'} />
-            <Text style={[styles.tabText, currentView === 'dedication' && styles.activeTabText]}>{t('navigation.dua')}</Text>
+          <TouchableOpacity onPress={() => setCurrentView('community')} style={styles.tabBtn}>
+            <Ionicons name={currentView === 'community' ? 'people' : 'people-outline'} size={24} color={currentView === 'community' ? '#d4af37' : '#b0b3b8'} />
+            <Text style={[styles.tabText, currentView === 'community' && styles.activeTabText]} numberOfLines={1}>{t('navigation.community')}</Text>
           </TouchableOpacity>
         </View>
 

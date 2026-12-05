@@ -24,7 +24,7 @@ const REPEATABLE = ['before_prayer', 'after_prayer'];
 
 export const ADHKAR_MOMENTS = availableMoments(adhkarData.items, SHOW_UNVERIFIED);
 
-const AdhkarMode = ({ isActive }) => {
+const AdhkarMode = ({ isActive, request }) => {
   const { t, i18n } = useTranslation();
   const lang = i18n.language;
   const [progress, setProgress] = useState(() => emptyProgress(localDayString(new Date())));
@@ -38,6 +38,10 @@ const AdhkarMode = ({ isActive }) => {
     getAdhkarProgress().then(setProgress);
     getStreak().then(s => setStreakCount(s.count));
   }, [isActive]);
+
+  useEffect(() => {
+    if (request && ADHKAR_MOMENTS.includes(request.moment)) setMoment(request.moment);
+  }, [request]);
 
   const lists = useMemo(() => {
     const out = {};

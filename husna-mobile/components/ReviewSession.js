@@ -134,6 +134,7 @@ const ReviewSession = ({ visible, session, onAnswer, onFinish, onClose }) => {
 const styles = StyleSheet.create({
   overlay: { flex: 1, backgroundColor: 'rgba(0,0,0,0.8)', justifyContent: 'flex-end' },
   sheet: {
+    width: '100%', maxWidth: 560, alignSelf: 'center',
     height: '92%', backgroundColor: '#1E1E1E', borderTopLeftRadius: 24, borderTopRightRadius: 24,
     borderWidth: 1, borderBottomWidth: 0, borderColor: 'rgba(212,175,55,0.3)', paddingBottom: 30,
   },

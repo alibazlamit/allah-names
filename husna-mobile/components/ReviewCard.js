@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { Ionicons } from '@expo/vector-icons';
 import namesData from '../data/names.json';
 import ReviewSession from './ReviewSession';
-import { buildSession, answer, recordIntroduced, levelOf, summary } from '../utils/reviewLogic';
+import { buildSession, answer, recordIntroduced } from '../utils/reviewLogic';
 import { getReviewState, saveReviewState, getIntroduced, saveIntroduced } from '../utils/reviewStore';
 import { markTodayDone } from '../utils/streak';
 import { localDayString } from '../utils/streakLogic';
@@ -13,9 +13,8 @@ import {
 } from '../utils/reminder';
 
 const ALL_IDS = namesData.map(n => n.id);
-const LEVEL_STYLES = ['tile0', 'tile1', 'tile2', 'tile3'];
 
-const ReviewCard = ({ onOpenName }) => {
+const ReviewCard = ({ onChanged }) => {
   const { t } = useTranslation();
   const [state, setState] = useState({});
   const [introduced, setIntroduced] = useState(null);
@@ -32,7 +31,6 @@ const ReviewCard = ({ onOpenName }) => {
 
   const today = localDayString(new Date());
   const session = useMemo(() => buildSession(state, ALL_IDS, today, introduced), [state, introduced, today]);
-  const counts = useMemo(() => summary(state, ALL_IDS), [state]);
 
   const handleAnswer = useCallback((id, correct) => {
     if (activeSession && activeSession.fresh.includes(id)) {
@@ -50,8 +48,8 @@ const ReviewCard = ({ onOpenName }) => {
   }, [activeSession]);
 
   const handleFinish = useCallback(() => {
-    markTodayDone();
-  }, []);
+    markTodayDone().then(() => onChanged && onChanged());
+  }, [onChanged]);
 
   const toggleReminder = useCallback(async () => {
     if (reminderOn) {
@@ -90,25 +88,6 @@ const ReviewCard = ({ onOpenName }) => {
         </TouchableOpacity>
       )}
 
-      <Text style={styles.mapTitle}>{t('review.mapTitle', { n: counts.mastered })}</Text>
-      <View style={styles.map}>
-        {namesData.map(n => (
-          <TouchableOpacity key={n.id} style={styles.tileWrap} onPress={() => onOpenName(n)}>
-            <View style={[styles.tile, styles[LEVEL_STYLES[levelOf(state[n.id])]]]}>
-              <Text style={[styles.tileText, levelOf(state[n.id]) === 3 && styles.tileTextDark]}>{n.id}</Text>
-            </View>
-          </TouchableOpacity>
-        ))}
-      </View>
-      <View style={styles.legend}>
-        {['legendNew', 'legendLearning', 'legendKnown', 'legendMastered'].map((key, i) => (
-          <View key={key} style={styles.legendItem}>
-            <View style={[styles.legendDot, styles[LEVEL_STYLES[i]]]} />
-            <Text style={styles.legendText}>{t(`review.${key}`)}</Text>
-          </View>
-        ))}
-      </View>
-
       <ReviewSession
         visible={!!activeSession}
         session={activeSession}
@@ -136,20 +115,6 @@ const styles = StyleSheet.create({
   line: { color: '#f8f9fa', fontSize: 17, fontWeight: '600', marginTop: 10 },
   startBtn: { marginTop: 12, backgroundColor: '#d4af37', paddingVertical: 12, borderRadius: 22, alignItems: 'center' },
   startText: { color: '#121212', fontWeight: '800', fontSize: 15 },
-  mapTitle: { color: '#b0b3b8', fontSize: 12, marginTop: 18, marginBottom: 8 },
-  map: { flexDirection: 'row', flexWrap: 'wrap' },
-  tileWrap: { width: '9.09%', aspectRatio: 1, padding: 2 },
-  tile: { flex: 1, borderRadius: 6, alignItems: 'center', justifyContent: 'center' },
-  tile0: { backgroundColor: 'rgba(255,255,255,0.07)' },
-  tile1: { backgroundColor: 'rgba(212,175,55,0.25)' },
-  tile2: { backgroundColor: 'rgba(212,175,55,0.55)' },
-  tile3: { backgroundColor: '#d4af37' },
-  tileText: { color: '#d0d3d8', fontSize: 9, fontWeight: '700' },
-  tileTextDark: { color: '#121212' },
-  legend: { flexDirection: 'row', flexWrap: 'wrap', marginTop: 10, gap: 12 },
-  legendItem: { flexDirection: 'row', alignItems: 'center' },
-  legendDot: { width: 10, height: 10, borderRadius: 3, marginRight: 5 },
-  legendText: { color: '#b0b3b8', fontSize: 11 },
 });
 
 export default ReviewCard;

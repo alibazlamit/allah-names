@@ -6,11 +6,7 @@ import { useAudioPlayer } from 'expo-audio';
 import namesData from '../data/names.json';
 import nameAudio from '../data/nameAudio';
 import NameDetailModal from './NameDetailModal';
-import NameOfTheDayCard from './NameOfTheDayCard';
-import ReviewCard from './ReviewCard';
-import AyahQuizCard from './AyahQuizCard';
-import PlanCard from './PlanCard';
-import FamilyGroupCard from './FamilyGroupCard';
+import ProgressMap from './ProgressMap';
 
 const translations = {
     en: require('../data/translations/en.json'),
@@ -24,7 +20,7 @@ const translations = {
     fr: require('../data/translations/fr.json'),
 };
 
-const LearnMode = ({ onPlayNasheed, isNasheedPlaying, onShowHelp, onShowLang }) => {
+const LearnMode = ({ isActive, onPlayNasheed, isNasheedPlaying, onShowHelp, onShowLang }) => {
     const { t, i18n } = useTranslation();
     const [selectedName, setSelectedName] = useState(null);
     const [playingId, setPlayingId] = useState(null);
@@ -102,15 +98,7 @@ const LearnMode = ({ onPlayNasheed, isNasheedPlaying, onShowHelp, onShowLang }) 
                 data={namesData}
                 keyExtractor={(item) => item.id.toString()}
                 renderItem={renderItem}
-                ListHeaderComponent={
-                    <View>
-                        <NameOfTheDayCard onOpenName={setSelectedName} />
-                        <ReviewCard onOpenName={setSelectedName} />
-                        <AyahQuizCard />
-                        <PlanCard onOpenName={setSelectedName} />
-                        <FamilyGroupCard />
-                    </View>
-                }
+                ListHeaderComponent={<ProgressMap onOpenName={setSelectedName} refreshKey={isActive} />}
                 contentContainerStyle={styles.listContent}
                 onScrollToIndexFailed={({ index }) => {
                     setTimeout(() => flatListRef.current?.scrollToIndex({ index, animated: true }), 200);
