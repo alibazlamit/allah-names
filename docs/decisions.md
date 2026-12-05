@@ -141,5 +141,13 @@ Newest at the bottom. Each line is a call made without asking, and why.
     Ali's signature on the `names` group is his decision to keep the list.
 50. **Signing is done by Ali with `node scripts/sign-off.js <group> "Name"`.**
     The assistant never runs it.
-51. **This strict gate exists on `feature/p6-redesign` only.** The five
-    earlier branches still carry the old exception, so only p6 should ship.
+51. **The strict gate was backported to all six branches.** p1 gained a root
+    wrapper (`GatedRoot.js`) that shows the review screen unless every old
+    record is signed, and that commit was merged forward through p2 to p5.
+    No history was rewritten. Tags `backup/p1-source-ledger` to
+    `backup/p6-redesign` mark the branch tips before this step.
+52. **p6 keeps its own finer gate** (per language, per dua) and does not use
+    `GatedRoot.js`. The merge from p5 into p6 changed no files.
+53. **The Daif allowance for Tirmidhi 3507 stays in the check.** It is the
+    only way to record the true grading and still let Ali keep the list by
+    signing. Removing it would mean hiding the grading, which is worse.

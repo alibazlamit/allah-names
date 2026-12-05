@@ -11,18 +11,18 @@ old content until he signs it.
 | Source check passes on every branch | Met. |
 | Final report | This file. |
 | `docs/VERIFY.md` ready | Met. 1549 strings are waiting for Ali. |
-| Release hides everything with an empty `verified_by` | Met on `feature/p6-redesign` only. See "Open points". |
+| Release hides everything with an empty `verified_by` | Met on all six branches. Each release export was built with a cleared cache and shows only the review screen. |
 
 ## Branch verification
 
 | Branch | Commit | App tests | Source check | Web export | API tests |
 |--------|--------|-----------|--------------|------------|-----------|
-| feature/p1-source-ledger | ec18f73 | 17 pass | OK | OK | n/a |
-| feature/p2-adhkar | 6e0a138 | 25 pass | OK | OK | n/a |
-| feature/p3-review | 1de7b2d | 37 pass | OK | OK | n/a |
-| feature/p4-ayah | 2de29da | 42 pass | OK | OK | n/a |
-| feature/p5-social | afce119 | 47 pass | OK | OK | 4 pass |
-| feature/p6-redesign | 28e3c75 plus this report | 52 pass | OK | OK | 4 pass |
+| feature/p1-source-ledger | a68c16a | 17 pass | OK | OK | n/a |
+| feature/p2-adhkar | f366353 | 25 pass | OK | OK | n/a |
+| feature/p3-review | 373e555 | 37 pass | OK | OK | n/a |
+| feature/p4-ayah | b4c44ec | 42 pass | OK | OK | n/a |
+| feature/p5-social | 5d2a49c | 47 pass | OK | OK | 4 pass |
+| feature/p6-redesign | tip of the branch | 52 pass | OK | OK | 4 pass |
 
 Nothing was pushed, built with EAS or deployed. `husna-api/data/husna.db` was
 not touched. Visual checks were done on the web export in a desktop browser
@@ -66,9 +66,10 @@ the `names` and `gloss-en` groups.**
 - **The dedication dua has no source on record.**
 - **Licences are unconfirmed** for the Hisn al-Muslim text and the Tanzil
   translations.
-- **Branches p1 to p5 still show the old content in release.** They are
-  earlier snapshots of the same stack. Only `feature/p6-redesign` has the
-  strict gate, so only p6 should be merged or shipped.
+- **Branches p1 to p5 hide the whole app until every old record is signed.**
+  p6 is finer: it needs only `names` and `gloss-en` to open, and gates each
+  language and the dua separately. Tags `backup/*` mark the tips before the
+  backport and can be deleted once you are happy.
 - **Family groups stay hidden** until the API changes are deployed.
 - **Device testing.** Reminders need a native rebuild.
 
@@ -92,5 +93,5 @@ every string in them has its own record. The app reads them only through
 
 ## Decisions
 
-All 51 are in `docs/decisions.md`. Decisions 3 and 44 (legacy exception) are
+All 53 are in `docs/decisions.md`. Decisions 3 and 44 (legacy exception) are
 withdrawn by decision 47.
