@@ -65,3 +65,12 @@ test('start again clears one moment but keeps the completed mark', () => {
   assert.deepStrictEqual(p.counts, { 'evening:1': 1 });
   assert.deepStrictEqual(p.completed, ['morning']);
 });
+
+test('a translation without its own transliteration borrows the English one when that may show', () => {
+  const item = v => ({ translations: {
+    en: { text: 'a', transliteration: 'nass', source: src(v) },
+    tr: { text: 'b', source: src('Ali') },
+  } });
+  assert.deepStrictEqual([L.translationFor(item('Ali'), 'tr', false).text, L.translationFor(item('Ali'), 'tr', false).transliteration], ['b', 'nass']);
+  assert.strictEqual(L.translationFor(item(''), 'tr', false).transliteration, '');
+});
