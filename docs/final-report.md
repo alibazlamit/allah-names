@@ -17,11 +17,11 @@ old content until he signs it.
 
 | Branch | Commit | App tests | Source check | Web export | API tests |
 |--------|--------|-----------|--------------|------------|-----------|
-| feature/p1-source-ledger | a68c16a | 17 pass | OK | OK | n/a |
-| feature/p2-adhkar | f366353 | 25 pass | OK | OK | n/a |
-| feature/p3-review | 373e555 | 37 pass | OK | OK | n/a |
-| feature/p4-ayah | b4c44ec | 42 pass | OK | OK | n/a |
-| feature/p5-social | 5d2a49c | 47 pass | OK | OK | 4 pass |
+| feature/p1-source-ledger | 43ac17f | 17 pass | OK | OK | n/a |
+| feature/p2-adhkar | e6e9a31 | 25 pass | OK | OK | n/a |
+| feature/p3-review | 19e9f48 | 37 pass | OK | OK | n/a |
+| feature/p4-ayah | b5a20db | 42 pass | OK | OK | n/a |
+| feature/p5-social | 7efcd6e | 47 pass | OK | OK | 4 pass |
 | feature/p6-redesign | tip of the branch | 53 pass | OK | OK | 4 pass |
 
 Nothing was pushed, built with EAS or deployed. `husna-api/data/husna.db` was
