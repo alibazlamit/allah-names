@@ -87,7 +87,9 @@ in decision 69.
 - Adhkar: 36 items (5 left out as weak, decision 75). Translations copied
   from published books, each checked as an exact passage: Bengali 33,
   Indonesian 25, Bosnian 21, Turkish 21, Persian 20, French 19 of 36.
-  Gaps and all of Urdu show the English text (decisions 73, 74).
+  The three Quran passages (nos. 70, 71, 76) use the Tanzil translations
+  where the book has no clean passage, in all 7 languages including Urdu.
+  Other gaps, and the rest of Urdu, show the English text (decisions 73, 74).
 
 ## What Ali needs to do
 

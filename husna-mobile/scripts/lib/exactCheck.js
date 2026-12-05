@@ -14,7 +14,7 @@ function same(problems, where, stored, source) {
 
 const squash = s => s.replace(/\s+/g, ' ').trim();
 
-function checkAdhkar(items, rowsFor, bookFor) {
+function checkAdhkar(items, rowsFor, bookFor, quranFor) {
   const problems = [];
   let compared = 0;
   for (const item of items) {
@@ -33,6 +33,13 @@ function checkAdhkar(items, rowsFor, bookFor) {
     }
     for (const [lang, t] of Object.entries(item.translations || {})) {
       if (lang === 'en') continue;
+      if (t.verses) {
+        const map = quranFor ? quranFor(lang) : null;
+        const parts = t.verses.map(v => (map ? map.get(v) : undefined));
+        same(problems, `${where} ${lang}`, t.text, parts.includes(undefined) ? undefined : parts.join(' '));
+        compared++;
+        continue;
+      }
       const book = bookFor ? bookFor(lang) : null;
       if (book === null || book === undefined) problems.push(`${where} ${lang}: not found in the downloaded source`);
       else if (!t.text || t.text !== squash(t.text) || !squash(book).includes(t.text)) {

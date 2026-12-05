@@ -53,3 +53,11 @@ test('a copied translation must be an exact passage of the downloaded book', () 
   assert.strictEqual(checkAdhkar([withTr('In the name  of Allah.')], rowsFor, book).problems.length, 1);
   assert.strictEqual(checkAdhkar([withTr('In the name of Allah.')], rowsFor, () => null).problems.length, 1);
 });
+
+test('a Quran passage in a dhikr must equal the verses of the downloaded translation', () => {
+  const map = parseTanzil('112|1|one\n112|2|two');
+  const withQ = text => dhikr({ translations: { en: { text: 'text', transliteration: 'nass' }, ur: { text, verses: ['112:1', '112:2'] } } });
+  assert.deepStrictEqual(checkAdhkar([withQ('one two')], rowsFor, null, () => map), { problems: [], compared: 5 });
+  assert.strictEqual(checkAdhkar([withQ('one  two')], rowsFor, null, () => map).problems.length, 1);
+  assert.strictEqual(checkAdhkar([withQ('one two')], rowsFor, null, () => parseTanzil('112|1|one')).problems.length, 1);
+});

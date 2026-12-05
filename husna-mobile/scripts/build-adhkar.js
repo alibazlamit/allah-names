@@ -15,6 +15,15 @@ const OUT = path.join(__dirname, '..', 'data', 'adhkar.json');
 const SOURCES = path.join(__dirname, '..', 'sources');
 const LANGS = ['bs', 'tr', 'id', 'bn', 'fa', 'fr'];
 const readJson = file => JSON.parse(fs.readFileSync(file, 'utf8'));
+const { parseTanzil } = require('./lib/exactCheck');
+
+const range = (sura, n) => Array.from({ length: n }, (_, i) => sura + ':' + (i + 1));
+const THREE_SURAHS = [...range(112, 4), ...range(113, 5), ...range(114, 6)];
+const QURAN_PASSAGES = { 70: THREE_SURAHS, 71: ['2:255'], 76: THREE_SURAHS };
+const TANZIL = {
+  bs: 'bs.korkut', tr: 'tr.diyanet', id: 'id.indonesian', bn: 'bn.bengali',
+  fa: 'fa.makarem', fr: 'fr.hamidullah', ur: 'ur.jalandhry',
+};
 
 const gradings = readJson(path.join(SOURCES, 'hisn-gradings.json')).items;
 const WEAK = new Set(Object.keys(gradings).filter(id => gradings[id].note.includes('ضعيف')).map(Number));
@@ -45,6 +54,10 @@ async function chapter(lang, id) {
   const prevById = new Map(previous.map(i => [i.id, i]));
   const keep = (prev, text) => (prev && prev.text === text ? prev.verified_by || '' : '');
 
+  const quran = {};
+  for (const [lang, id] of Object.entries(TANZIL)) {
+    quran[lang] = parseTanzil(await fetchRaw('https://tanzil.net/trans/' + id, 'quran/trans-' + id + '.txt'));
+  }
   const items = [];
   for (const { chapter: ch, moment, section } of CHAPTERS) {
     const ar = await chapter('ar', ch);
@@ -97,6 +110,23 @@ async function chapter(lang, id) {
             reference: `no. ${row.ID}`,
             grading: '',
             copied_from: published[lang].source_url,
+            verified_by: keep(prevTr && { text: prevTr.text, verified_by: prevTr.source.verified_by }, text),
+          },
+        };
+      }
+      for (const [lang, id] of Object.entries(TANZIL)) {
+        const verses = QURAN_PASSAGES[row.ID];
+        if (!verses || item.translations[lang]) continue;
+        const text = verses.map(v => quran[lang].get(v)).join(' ');
+        const prevTr = prev && prev.translations[lang];
+        item.translations[lang] = {
+          text,
+          verses,
+          source: {
+            source_id: 'tanzil_' + id.replace('.', '_'),
+            reference: verses.length === 1 ? verses[0] : 'surahs 112, 113, 114',
+            grading: '',
+            copied_from: 'https://tanzil.net/trans/' + id,
             verified_by: keep(prevTr && { text: prevTr.text, verified_by: prevTr.source.verified_by }, text),
           },
         };

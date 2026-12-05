@@ -43,7 +43,15 @@ if (adhkar) {
   };
   const books = {};
   const bookFor = lang => (lang in books ? books[lang] : (books[lang] = read(`hisn-translations/${lang}.txt`)));
-  const r = checkAdhkar(adhkar, rowsFor, bookFor);
+  const qmaps = {};
+  const quranFor = lang => {
+    if (!(lang in qmaps)) {
+      const t = TRANSLATIONS[lang] && read(`quran/trans-${TRANSLATIONS[lang]}.txt`);
+      qmaps[lang] = t ? parseTanzil(t) : null;
+    }
+    return qmaps[lang];
+  };
+  const r = checkAdhkar(adhkar, rowsFor, bookFor, quranFor);
   errors.push(...r.problems);
   compared += r.compared;
 }
