@@ -1,0 +1,43 @@
+{
+  "service": "Google Translate",
+  "endpoint": "https://translate.googleapis.com/translate_a/single",
+  "from": "en",
+  "to": "fr",
+  "items": {
+    "13": {
+      "source_text": "(I bear witness that none has the right to be worshipped except Allah, alone without partner, and I bear witness that Muhammad is His slave and Messenger.)",
+      "text": "(J'atteste que nul n'a le droit d'être adoré sauf Allah, seul sans associé, et j'atteste que Mohammed est Son esclave et Son Messager.)",
+      "fetched": "2026-12-05"
+    },
+    "68": {
+      "source_text": "(None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise and He is over all things omnipotent.  There is no might nor power except with Allah, none has the right to be worshipped except Allah and we worship none except Him.  For Him is all favour, grace, and glorious praise.  None has the right to be worshipped except Allah and we are sincere in faith and devotion to Him although the disbelievers detest it.)",
+      "text": "(Nul n'a le droit d'être adoré en dehors d'Allah, seul, sans associé, à Lui appartiennent toute souveraineté et louange et Il est sur toutes choses tout-puissant. Il n'y a de force ni de pouvoir qu'en Allah, nul n'a le droit d'être adoré en dehors d'Allah et nous n'adorons que Lui. Pour Lui est toute faveur, grâce et louange glorieuse. Nul n'a le droit d'être adoré en dehors d'Allah et nous sommes sincères dans la foi et le dévouement à Lui bien que les mécréants le détestent.)",
+      "fetched": "2026-12-05"
+    },
+    "72": {
+      "source_text": "(None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise, He gives life and causes death and He is over all things omnipotent.(ten times after the maghrib and fajr prayers))",
+      "text": "(Nul n'a le droit d'être adoré sauf Allah, seul, sans associé, à Lui appartiennent toute la souveraineté et la louange, Il donne la vie et provoque la mort et Il est sur toutes choses tout-puissant. (dix fois après les prières du maghrib et du fajr))",
+      "fetched": "2026-12-05"
+    },
+    "79": {
+      "source_text": "(O Allah, You are my Lord, none has the right to be worshipped except You, You created me and I am Your servant and I abide to Your covenant and promise as best I can, I take refuge in You from the evil of which I have committed.  I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for verily none can forgive sin except You.)",
+      "text": "(Ô Allah, Tu es mon Seigneur, nul n'a le droit d'être adoré sauf Toi, Tu m'as créé et je suis Ton serviteur et je respecte Ton alliance et promets du mieux que je peux, je me réfugie auprès de Toi contre le mal dont j'ai commis. Je reconnais Ta faveur sur moi et je reconnais mon péché, alors pardonne-moi, car en vérité personne ne peut pardonner le péché sauf Toi.)",
+      "fetched": "2026-12-05"
+    },
+    "84": {
+      "source_text": "O Allah, I ask You for pardon and well-being in this life and the next. O Allah, I ask You for pardon and well-being in my religious and worldly affairs, and my family and my wealth. O Allah, veil my weaknesses and set at ease my dismay. O Allah, preserve me from the front and from behind and on my right and on my left and from above, and I take refuge with You lest I be swallowed up by the earth.",
+      "text": "Ô Allah, je Te demande pardon et bien-être dans cette vie et dans l'autre. Ô Allah, je Te demande pardon et bien-être dans mes affaires religieuses et mondaines, ainsi que dans ma famille et mes richesses. Ô Allah, voile mes faiblesses et apaise mon désarroi. Ô Allah, préserve-moi devant et derrière et à ma droite et à ma gauche et d'en haut, et je me réfugie auprès de Toi de peur d'être englouti par la terre.",
+      "fetched": "2026-12-05"
+    },
+    "87": {
+      "source_text": "(I am pleased with Allah as a Lord, and Islam as a religion and Muhammad  as a Prophet.’(three times))",
+      "text": "(Je suis satisfait d’Allah comme Seigneur, de l’Islam comme religion et de Muhammad comme Prophète.’(trois fois))",
+      "fetched": "2026-12-05"
+    },
+    "90": {
+      "source_text": "(We rise upon the fitrah of Islam, and the word of pure faith, and upon the religion of our Prophet Muhammad  and the religion of our forefather Ibraheem, who was a Muslim and of true faith and was not of those who associate others with Allah.)(fitrah: the religion of Islam, the way of Ibraheem u.)(Note: for the evening, one reads amsayna instead of asbahna.)",
+      "text": "(Nous nous élevons sur la fitrah de l'Islam, et sur la parole de foi pure, et sur la religion de notre Prophète Muhammad et sur la religion de notre ancêtre Ibrahim, qui était musulman et de vraie foi et n'était pas de ceux qui associent les autres à Allah.)(fitrah : la religion de l'Islam, la voie d'Ibraheem u.)(Remarque : pour le soir, on lit amsayna au lieu d'asbahna.)",
+      "fetched": "2026-12-05"
+    }
+  }
+}

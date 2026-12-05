@@ -27,6 +27,10 @@ const TANZIL = {
 
 const gradings = readJson(path.join(SOURCES, 'hisn-gradings.json')).items;
 const WEAK = new Set(Object.keys(gradings).filter(id => gradings[id].note.includes('ضعيف')).map(Number));
+const MACHINE_LANGS = ['bs', 'tr', 'ur', 'id', 'bn', 'fa', 'fr'];
+const machineFile = l => path.join(SOURCES, 'machine', l + '.json');
+const machine = Object.fromEntries(MACHINE_LANGS.filter(l => fs.existsSync(machineFile(l))).map(l => [l, readJson(machineFile(l))]));
+const rejected = readJson(path.join(SOURCES, 'machine', 'review.json')).rejected;
 const published = Object.fromEntries(LANGS.map(l => [l, readJson(path.join(SOURCES, 'hisn-translations', l + '.json'))]));
 
 // The matcher only compares spelling. These two hits are ordinary words, not Names:
@@ -130,6 +134,23 @@ async function chapter(lang, id) {
             grading: '',
             copied_from: 'https://tanzil.net/trans/' + id,
             verified_by: keep(prevTr && { text: prevTr.text, verified_by: prevTr.source.verified_by }, text),
+          },
+        };
+      }
+      for (const [lang, m] of Object.entries(machine)) {
+        const got = m.items[row.ID];
+        if (item.translations[lang] || !got || (rejected[lang] || {})[row.ID]) continue;
+        if (!item.translations.en || got.source_text !== item.translations.en.text) continue;
+        const prevTr = prev && prev.translations[lang];
+        item.translations[lang] = {
+          text: got.text,
+          machine: true,
+          source: {
+            source_id: 'machine_google',
+            reference: `no. ${row.ID}, from the English translation`,
+            grading: '',
+            copied_from: m.endpoint,
+            verified_by: keep(prevTr && { text: prevTr.text, verified_by: prevTr.source.verified_by }, got.text),
           },
         };
       }

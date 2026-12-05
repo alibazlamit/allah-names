@@ -1,0 +1,53 @@
+{
+  "service": "Google Translate",
+  "endpoint": "https://translate.googleapis.com/translate_a/single",
+  "from": "en",
+  "to": "id",
+  "items": {
+    "24": {
+      "source_text": "‘One should then send prayers on the Prophet (sal-Allaahu 'alayhe wa sallam) after answering the call of the mu.adhdhin’.",
+      "text": "‘Seseorang kemudian harus mengirimkan doa kepada Nabi (sal-Allahu 'alayhe wa sallam) setelah menjawab panggilan mu.adhdhin’.",
+      "fetched": "2026-12-05"
+    },
+    "25": {
+      "source_text": "‘O Allah, Owner of this perfect call and Owner of this prayer to be performed, bestow upon Muhammad al-waseelah and al-fadeelah and send him upon a praised platform which You have promised him.  Verily, You never fail in Your promise.’al-waseelah: A station in paradise.al-fadeelah: A rank above the rest of creation.praised platform: One in which all of creation will praise him on, in order to bring about the account quickly and be relieved from the lengthy standing or the role of intercession.",
+      "text": "'Ya Allah, Pemilik panggilan sempurna ini dan Pemilik doa yang harus dilakukan ini, karuniakan kepada Muhammad al-waseelah dan al-fadeelah dan kirimkan dia ke tempat terpuji yang telah Engkau janjikan kepadanya.  Sesungguhnya, Engkau tidak pernah mengingkari janji-Mu.'al-waseelah: Tempat di surga.al-fadeelah: Satu derajat di atas makhluk lainnya.Platform terpuji: Tempat di mana seluruh makhluk akan memujinya, agar dapat segera melakukan perhitungan dan terbebas dari kedudukan yang lama atau peran syafaat.",
+      "fetched": "2026-12-05"
+    },
+    "86": {
+      "source_text": "(In the name of Allah with whose name nothing is harmed on earth nor in the heavens and He is The All-Seeing, The All-Knowing.’(three times))",
+      "text": "(Dengan menyebut nama Allah yang dengan nama-Nya tidak ada sesuatu pun yang membahayakan di bumi dan di langit dan Dialah Yang Maha Melihat lagi Maha Mengetahui.’(tiga kali))",
+      "fetched": "2026-12-05"
+    },
+    "87": {
+      "source_text": "(I am pleased with Allah as a Lord, and Islam as a religion and Muhammad  as a Prophet.’(three times))",
+      "text": "(Aku ridha kepada Allah sebagai Tuhan, Islam sebagai agama, dan Muhammad sebagai Nabi.’(tiga kali))",
+      "fetched": "2026-12-05"
+    },
+    "90": {
+      "source_text": "(We rise upon the fitrah of Islam, and the word of pure faith, and upon the religion of our Prophet Muhammad  and the religion of our forefather Ibraheem, who was a Muslim and of true faith and was not of those who associate others with Allah.)(fitrah: the religion of Islam, the way of Ibraheem u.)(Note: for the evening, one reads amsayna instead of asbahna.)",
+      "text": "(Kami bangkit atas fitrah Islam, dan kata-kata iman yang murni, dan atas agama Nabi kami Muhammad dan agama nenek moyang kami Ibrahim, yang adalah seorang Muslim dan beriman sejati dan tidak termasuk orang-orang yang menyekutukan Allah.) (fitrah: agama Islam, jalan Ibrahim u.) (Catatan: untuk malam hari, seseorang membaca amsayna bukan asbahna.)",
+      "fetched": "2026-12-05"
+    },
+    "92": {
+      "source_text": "(None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise, and He is over all things omnipotent.)( [ten times or once if lazy])",
+      "text": "(Tidak ada yang berhak disembah kecuali Allah, sendiri, tanpa sekutu, milik-Nya segala kekuasaan dan pujian, dan Dia maha kuasa atas segala sesuatu.)( [sepuluh kali atau satu kali jika malas])",
+      "fetched": "2026-12-05"
+    },
+    "93": {
+      "source_text": "(None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise, and He is over all things omnipotent.)((one hundred times every day))",
+      "text": "(Tidak ada yang berhak disembah kecuali Allah, sendiri, tanpa sekutu, milik-Nya segala kekuasaan dan pujian, dan Dia maha kuasa atas segala sesuatu.)((seratus kali setiap hari))",
+      "fetched": "2026-12-05"
+    },
+    "96": {
+      "source_text": "‘I seek Allaah’s forgiveness and I turn to Him in repentance.’ [one hundred times a day]",
+      "text": "‘Aku memohon ampun kepada Allah dan aku kembali kepada-Nya dengan bertaubat.’ [seratus kali sehari]",
+      "fetched": "2026-12-05"
+    },
+    "98": {
+      "source_text": "‘O Allaah, send prayers and peace upon our Prophet Muhammad.’ [ten times]",
+      "text": "'Ya Allah, kirimkan doa dan salam kepada Nabi kami Muhammad.' [sepuluh kali]",
+      "fetched": "2026-12-05"
+    }
+  }
+}
