@@ -33,5 +33,28 @@
     "95": "«Allah'ım! Senden faydalı ilim, helal rızık ve kabul olunan amel dilerim.» Sabahladığı zaman",
     "96": "Allah’tan beni bağışlamasını diler ve O'na tövbe ederim",
     "97": "«Allah’ın yarattığı mahlukatın şerrinden, Allah’ın eksiksiz kelimelerine sığınırım.» Akşama ulaşınca üç kere okunur"
-  }
+  },
+  "joined": {
+    "67": [
+      "«Allah'tan başka hak ilah yoktur. O tektir. O'nun ortağı yoktur. Mülk O'nundur. Hamt o'na aittir. O her şeye kadirdir. [Üç defa]",
+      "Allah'ım! Senin verdiğine engel olacak kimse yoktur, senin engel olduğuna da verecek kimse yoktur. Makam sahibinin sahip olduğu şeyler, senin yanında kendisine hiçbir fayda vermez.»"
+    ],
+    "69": [
+      "«Allah, bütün eksiklik ve noksanlıklardan münezzehtir. Hamt yalnızca Allah'ındır ve Allah, en büyüktür.» (Otuz üç defa okunur.)",
+      "«Allah'tan başka hak ilah yoktur. O birdir, hiçbir ortağı yoktur. Mülk O'nundur, hamt O'nadır ve O'nun her şeye gücü yeter.»"
+    ],
+    "80": [
+      "«Allah'ım! Senden başka hak ilah olmadığına, tek olup ortağının da bulunmadığına ve Muhammed'in de senin kulun ve rasûlün olduğuna; seni, Arş'ını taşıyanları, meleklerini ve tüm",
+      "yarattıklarını şahit tutarak sabahladım.» Dört kere okunur."
+    ],
+    "84": [
+      "«Allah'ım! Dünya ve ahirette senden af ve âfiyet dilerim. Allahım! Dinim, dünyam, ailem ve malım hakkında senden af ve âfiyet dilerim. Allah'ım!",
+      "Ayıplarımı gizle ve beni korkularımdan emin kıl. Allah'ım! Beni önümden, arkamdan, sağımdan, solumdan ve üstümden (gelecek belâlara karşı) koru. Altımdan yere batırılarak helak edilmekten senin azametine sığınırım.»"
+    ],
+    "88": [
+      "«Ey Hayy, Ey Kayyûm! Rahmetinle senden yardım dilerim. Benim bütün işlerimi ıslah eyle ve beni göz açıp kapayıncaya kadar bile nefsimle baş",
+      "başa bırakma.»"
+    ]
+  },
+  "joined_note": "The book prints these passages in pieces, split by a page break, a footnote or the Arabic text. Each piece is an exact passage; the pieces are shown in book order."
 }

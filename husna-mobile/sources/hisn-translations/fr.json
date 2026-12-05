@@ -32,5 +32,36 @@
     "96": "J’implore le pardon d’Allah et à Lui je me repens.",
     "97": "Je me réfugie auprès des paroles parfaites d’Allah contre le mal de ce qu’Il a créé .",
     "98": "Ô Seigneur! Accorde Tes bénédictions et la paix à notre Prophète Muhammad."
-  }
+  },
+  "joined": {
+    "25": [
+      "“Ô Seigneur, Maître de cet appel parfait et de la prière que l’on va accomplir, donne à Mohammed le pouvoir d’intercéder (le Jour du Jugement) et la",
+      "place d’honneur [au Paradis], et ressuscite-le dans la position louable que Tu lui as promise. (Car Tu ne manques jamais à Ta promesse).”"
+    ],
+    "66": [
+      "Je demande pardon à Allah [trois fois].",
+      "Ô Seigneur! Tu es la Paix et la paix vient de Toi. Béni sois-Tu, ô Digne de glorification et de munificence."
+    ],
+    "67": [
+      "Il n’y a d’autre divinité digne d’adoration autre qu’Allah, Unique, sans associé. A Lui la royauté, à Lui la louange et Il est capable de toute chose.[trois fois]",
+      "Nul ne repousse ce que Tu donnes, ni donne ce que Tu retiens et la fortune du riche ne lui servira à rien auprès de Toi sinon Ta miséricorde."
+    ],
+    "69": [
+      "“Gloire à Allah et la Louange est à Allah et Allah est le Plus Grand [trente-trois fois].",
+      "Il n’y a d’autre divinité qu’Allah l’Unique, sans associé. A Lui la royauté, à Lui la louange et Il est capable de toute chose."
+    ],
+    "80": [
+      "Ô Seigneur! Me voici au matin, je Te prends à témoin et je prends à témoins les porteurs de Ton Trône ainsi",
+      "que Tes anges et toutes tes créatures, que c’est Toi Allah, il n’y a de divinité que Toi, Tu es Seul et sans associé, et que Mohammed est Ton esclave et Ton messager."
+    ],
+    "85": [
+      "Ô Seigneur! Toi qui connais parfaitement l’invisible et le visible! Créateur des cieux et de la terre! Maître et Possesseur de toute chose! J’atteste qu’il n’est d’autre",
+      "divinité méritant l’adoration en dehors de Toi. Je me réfugie auprès de Toi contre le mal de mon âme, contre celui du diable et de son incitation à T’attribuer un associé. (Et je me réfugié auprès de Toi) contre tout méfait que je pourrais perpétrer envers moi-même ou envers autrui."
+    ],
+    "93": [
+      "Nulle divinité n’est digne d’être adorée en dehors",
+      "d’Allah, Seul sans associé. À Lui appartiennent la Souveraineté absolue et la louange, et Il est Omnipotent."
+    ]
+  },
+  "joined_note": "The book prints these passages in pieces, split by a page break, a footnote or the Arabic text. Each piece is an exact passage; the pieces are shown in book order."
 }
