@@ -25,7 +25,7 @@ function inOrder(book, parts) {
   return true;
 }
 
-function checkAdhkar(items, rowsFor, bookFor, quranFor) {
+function checkAdhkar(items, rowsFor, bookFor, quranFor, machineFor) {
   const problems = [];
   let compared = 0;
   for (const item of items) {
@@ -44,6 +44,14 @@ function checkAdhkar(items, rowsFor, bookFor, quranFor) {
     }
     for (const [lang, t] of Object.entries(item.translations || {})) {
       if (lang === 'en') continue;
+      if (t.machine) {
+        const m = machineFor ? machineFor(lang) : null;
+        const got = m && m.items[item.id];
+        const ok = got && !(m.rejected || {})[item.id] && en && got.source_text === en.text;
+        same(problems, `${where} ${lang} (machine)`, t.text, ok ? got.text : undefined);
+        compared++;
+        continue;
+      }
       if (t.verses) {
         const map = quranFor ? quranFor(lang) : null;
         const parts = t.verses.map(v => (map ? map.get(v) : undefined));

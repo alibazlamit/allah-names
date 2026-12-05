@@ -1,0 +1,173 @@
+{
+  "service": "Google Translate",
+  "endpoint": "https://translate.googleapis.com/translate_a/single",
+  "from": "en",
+  "to": "ur",
+  "items": {
+    "12": {
+      "source_text": "(In the name of Allah.)",
+      "text": "(اللہ کے نام سے۔)",
+      "fetched": "2026-12-05"
+    },
+    "13": {
+      "source_text": "(I bear witness that none has the right to be worshipped except Allah, alone without partner, and I bear witness that Muhammad is His slave and Messenger.)",
+      "text": "(میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود برحق نہیں، وہ اکیلا ہے جس کا کوئی شریک نہیں، اور میں گواہی دیتا ہوں کہ محمد صلی اللہ علیہ وسلم اس کے بندے اور رسول ہیں۔)",
+      "fetched": "2026-12-05"
+    },
+    "15": {
+      "source_text": "(How perfect You are O Allah, and I praise You, I bear witness that none has the right to be worshipped except You, I seek Your forgiveness and turn in repentance to You.)",
+      "text": "(اے اللہ تو کتنا کامل ہے اور میں تیری حمد کرتا ہوں، میں گواہی دیتا ہوں کہ تیرے سوا کوئی معبود نہیں، میں تجھ سے بخشش چاہتا ہوں اور تیری طرف توبہ کرتا ہوں)",
+      "fetched": "2026-12-05"
+    },
+    "22": {
+      "source_text": "‘One repeats just as the mu-aththin (one who calls to prayer) says, except when he says: Hayya AAalas-salah (or) hayya AAalal-falah ‘come to prayer, come to success’ instead, one should say: La hawla wala quwwata illa billah. ‘There is no might nor power except with Allah.’",
+      "text": "’’جس طرح مؤذن (نماز کے لیے اذان دینے والا) کہتا ہے اسی طرح دہرائے، سوائے اس کے کہ جب وہ کہے: حی علیٰ الصلاۃ (یا) حیا اَللِفلاح ’’نماز کے لیے آؤ، کامیابی کی طرف آؤ‘‘، اس کے بجائے کہے: لا حول ولا قوۃ الا باللہ۔ ’’اللہ کے سوا کوئی طاقت اور طاقت نہیں‘‘۔",
+      "fetched": "2026-12-05"
+    },
+    "23": {
+      "source_text": "Immediately following the declaration of faith called by the mu-aththin, one says:‘And I too bear witness that none has the right to be worshipped except Allah, alone, without partner, and that Muhammad is His salve and Messenger.  I am pleased with Allah as a Lord, and Muhammad as a Messenger and Islam as a religion.’",
+      "text": "مؤذن کی طرف سے بلائے گئے ایمان کے اعلان کے فوراً بعد، ایک کہتا ہے: ’’اور میں بھی گواہی دیتا ہوں کہ اللہ کے سوا کسی کی عبادت کا حق نہیں، وہ اکیلا، بغیر شریک ہے، اور یہ کہ محمد صلی اللہ علیہ وسلم اس کے بندے اور رسول ہیں۔  میں اللہ کے رب ہونے، محمد صلی اللہ علیہ وسلم کے رسول اور اسلام کے دین ہونے پر راضی ہوں۔",
+      "fetched": "2026-12-05"
+    },
+    "24": {
+      "source_text": "‘One should then send prayers on the Prophet (sal-Allaahu 'alayhe wa sallam) after answering the call of the mu.adhdhin’.",
+      "text": "پھر مؤذن کی پکار پر لبیک کہنے کے بعد رسول اللہ صلی اللہ علیہ وسلم پر درود بھیجنا چاہیے۔",
+      "fetched": "2026-12-05"
+    },
+    "25": {
+      "source_text": "‘O Allah, Owner of this perfect call and Owner of this prayer to be performed, bestow upon Muhammad al-waseelah and al-fadeelah and send him upon a praised platform which You have promised him.  Verily, You never fail in Your promise.’al-waseelah: A station in paradise.al-fadeelah: A rank above the rest of creation.praised platform: One in which all of creation will praise him on, in order to bring about the account quickly and be relieved from the lengthy standing or the role of intercession.",
+      "text": "’’اے اللہ، اس کامل دعوت کے مالک اور اس نماز کی ادائیگی کے مالک، محمد الوصیلہ اور الفضیلہ عطا فرما اور ان کو اس قابل تعریف پلیٹ فارم پر بھیج جس کا تو نے ان سے وعدہ کیا ہے۔  بے شک آپ اپنے وعدے میں کبھی ناکام نہیں ہوتے۔ وسیلہ: جنت کا ایک مقام۔ الفدیلہ: باقی مخلوقات سے اوپر ایک درجہ۔ تعریف شدہ پلیٹ فارم: وہ جس میں تمام مخلوق اس کی تعریف کرے گی، تاکہ حساب جلد ہو اور طویل قیام یا شفاعت کے کردار سے نجات مل سکے۔",
+      "fetched": "2026-12-05"
+    },
+    "26": {
+      "source_text": "One should also supplicate for himself during the time between the athan and the iqamah as supplication at such time is not rejected.",
+      "text": "اذان اور اقامت کے درمیانی وقت میں بھی اپنے لیے دعا کرنی چاہیے کیونکہ ایسے وقت میں دعا رد نہیں ہوتی۔",
+      "fetched": "2026-12-05"
+    },
+    "66": {
+      "source_text": "(I ask Allah for forgiveness.(three times) (O Allah, You are As-Salam and from You is all peace, blessed are You, O Possessor of majesty and honour.) (AS-Salam: The One Who is free from all defects and deficiencies.))",
+      "text": "(میں اللہ سے بخشش مانگتا ہوں (تین بار) (اے اللہ، تو پر سلام ہے اور تیری طرف سے تمام سلامتی ہے، تو برکت والا ہے، اے بزرگی اور عزت کے مالک۔)",
+      "fetched": "2026-12-05"
+    },
+    "67": {
+      "source_text": "(None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise and He is over all things omnipotent.O Allah, none can prevent what You have willed to bestow and none can bestow what You have willed to prevent, and no wealth or majesty can benefit anyone, as from You is all wealth and majesty.)",
+      "text": "(اللہ کے سوا کسی کی عبادت کا حق نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کی بادشاہی اور تعریف ہے اور وہ ہر چیز پر قادر ہے، اے اللہ، جو کچھ تو دینا چاہے اسے کوئی نہیں روک سکتا اور جس چیز کو تو روکنا چاہتا ہے اسے کوئی نہیں دے سکتا، اور کوئی مال اور شان کسی کو نفع نہیں دے سکتی، جیسا کہ تمام دولت اور شان تیری ہی طرف سے ہے۔)",
+      "fetched": "2026-12-05"
+    },
+    "68": {
+      "source_text": "(None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise and He is over all things omnipotent.  There is no might nor power except with Allah, none has the right to be worshipped except Allah and we worship none except Him.  For Him is all favour, grace, and glorious praise.  None has the right to be worshipped except Allah and we are sincere in faith and devotion to Him although the disbelievers detest it.)",
+      "text": "(اللہ کے سوا کسی کی عبادت کا حق نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، بادشاہی اور حمد اسی کے لیے ہے اور وہ ہر چیز پر قادر ہے، اللہ کے سوا کوئی طاقت اور طاقت نہیں، اللہ کے سوا کسی کی عبادت کا حق نہیں اور ہم اس کے سوا کسی کی عبادت نہیں کرتے، اسی کے لیے تمام فضل، فضل اور شان والی حمد ہے، جب کہ اللہ کے سوا کسی کو اس کی عبادت کا حق نہیں۔ حالانکہ کافر اسے ناپسند کرتے ہیں۔)",
+      "fetched": "2026-12-05"
+    },
+    "69": {
+      "source_text": "(How perfect Allah is, all praise is for Allah, and Allah is the greatest.(thirty-three times) (None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise and He is over all things omnipotent.))",
+      "text": "(اللہ کتنا کامل ہے، تمام تعریفیں اللہ کے لیے ہیں، اور اللہ سب سے بڑا ہے۔ (تیس بار) (اللہ کے سوا کوئی عبادت کا حقدار نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کی بادشاہی ہے اور تمام تعریفیں اور وہ ہر چیز پر قادر ہے۔)",
+      "fetched": "2026-12-05"
+    },
+    "72": {
+      "source_text": "(None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise, He gives life and causes death and He is over all things omnipotent.(ten times after the maghrib and fajr prayers))",
+      "text": "(اللہ کے سوا کوئی معبود برحق نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کے لیے بادشاہی اور تعریف ہے، وہی زندگی دیتا ہے اور وہی موت دیتا ہے اور وہ ہر چیز پر قادر ہے۔",
+      "fetched": "2026-12-05"
+    },
+    "73": {
+      "source_text": "(O Allah, I ask You for knowledge which is beneficial and sustenance which is good, and deeds which are acceptable.)(To be said after giving salam for the fajr prayer)",
+      "text": "(اے اللہ میں تجھ سے ایسے علم کا سوال کرتا ہوں جو نفع دینے والا ہو اور وہ رزق جو پاکیزہ ہو اور وہ عمل جو مقبول ہو۔) (نماز فجر کے سلام کے بعد کہا جائے",
+      "fetched": "2026-12-05"
+    },
+    "77": {
+      "source_text": "‘We have reached the morning and at this very time unto Allaah, belongs all sovereignty , and all praise is for Allaah. None has the right to be worshipped except Allaah, alone, without any partner, to Him belong all sovereignty and praise and He is over all things omnipotent. My Lord, I ask You for the good of this day and the good of what follows it and I take refuge in You from the evil of this day and the evil of what follows it . My Lord, I take refuge in You from laziness and senility. My Lord, I take refuge in You from torment in the Fire and punishment in the grave.’",
+      "text": "’’ہم صبح کو پہنچ چکے ہیں اور اس وقت تمام بادشاہت اللہ کے لیے ہے اور تمام تعریفیں اللہ کے لیے ہیں۔ اللہ کے سوا کسی کی عبادت کا حق نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کے لیے تمام بادشاہت اور تعریف ہے اور وہ ہر چیز پر قادر ہے۔ اے میرے رب میں تجھ سے اس دن کی بھلائی اور اس کے بعد آنے والی بھلائی کا سوال کرتا ہوں اور اس دن کے شر اور اس کے بعد آنے والے شر سے تیری پناہ مانگتا ہوں۔ اے میرے رب میں سستی اور بڑھاپے سے تیری پناہ میں آتا ہوں۔ اے میرے رب میں آگ کے عذاب اور قبر کے عذاب سے تیری پناہ میں آتا ہوں۔‘‘",
+      "fetched": "2026-12-05"
+    },
+    "78": {
+      "source_text": "(O Allah, by your leave we have reached the morning and by Your leave we have reached the evening, by Your leave we live and die and unto You is our resurrection.)[In the evening:](O Allah, by Your leave we have reached the evening and by Your leave we have reached the morning, by Your leave we live and die and unto You is our return.)",
+      "text": "(اے اللہ، تیرے حکم سے ہم نے صبح کی اور تیرے حکم سے ہم شام کو پہنچے، تیرے حکم سے ہم جیتے اور مرتے ہیں اور تیری ہی طرف ہمارا جی اُٹھنا ہے۔) [شام کو:] (اے اللہ! تیرے حکم سے ہم شام کو پہنچے اور تیرے حکم سے ہم صبح کو پہنچے، تیرے حکم سے ہم جیتے اور مرتے ہیں اور تیری ہی طرف لوٹنا ہے۔)",
+      "fetched": "2026-12-05"
+    },
+    "79": {
+      "source_text": "(O Allah, You are my Lord, none has the right to be worshipped except You, You created me and I am Your servant and I abide to Your covenant and promise as best I can, I take refuge in You from the evil of which I have committed.  I acknowledge Your favour upon me and I acknowledge my sin, so forgive me, for verily none can forgive sin except You.)",
+      "text": "(اے اللہ تو میرا رب ہے، تیرے سوا کوئی معبود نہیں، تو نے مجھے پیدا کیا اور میں تیرا بندہ ہوں اور میں تیرے عہد اور وعدے پر جہاں تک ہوسکا ہوں، میں تیری پناہ میں آتا ہوں اس برائی سے جو میں نے سرزد کی ہے، میں اپنے اوپر تیرے احسان کا اقرار کرتا ہوں اور میں اپنے گناہ کا اقرار کرتا ہوں، پس مجھے بخش دے، بے شک تیرے سوا کوئی معاف کرنے والا نہیں)",
+      "fetched": "2026-12-05"
+    },
+    "80": {
+      "source_text": "(O Allah, verily I have reached the morning and call on You, the bearers of Your throne, Your angles, and all of Your creation to witness that You are Allah, none has the right to be worshipped except You, alone, without partner and that Muhammad is Your Servant and Messenger.) (four times in the morning & evening)(Note: for the evening, one reads (amsaytu) instead of (asbahtu).)",
+      "text": "(اے اللہ بے شک میں صبح کو پہنچ گیا ہوں اور تجھے پکارتا ہوں، تیرے عرش، تیرے فرشتوں اور تیری تمام مخلوقات کو گواہی دینے کے لیے کہ تو ہی اللہ ہے، تیرے سوا کوئی معبود نہیں، اکیلا، بے شریک اور یہ کہ محمد تیرے بندے اور رسول ہیں۔) (صبح و شام چار مرتبہ) (نوٹ: شام کے لیے) اس کے بجائے (سورۃ التوبہ) پڑھے۔",
+      "fetched": "2026-12-05"
+    },
+    "83": {
+      "source_text": "Allah is Sufficient for me, none has the right to be worshipped except Him, upon Him I rely and He is Lord of the exalted throne.’ (Recite seven times in Arabic.)",
+      "text": "میرے لیے اللہ ہی کافی ہے، اس کے سوا کوئی معبود نہیں، اسی پر میں نے بھروسہ کیا اور وہ عرش عظیم کا مالک ہے۔‘‘ (عربی میں سات مرتبہ پڑھیں)",
+      "fetched": "2026-12-05"
+    },
+    "84": {
+      "source_text": "O Allah, I ask You for pardon and well-being in this life and the next. O Allah, I ask You for pardon and well-being in my religious and worldly affairs, and my family and my wealth. O Allah, veil my weaknesses and set at ease my dismay. O Allah, preserve me from the front and from behind and on my right and on my left and from above, and I take refuge with You lest I be swallowed up by the earth.",
+      "text": "اے اللہ میں تجھ سے دنیا اور آخرت میں عافیت اور عافیت کا سوال کرتا ہوں۔ اے اللہ میں تجھ سے اپنے دینی اور دنیاوی معاملات میں اور اپنے اہل و عیال اور اپنے مال کی بخشش اور عافیت کا سوال کرتا ہوں۔ اے اللہ میری کمزوریوں پر پردہ ڈال دے اور میری مایوسی کو دور کر دے۔ اے اللہ مجھے آگے اور پیچھے سے اور میرے دائیں بائیں اور اوپر سے محفوظ رکھ اور میں تیری پناہ میں آتا ہوں اس سے کہ میں زمین میں دھنس جاؤں ۔",
+      "fetched": "2026-12-05"
+    },
+    "85": {
+      "source_text": "(O Allah, Knower of the unseen and the seen, Creator of the heavens and the Earth, Lord and Sovereign of all things, I bear witness that none has the right to be worshipped except You. I take refuge in You from the evil of my soul and from the evil and shirk of the devil, and from committing wrong against my soul or bringing such upon another Muslim.)(shirk: to associate others with Allah in those things which are specific to Him.  This can occur in (1) belief, e.g. to believe that other than Allah has the power to benefit or harm, (2) speech, e.g. to swear by other than Allah and (3) action, e.g. to bow or prostrate to other than Allah.)",
+      "text": "(اے اللہ، غیب اور ظاہر کے جاننے والے، آسمانوں اور زمین کے پیدا کرنے والے، ہر چیز کے مالک اور مالک، میں گواہی دیتا ہوں کہ تیرے سوا کوئی معبود نہیں، میں تیری پناہ میں آتا ہوں اپنے نفس کے شر سے، اور شیطان کے شر اور شرک سے، اور اپنے نفس پر ظلم کرنے سے یا اللہ تعالیٰ کے ساتھ ایسی چیزوں کو جو دوسروں پر شرک کرتا ہوں: اس کے لیے مخصوص ہیں (1) یہ یقین کرنا کہ اللہ کے سوا کسی کو فائدہ یا نقصان پہنچانے کی طاقت ہے، (3) اللہ کے سوا کسی اور کی قسم اٹھانا۔",
+      "fetched": "2026-12-05"
+    },
+    "86": {
+      "source_text": "(In the name of Allah with whose name nothing is harmed on earth nor in the heavens and He is The All-Seeing, The All-Knowing.’(three times))",
+      "text": "(شروع اللہ کے نام سے جس کے نام سے زمین وآسمان میں کوئی چیز نقصان نہیں پہنچتی اور وہ سب کچھ دیکھنے والا اور سب کچھ جاننے والا ہے۔‘‘ (تین مرتبہ)",
+      "fetched": "2026-12-05"
+    },
+    "87": {
+      "source_text": "(I am pleased with Allah as a Lord, and Islam as a religion and Muhammad  as a Prophet.’(three times))",
+      "text": "(میں اللہ کے رب ہونے پر، اسلام کے دین ہونے پر اور محمد صلی اللہ علیہ وسلم کے نبی ہونے پر راضی ہوں۔‘‘ (تین مرتبہ)",
+      "fetched": "2026-12-05"
+    },
+    "88": {
+      "source_text": "(O Ever Living, O Self-Subsisting and Supporter of all, by Your mercy I seek assistance, rectify for me all of my affairs and do not leave me to myself, even for the blink of an eye.)",
+      "text": "(اے ہمیشہ زندہ رہنے والے، اے سب کی حفاظت کرنے والے، تیری رحمت سے میں مدد چاہتا ہوں، میرے تمام معاملات کو درست فرما اور پلک جھپکنے کے لیے بھی مجھے اپنے حال پر نہ چھوڑنا۔)",
+      "fetched": "2026-12-05"
+    },
+    "90": {
+      "source_text": "(We rise upon the fitrah of Islam, and the word of pure faith, and upon the religion of our Prophet Muhammad  and the religion of our forefather Ibraheem, who was a Muslim and of true faith and was not of those who associate others with Allah.)(fitrah: the religion of Islam, the way of Ibraheem u.)(Note: for the evening, one reads amsayna instead of asbahna.)",
+      "text": "(ہم اسلام کے فطرت پر، اور خالص ایمان کے کلمے پر، اور اپنے نبی محمد صلی اللہ علیہ وسلم کے دین اور اپنے جد امجد ابراہیم کے دین پر اٹھے ہیں، جو مسلمان اور سچے ایمان والے تھے اور اللہ کے ساتھ شرک کرنے والوں میں سے نہیں تھے۔) (فطرہ: دین اسلام، ابراہیم علیہ السلام کا طریقہ)",
+      "fetched": "2026-12-05"
+    },
+    "91": {
+      "source_text": "(How perfect Allah is and I praise Him.)(one hundred times)",
+      "text": "(اللہ کتنا کامل ہے اور میں اس کی حمد کرتا ہوں۔) (سو بار)",
+      "fetched": "2026-12-05"
+    },
+    "92": {
+      "source_text": "(None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise, and He is over all things omnipotent.)( [ten times or once if lazy])",
+      "text": "(اللہ کے سوا کسی کی عبادت کا حق نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کی بادشاہی ہے اور تمام تعریفیں اسی کے لیے ہیں اور وہ ہر چیز پر قادر ہے۔)",
+      "fetched": "2026-12-05"
+    },
+    "93": {
+      "source_text": "(None has the right to be worshipped except Allah, alone, without partner, to Him belongs all sovereignty and praise, and He is over all things omnipotent.)((one hundred times every day))",
+      "text": "(اللہ کے سوا کسی کی عبادت کا حق نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اسی کے لیے بادشاہی اور تعریف ہے، اور وہ ہر چیز پر قادر ہے۔) (روزانہ سو مرتبہ)",
+      "fetched": "2026-12-05"
+    },
+    "94": {
+      "source_text": "(How perfect Allah is and I praise Him by the number of His creation and His pleasure, and by the weight of His throne, and the ink of His words.)(three times)",
+      "text": "(اللہ کتنا کامل ہے اور میں اس کی تعریف کرتا ہوں اس کی مخلوق کی تعداد اور اس کی خوشنودی سے، اس کے عرش کے وزن سے اور اس کے کلمات کی سیاہی سے۔) (تین مرتبہ)",
+      "fetched": "2026-12-05"
+    },
+    "95": {
+      "source_text": "(O Allah, I ask You for knowledge which is beneficial and sustenance which is good, and deeds which are acceptable.)",
+      "text": "(اے اللہ میں تجھ سے ایسے علم کا سوال کرتا ہوں جو نفع دینے والا ہو اور وہ رزق جو پاکیزہ ہو اور وہ عمل جو مقبول ہو۔)",
+      "fetched": "2026-12-05"
+    },
+    "96": {
+      "source_text": "‘I seek Allaah’s forgiveness and I turn to Him in repentance.’ [one hundred times a day]",
+      "text": "’’میں اللہ سے استغفار کرتا ہوں اور اس کی طرف توبہ کرتا ہوں‘‘ [دن میں ایک سو مرتبہ]",
+      "fetched": "2026-12-05"
+    },
+    "97": {
+      "source_text": "(I take refuge in Allah’s perfect words from the evil He has created.)(three times in the evening)",
+      "text": "(میں پناہ لیتا ہوں اللہ کے کامل کلمات سے اس کی پیدا کردہ شر سے۔) (شام میں تین بار)",
+      "fetched": "2026-12-05"
+    },
+    "98": {
+      "source_text": "‘O Allaah, send prayers and peace upon our Prophet Muhammad.’ [ten times]",
+      "text": "’’اے اللہ ہمارے نبی محمد صلی اللہ علیہ وسلم پر درود و سلام بھیج‘‘ [دس مرتبہ]",
+      "fetched": "2026-12-05"
+    }
+  }
+}
