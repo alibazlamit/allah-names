@@ -215,3 +215,17 @@ Newest at the bottom. Each line is a call made without asking, and why.
 69. **Two cosmetic notes from the phone:** the system navigation bar turns
     white behind the bottom sheets, and the dev-only "Test Oath" button
     overlaps the counter in the Memorize screen (debug builds only).
+
+## Release build on the phone, and translations
+
+70. **A local release build was tested on the phone (2026-12-05)**, built
+    with `npx expo run:android --variant release`, not EAS. It runs without
+    the dev server and shows adhkar, ayah sections and the ayah quiz. No
+    crashes in logcat. The phone now has this release build installed.
+71. **Ali asked that new content be translated into all supported languages.**
+    Checked: every new label exists in all 9 languages (now enforced by
+    `tests/i18nKeys.test.js`); every ayah has all 8 published translations.
+72. **Gap: the adhkar have Arabic and English only.** hisnmuslim.com offers
+    no other language, and no structured, attributed source for the other 7
+    languages was found. The rule forbids producing translations, so nothing
+    was written. Users of those languages see Arabic with the English text.

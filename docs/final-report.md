@@ -20,7 +20,7 @@
 | feature/p3-review | 96574b1 | 43 pass | OK | OK, 164 values | OK | n/a |
 | feature/p4-ayah | 8034134 | 48 pass | OK | OK, 632 values | OK | n/a |
 | feature/p5-social | a00e826 | 53 pass | OK | OK, 632 values | OK | 4 pass |
-| feature/p6-redesign | tip of the branch | 59 pass | OK | OK, 632 values | OK | 4 pass |
+| feature/p6-redesign | tip of the branch | 64 pass | OK | OK, 632 values | OK | 4 pass |
 
 Visual checks were done on the web export in a desktop browser, and on a
 phone (see "Phone test"). Tags `backup/*` mark the branch tips from before the gate
@@ -71,9 +71,21 @@ daily review, ayah quiz, Quiz, Memorize challenge, Community. Turning the
 reminder on scheduled 14 alarms at 9:00; it was switched off again after.
 No errors in the logs.
 
-Not covered: a release build, a reminder actually firing, family groups,
+A local release build (not EAS) was then installed and tested the same day:
+it runs without the dev server and shows adhkar, ayah sections and the ayah
+quiz, with no crashes.
+
+Not covered: a reminder actually firing, family groups,
 oath submission, iOS, languages other than Bosnian. Two cosmetic notes are
 in decision 69.
+
+## Translations
+
+- Labels: every new label exists in all 9 languages, enforced by a test.
+  They were written by the assistant and are not religious text.
+- Ayat: all 52 have the 8 published translations from Tanzil.
+- Adhkar: Arabic and English only. No source was found for the other 7
+  languages, and translations may not be produced (decision 72).
 
 ## What Ali needs to do
 
@@ -104,5 +116,5 @@ in decision 69.
 
 ## Decisions
 
-All 69 are in `docs/decisions.md`. Decisions 47 to 56 (gating and rejecting
+All 72 are in `docs/decisions.md`. Decisions 47 to 56 (gating and rejecting
 the old content) were withdrawn by decision 57.
